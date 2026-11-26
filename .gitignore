@@ -1,0 +1,7 @@
+state/forevertas-sessions/
+state/logs/
+__pycache__/
+*.pyc
+state/agent-settings.json
+state/remote-control.log
+runner.local.json

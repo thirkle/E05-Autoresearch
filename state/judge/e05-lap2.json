@@ -1,0 +1,3502 @@
+{
+ "e05-lap2:1111005807-a2aa80f20e": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Platform identical to human lap 2 (31.38, 996 km/h, same pose); road 34.99 only -0.01 and arrives at 535 km/h, and this lead fails to reach end ring 1, so the road gain is not carryable. Best case it is the human lap: line ~42.18 (+0). Baseline only.",
+  "session": "J1111-010212",
+  "utc": "2026-11-11T01:02:42Z"
+ },
+ "e05-lap2:1111050445-26835ffb73": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "Platform 31.24 (-0.14) but arrival not carryable as is: 434 km/h heading NW (away from rings A-C), roll +134, scraping the CP block 31.23-31.73 (658->227 km/h), then falls to grass at (-114,10,609) and stops. Human arrives at 996 km/h and reaches ring A 1.24 s later. Needs a re-launch/U-turn from ~230 km/h; worth more than 0.14 s. The new contact (south slope border kick 30.77) is useful only if it leaves the car heading NE with speed.",
+  "session": "J1111-050516",
+  "utc": "2026-11-11T05:06:19Z"
+ },
+ "e05-lap2:1112013705-51f81f802e": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Platform 31.34 (-0.04) with the human GOOD clip at 971 km/h, but contacts.py: landing scrape 31.14-32.01 833->457 km/h on the deck, 457->133 at (226,88,535) and grass at (408,10,508) 35.90. No rings, no road. Shows the landing turn alone is worth ~0.04 s; line value is the human's at best.",
+  "session": "J1112-014038",
+  "utc": "2026-11-12T01:41:12Z"
+ },
+ "e05-lap2:1112021414-5aa472ee12": {
+  "est_final_delta_ms": 350.0,
+  "verdict": "poor",
+  "reason": "Clip 29.191 (-0.109) but 3.3 m low, roll -174 (inverted), v err 12.2; overflies the platform west, no platform CP, no surface ahead. Best clip-velocity base so far, not an arrival.",
+  "session": "J1112-021812",
+  "utc": "2026-11-12T02:18:42Z"
+ },
+ "e05-lap2:1112044824-d7fc1c2b66": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "Clip waypoint 29.263 (-0.04 vs human), miss 4.25 m (side 4.0, up 1.4), v err 58 (vz 143 vs 176), 928 km/h. contacts.py: launch 28.50-28.57, border touch 28.78, then no sculpture contact; flies to (-244,86,599) and lands in grass, no platform. Earlier reversal (0.035 s ahead at arch exit) is real but the clip is missed. Best non-human base so far.",
+  "session": "J1112-044847",
+  "utc": "2026-11-12T04:49:23Z"
+ },
+ "e05-lap2:1112044420-86cfeb1b24": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Clip waypoint 29.257, miss 6.28 m (4 m low), v err 53, no sculpture contact, no platform. Superseded by its child d7fc.",
+  "session": "J1112-044847",
+  "utc": "2026-11-12T04:49:23Z"
+ },
+ "e05-lap2:1112043515-3255b20481": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "Clip waypoint 29.263, miss 9 m (6 m low), v err 68, pitch -85, no contact, no platform. First nose-down launch from the earlier reversal; superseded by 86cf/d7fc.",
+  "session": "J1112-044847",
+  "utc": "2026-11-12T04:49:23Z"
+ },
+ "e05-lap2:1112101100-6e1acf5c47": {
+  "est_final_delta_ms": 80.0,
+  "verdict": "plausible",
+  "reason": "GOOD clip 29.281 (-0.019, 0.71 m, err 9.1) from the early launch, first non-human GOOD clip; but 846 km/h vs 876 and vz 168 vs 176, lands on the deck 12 m short of the human spot nose-up (806->90), platform 36.40. Child x8 keeps 773 km/h on the landing but then slides WEST (58,89,506) 772->92 and misses the platform: the landing direction, not only speed, is wrong. Best base for the landing.",
+  "session": "J1112-101437",
+  "utc": "2026-11-12T10:15:04Z"
+ },
+ "e05-lap2:1112100259-37810c2be1": {
+  "est_final_delta_ms": 110.0,
+  "verdict": "plausible",
+  "reason": "Same GOOD clip as 6e1a (29.281, 0.86 m, err 9.7) but lands short on the deck's south edge (117,94,442) at 30.95 with no platform; 6e1a/x8 supersede it.",
+  "session": "J1112-101437",
+  "utc": "2026-11-12T10:15:04Z"
+ },
+ "e05-lap2:1112104814-d7c3ba29d8": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "z1 (W1112-105236): post-landing window 30.95-31.60 only gets from 57 to 50.7 m of the platform CP; car slides on its side and can't be turned. Landing attitude is set by the clip.",
+  "session": "J1112-112801",
+  "utc": "2026-11-12T11:28:30Z"
+ },
+ "e05-lap2:1112104814-92a1fe6548": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Clip waypoint 29.265 but 3.83 m off, no sculpture contact, 934 km/h, flies west over the deck, no platform. Pitch -47 at 29.15 matches the human, yaw/roll do not. Only a base for the attitude search.",
+  "session": "J1112-105143",
+  "utc": "2026-11-12T10:52:07Z"
+ },
+ "e05-lap2:1112111739-f03d581027": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "z6 near-miss: yaw/pitch match human pre-clip but roll -122 vs +128; clip miss 5.65 m, no sculpture contact, no platform. Worse than parent y5 (3.8 m).",
+  "session": "J1112-112801",
+  "utc": "2026-11-12T11:28:23Z"
+ },
+ "e05-lap2:1112112403-89ad310d85": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "z8: launch-exit attitude closer to human (ypr -5,-61,-178 vs 31,-75,-171) at 28.643, 0.64 m, but 901 vs 967 km/h; clip off 4.24 m, v err 44.7, roll +91, no platform. Base for roll matching only.",
+  "session": "J1112-112801",
+  "utc": "2026-11-12T11:28:23Z"
+ },
+ "e05-lap2:1112115359-a005253145": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "a1: launch 28.638 at 950 km/h, 1.3 m off, but v (-200,46,166): extra speed went into vz; passes 24 m north of the sculpture, no contact, overflies the deck at y 116. Clip waypoint off 13.9 m.",
+  "session": "J1112-120513",
+  "utc": "2026-11-12T12:05:32Z"
+ },
+ "e05-lap2:1112120457-a0f3e61820": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "plausible",
+  "reason": "a8: launch is one turning contact (1000 km/h at 28.55), crosses launch 28.621 (-0.039 vs human) at 965 km/h, vx -209 (best on this line), but 7.7 m to the side, vz 164, roll 104 vs human -177; no clip. New structure worth continuing toward vz~144, no proof yet.",
+  "session": "J1112-120513",
+  "utc": "2026-11-12T12:05:32Z"
+ },
+ "e05-lap2:1112122144-fb0bff0710": {
+  "est_final_delta_ms": 180.0,
+  "verdict": "plausible",
+  "reason": "First launch at the human velocity (err 3.5, 963 km/h, 28.620, -0.040) but 6.5 m to the side, no sculpture contact; b7 (363k) shows no 28.78 arch-leg touch, so the line can't be steered after launch. Useful launch reference, not a carriable base on its own.",
+  "session": "J1112-124136",
+  "utc": "2026-11-12T12:41:54Z"
+ },
+ "e05-lap2:1112122710-b83e4b0da2": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "Sculpture contact but launch drifted back to vz 156; clip 3.9 m high, v err 18.9, 819 km/h. Superseded by b5.",
+  "session": "J1112-124136",
+  "utc": "2026-11-12T12:41:54Z"
+ },
+ "e05-lap2:1112123534-c3b3b71502": {
+  "est_final_delta_ms": 280.0,
+  "verdict": "poor",
+  "reason": "Re-judged: W1112-124224 c1-c4 showed the b5 clip line is 11-12 m high and nose-up over the deck; flies over or lands 31.40 at 421 km/h. Can't reach the platform usefully.",
+  "session": "J1112-131809",
+  "utc": "2026-11-12T13:18:27Z"
+ },
+ "e05-lap2:1112131757-486f8b6b2d": {
+  "est_final_delta_ms": 185.0,
+  "verdict": "plausible",
+  "reason": "c7: b3 human-velocity launch GOOD 28.630, passes clip point 0.96 m but no sculpture contact (v err 56, 941 km/h, unclipped). Same standing as fb0b: needs a contact it hasn't found; best base for a contact-detecting score.",
+  "session": "J1112-131809",
+  "utc": "2026-11-12T13:18:26Z"
+ },
+ "e05-lap2:1112131329-d1c7e48d62": {
+  "est_final_delta_ms": 210.0,
+  "verdict": "poor",
+  "reason": "c6: superseded by its child c7 (same launch, clip miss 1.37 vs 0.96 m, no contact).",
+  "session": "J1112-131809",
+  "utc": "2026-11-12T13:18:27Z"
+ },
+ "e05-lap2:1112134438-4fa55910de": {
+  "est_final_delta_ms": 170.0,
+  "verdict": "plausible",
+  "reason": "d4: best launch yet (GOOD 28.632, miss 0.33, v err 2.7, 967 km/h), line 1.7 m NE of the human at x401 (c7 4.5 m), but no sculpture contact and closest-approach score plateaued (d9). Without a clip it overflies the deck (a3); value like c7 +185, slightly better base.",
+  "session": "J1112-135527",
+  "utc": "2026-11-12T13:55:50Z"
+ },
+ "e05-lap2:1112142618-24ed25aa1d": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Launch GOOD 28.631 (0.4 m, err 3.9, 968 km/h) and lap-3 pre-clip attitude matched (ypr 152,-37,108 at 29.15), but line ~3 m N / 1.6 m low of lap 3's clip point, no sculpture contact, clip waypoint miss 3.22 m, no platform. Shows attitude is not the missing piece on the d4 line; e3 shows its launch velocity is pinned. No better than d4 (+170, now looks optimistic).",
+  "session": "J1112-143312",
+  "utc": "2026-11-12T14:33:35Z"
+ },
+ "e05-lap2:1112150406-61be0e5504": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "SW-approach launch GOOD 28.643 but vy 45, hits arch north leg 963->824, no sculpture clip, no platform",
+  "session": "J1112-151234",
+  "utc": "2026-11-12T15:13:04Z"
+ },
+ "e05-lap2:1112150923-47bdca193b": {
+  "est_final_delta_ms": 210.0,
+  "verdict": "poor",
+  "reason": "Launch GOOD 28.643 miss 0.53; human-like leg touch 28.78 but exits vy 75, no clip; superseded by f6",
+  "session": "J1112-151234",
+  "utc": "2026-11-12T15:13:04Z"
+ },
+ "e05-lap2:1112151219-80dd1990b1": {
+  "est_final_delta_ms": 190.0,
+  "verdict": "plausible",
+  "reason": "Best SW-family base: light leg touch lifts vy 37->48, clip plane 29.275 miss 2.03 m but v err 61 (930 km/h, vx -214), no sculpture contact (contacts.py), flies off; unproven like d4 (+170)",
+  "session": "J1112-151234",
+  "utc": "2026-11-12T15:13:05Z"
+ },
+ "e05-lap2:1112152200-37fd1af836": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "First sculpture contact in SW family but 4 m low (miss 4.08, v err 16), clip at human time 29.288, no platform; superseded by g2.",
+  "session": "J1112-155042",
+  "utc": "2026-11-12T15:50:57Z"
+ },
+ "e05-lap2:1112152842-a7d603c965": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Clip 29.288 miss 1.58 m v err 13.7, but no time gain vs human 29.30; grinds 832->725 then hits deck border 31.2; g6/g7 show the clip under-turns (vz/vx 0.75 vs 1.05) and later windows can't fix it. Best SW-family clip base, nothing on the clock.",
+  "session": "J1112-155042",
+  "utc": "2026-11-12T15:50:58Z"
+ },
+ "e05-lap2:1112165849-a9178588c9": {
+  "est_final_delta_ms": -20.0,
+  "verdict": "plausible",
+  "reason": "Rings A/B/C 0.06 s ahead of the human (contacts.py confirms), but ring C is a 1-tick side graze 808->791 at (466.8,101.7,526.8), no boost/turn; car misses the road CP and stops at (988,73,488). Gain only holds if the human's frame touch (771->950, turn -58) is recovered; q8 shows the platform-exit window 31.40-31.70 moves the crossing. Unproven.",
+  "session": "J1112-170513",
+  "utc": "2026-11-12T17:05:36Z"
+ },
+ "e05-lap2:1113000318-e3028285e2": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "ring2exit 26.428 1.36 m but v err 121 (vy 86, vz -59): s9's graze basin again, unchanged by the 25.21 window; no clip that kills vy, no platform",
+  "session": "J1113-000911",
+  "utc": "2026-11-13T00:09:35Z"
+ },
+ "e05-lap2:1113000318-043b8c73e7": {
+  "est_final_delta_ms": 220.0,
+  "verdict": "plausible",
+  "reason": "first pass at lap 3's clip spot (209.7,76.2,87.3) 26.40 at 967 km/h, but pitch -27 vs +83 and a clean pass (vy 123, ring2exit 3.4 m err 139); t5 shows pitch is movable (+2, still climbing). Unproven until it clips and kills vy",
+  "session": "J1113-000911",
+  "utc": "2026-11-13T00:09:35Z"
+ },
+ "e05-lap2:1113003607-34a641103d": {
+  "est_final_delta_ms": 220.0,
+  "verdict": "plausible",
+  "reason": "Nose-up pass (pitch +73) at lap 3's ring-2 clip spot 26.40, 955 km/h, but contacts.py: no ring contact (only the 26.15-26.33 slope touch), clean pass vy 120, then flies off to (1504,313,123): no arch. Best family-1 base so far, clip unproven.",
+  "session": "J1113-004624",
+  "utc": "2026-11-13T00:46:46Z"
+ },
+ "e05-lap2:1113004135-2c7bc8fb0e": {
+  "est_final_delta_ms": 260.0,
+  "verdict": "poor",
+  "reason": "u3: 1.3 m below lap 3's clip point but pitch falls to +54, clean pass, then hits a TubeRoad at 27.41 (870->289) and ends in grass. Near-miss only; u2 is the better base.",
+  "session": "J1113-004624",
+  "utc": "2026-11-13T00:46:46Z"
+ },
+ "e05-lap2:1113023637-60a02dd5d1": {
+  "est_final_delta_ms": 280.0,
+  "verdict": "poor",
+  "reason": "ring2exit 4.5 m off; contacts.py: the ring-2 contact is a 50-tick grind 26.33-26.82 (932->550 km/h), not lap 3's short clip; exit v (164,84,-46) still climbing and heading south, then wanders off east. Proves the third kick can be reproduced, not a carriable arrival.",
+  "session": "J1113-024019",
+  "utc": "2026-11-13T02:40:47Z"
+ },
+ "e05-lap2:1113023637-66d007ba2d": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "plausible",
+  "reason": "ring2exit 1.84 m, clean pass 953 km/h vy 117: same class as 34a6 (no ring contact), but on lap 3's slope-touch timing and attitude (two touches reproduced); best base for the clip (b3 already gets the third kick from it). Unproven past ring 2.",
+  "session": "J1113-024019",
+  "utc": "2026-11-13T02:40:47Z"
+ },
+ "e05-lap2:1113025310-aa7f33366e": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "plausible",
+  "reason": "c2: ring-2 contact is now a 1-tick clip at lap 3's spot (208.1,76.0,89.9), 932->691 (lap 3-like loss, b4 ground 50 ticks), ring2exit 0.78 m. But exit vz -35 (lap 3 +4) and vy 19: downstream (human inputs) flies off to grass at 29.6. Best family-1 base for position; heading still needs ~40 m/s of vz.",
+  "session": "J1113-031729",
+  "utc": "2026-11-13T03:17:58Z"
+ },
+ "e05-lap2:1113031332-bdbbcfa278": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "c3: velocity err 29.8 (vz -7) but a different, 3-tick Metal ring clip 2.7 m low/2.3 m side, no third kick; downstream stops at the arch 27.88 (646->174). Strong local optimum (c4/c5 ~0 improvements). Velocity reference, not a base to carry.",
+  "session": "J1113-031729",
+  "utc": "2026-11-13T03:17:58Z"
+ },
+ "e05-lap2:1113034848-a7689c53e6": {
+  "est_final_delta_ms": 260.0,
+  "verdict": "poor",
+  "reason": "ring2exit 1.02 m, vx/vz match lap 2's post-clip but vy +14 and 4.6 m low; k1 carry stays at y 81, no noseboost touch before the arch. Clip at ~22 deg up pushes south instead of killing vy.",
+  "session": "J1113-035518",
+  "utc": "2026-11-13T03:55:47Z"
+ },
+ "e05-lap2:1113035247-8d58b261c2": {
+  "est_final_delta_ms": 240.0,
+  "verdict": "plausible",
+  "reason": "Line on lap 2's z 86 with pitch 80 before end ring 2, but 5 m low and passes clean (no clip). Base for the lap-2-style upper-rim clip (m2 got y 78.4 but z 83); unproven, still improving.",
+  "session": "J1113-035518",
+  "utc": "2026-11-13T03:55:47Z"
+ },
+ "e05-lap2:1113042219-ef1b6ef641": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "plausible",
+  "reason": "n5: first upper-rim clip on lap 2's pre-clip line (z 84.8, y 79.9), keeps 790 km/h (lap 2 ~715), exit v (218,20,-4) but vy +20 vs -5, roll -165, ring2exit 7.4 m; like h1 (vy +14, k1 no touch before arch) not yet carried; local optimum (n6)",
+  "session": "J1113-043327",
+  "utc": "2026-11-13T04:33:59Z"
+ },
+ "e05-lap2:1113042219-2f42b9daa3": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "n4: same upper-rim clip as n5 but exit vy +26, vz -18, ring2exit 7.75 m; superseded by n5",
+  "session": "J1113-043327",
+  "utc": "2026-11-13T04:33:59Z"
+ },
+ "e05-lap2:1113044630-ccc6e2e7ac": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "First GOOD ring2exit (0.25 m, err 13.3) at lap 3's post-clip state, 645 km/h; but no noseboost on the straight yet (27.01 touch pitch -73, only kills vy) and carried tail stops. Best family-1 base so far; value depends on getting lap 3's 26.76-26.82 nose.",
+  "session": "J1113-051044",
+  "utc": "2026-11-13T05:15:07Z"
+ },
+ "e05-lap2:1113050502-5a1c4ccf27": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "GOOD ring2exit (0.99 m) and reaches lap 3's pre-nose spot with pitch -87, but clip became a 59-tick grind 946->573 (lap 3 ~691) and the 26.88 touch bounces; speed deficit unlikely to recover. Use as attitude reference only.",
+  "session": "J1113-051044",
+  "utc": "2026-11-13T05:15:07Z"
+ },
+ "e05-lap2:1113054901-f35a70c12c": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "First lap-3-style chain from a GOOD ring2exit: straight noseboost 27.00 (->1000), arch touch at 27.61, Turbo reversal ending 28.40 at lap 3's post-reversal velocity (-269,0,-49) 984 km/h. ~0.35 s behind lap 3's 42.55 equivalent, so a lap-3-style launch would cross ~28.60, only ~0.05 s ahead of the human; launch itself not yet found (11 m off, heading SW). Best base for the launch/clip.",
+  "session": "J1113-055333",
+  "utc": "2026-11-13T05:54:55Z"
+ },
+ "e05-lap2:1113055302-60ab93657b": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "q9: turns north at the launch plane but 768 km/h, 4.2 m off, v err 107: the north turn cost 200 km/h. Worse than its parent q8 as a base.",
+  "session": "J1113-055333",
+  "utc": "2026-11-13T05:54:55Z"
+ },
+ "e05-lap2:1113052831-bae9b1053c": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "plausible",
+  "reason": "q3: first straight noseboost after a GOOD ring2exit (635->1000 by 27.02), line 27.63; misses the U-turn itself, but q8 carries it to a lap-3-velocity reversal. Value mostly via q8.",
+  "session": "J1113-055333",
+  "utc": "2026-11-13T05:54:56Z"
+ },
+ "e05-lap2:1113062907-166a1d28ec": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "promising",
+  "reason": "Launch plane 28.385 (-0.275 vs human) v err 1.5 but 8.1 m side; clip plane 29.015 2.1 m off, v err 63 (no sculpture contact). Not carried to platform; if the clip is fixed the ~0.28 s lead suggests platform ~31.1, discounted for unproven clip/flight.",
+  "session": "J1113-063137",
+  "utc": "2026-11-13T06:31:54Z"
+ },
+ "e05-lap2:1113062635-37b18d30c4": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "r8 line: z 86 straight-nose touch pinned; 3 family-2 sessions (u2/k2/g) no uturn crossing at speed",
+  "session": "J1113-175128",
+  "utc": "2026-11-13T17:52:24Z"
+ },
+ "e05-lap2:1113062322-111ec193cd": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Early flip 28.03 but exits NNW into north border at 28.29; no launch. Only value is as r8/r9's parent.",
+  "session": "J1113-063137",
+  "utc": "2026-11-13T06:31:54Z"
+ },
+ "e05-lap2:1113070138-eba8530009": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "promising",
+  "reason": "s9: launch plane 28.404 (-0.256 vs human), 5.76 m side (r9 8.1), v err 7.8, 964 km/h; at x 400 2.2 m N / 1.5 m low of the human clip point (r9 8.6 m N). No sculpture contact yet, so the clip and platform are unproven. Best base for the clip: same time as r9, line much nearer.",
+  "session": "J1113-070848",
+  "utc": "2026-11-13T07:09:10Z"
+ },
+ "e05-lap2:1113073359-16b942ed54": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "First sculpture contact on the early line (28.95), but clip v err 27.4 / 2.97 m; superseded by a6/a7 from it.",
+  "session": "J1113-074736",
+  "utc": "2026-11-13T07:47:59Z"
+ },
+ "e05-lap2:1113073751-a3096d971f": {
+  "est_final_delta_ms": -170.0,
+  "verdict": "promising",
+  "reason": "First GOOD clip ahead of human (29.050, -0.25, 0.65 m, err 9.8) but post-clip grind 859->729 and lands 60 m S of the deck; the clip state is right, the exit needs fixing.",
+  "session": "J1113-074736",
+  "utc": "2026-11-13T07:48:00Z"
+ },
+ "e05-lap2:1113074119-6dc581e56b": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "promising",
+  "reason": "Clip 29.051 0.72 m err 13, no grind, ballistic 809 km/h; contacts.py: hits deck south side (107,93,438) 30.74, 807->420, then off to grass. Needs vz 163->176; 0.25 s at the clip -> platform ~31.13 if landed. Best base.",
+  "session": "J1113-074736",
+  "utc": "2026-11-13T07:48:00Z"
+ },
+ "e05-lap2:1113081843-4926d95673": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "b5 from a7: pre-clip vz 137 (human 142), launch 28.403, but no sculpture contact (2.4 m N at 28.90). Carried as b9 it gets only a light graze and flies west of the deck. A step back from a7, which has the clip; only a near-miss base.",
+  "session": "J1113-082535",
+  "utc": "2026-11-13T08:25:59Z"
+ },
+ "e05-lap2:1113085255-eb8c1f1693": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "human launch velocity 28.403 but 6.35 m N; pinned from the arch exit (s5)",
+  "session": "J1113-175128",
+  "utc": "2026-11-13T17:52:09Z"
+ },
+ "e05-lap2:1113151749-106174a028": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "u6: reversal at 28.03 but 13 m too far south, hits the arch's south side z 58 at 28.22 (992->773); uturn 28.244 at 772 km/h, 16.7 m off: later and slower than parent r8 (28.207, 999). Value is in u2/u9 (nose-down kick at lap 3's spot/time 27.93), not this lead.",
+  "session": "J1113-152502",
+  "utc": "2026-11-13T15:25:21Z"
+ },
+ "e05-lap2:1113163025-de627b1ea7": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "J1113-171359 re-estimate: W1113-163851 showed the border kick pinned; line reaches x112 ~1 m above the trigger wherever it touches, carry fails",
+  "session": "J1113-171359",
+  "utc": "2026-11-13T17:14:34Z"
+ },
+ "e05-lap2:1113182313-a37dfffe01": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "plausible",
+  "reason": "First lap-3-style arch arrival from lap 1 (contacts.py: graze 27.69 at (496.8,75.9,72.6) Metal, 936->921, lap 3's spot/time) and touchdown at lap 3's reversal spot 27.92, but pitch +10 so it slides and stops (916->2); roll pinned at 0 from the 27.02 kick (h8/h9). Worth the arrival if a reversal can be found; unproven.",
+  "session": "J1113-183045",
+  "utc": "2026-11-13T18:31:14Z"
+ },
+ "e05-lap2:1113182314-9b564f7da7": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "Lap 3's 42.10 state at 27.60 (~0.01 s behind) but no arch graze; nose-down at the reversal spot 3.3 m high and flies on east. Superseded by h4.",
+  "session": "J1113-183045",
+  "utc": "2026-11-13T18:31:14Z"
+ },
+ "e05-lap2:1113201012-66f179a017": {
+  "est_final_delta_ms": -20.0,
+  "verdict": "plausible",
+  "reason": "Rolled kick gives lap 3's tumble (ypr at 27.60 ~ lap 3 42.15) and upside-down arch graze, but ~0.08 s behind lap 3 and nose rises after: no reversal. Below h4's -50 on time.",
+  "session": "J1113-201708",
+  "utc": "2026-11-13T20:17:41Z"
+ },
+ "e05-lap2:1113201650-96008222c7": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "contacts.py: the 'graze' is a 50-tick ResonantMetal grind 27.68-28.17, 965->781, pitch -19; car continues east to the border at 28.60 and stops at x 996. Not lap 3's 4-tick light graze; nose -41 at 27.95 is from the grind.",
+  "session": "J1113-201708",
+  "utc": "2026-11-13T20:17:41Z"
+ },
+ "e05-lap2:1113204442-577cbceb11": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "poor",
+  "reason": "a2: clean 1-tick lap-2-style ring-2 clip (no tail grind), but ring2exit 5.65 m off err 49.8, vy +10 -> flies y 83 over the start straight with no straight nose, first touch the arch at 764 km/h; no boost source before the arch. Worth it only as a base for a lower clip (vy<=0).",
+  "session": "J1113-205311",
+  "utc": "2026-11-13T20:53:46Z"
+ },
+ "e05-lap2:1113211951-02981d8c1b": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "b3: lap-2-style ring-2 clip 26.34 but exit vy +16 (human -5), 6.23 m off ring2exit, y 87 over the straight with no touch before 27.2; worse than a2 (577c, +120 poor), not carried",
+  "session": "J1113-213024",
+  "utc": "2026-11-13T21:30:42Z"
+ },
+ "e05-lap2:1113225503-aee50ced1d": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "uturn GOOD 28.134 (-0.41 vs human, 3.5 m, v err 3.9, 972 km/h): lap 3's reversal velocity at lap 3's time; best uturn on the board. Downstream proven by g3/g5 only to the clip.",
+  "session": "J1113-232150",
+  "utc": "2026-11-13T23:22:16Z"
+ },
+ "e05-lap2:1113230816-bb7caf7845": {
+  "est_final_delta_ms": -230.0,
+  "verdict": "plausible",
+  "reason": "launch 28.261 (-0.40 vs human) 0.39 m but v err 25.7 (vz +23, vy -12): not GOOD; clears the arch. Base for g5's clip.",
+  "session": "J1113-232150",
+  "utc": "2026-11-13T23:22:17Z"
+ },
+ "e05-lap2:1113231437-1940fdbe84": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Re-estimated J1113-235916: contacts.py shows a 50-tick sculpture grind 28.82-29.31 (906->707), deck landing 31.21 (0.47 s behind lap 3), no platform CP; launch line pinned by f2's 28.03 kick (W1113-232247 h3-h8).",
+  "session": "J1113-235916",
+  "utc": "2026-11-14T00:00:06Z"
+ },
+ "e05-lap2:1113235904-e1b66654cc": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "uturn GOOD 28.087 by time but heading NW v(-250,-2,104) (f2 -264,0,-54): kick over-rotated, no launch contact, no clip; cannot be carried on as is. Only shows the kick ticks steer the launch line.",
+  "session": "J1113-235916",
+  "utc": "2026-11-13T23:59:39Z"
+ },
+ "e05-lap2:1114003737-22c401b936": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Re-judged (was -300 promising): W1114-003906 a1-a4 show that k7's flat deck landing (tele pitch -12 vs lap 3's -78) is pinned after the launch, because the sculpture is reached at yaw 76 vs 153. It stops on the deck and has no platform. Its 1-tick clip timing is still the best seen, but its attitude is wrong.",
+  "session": "J1114-011439",
+  "utc": "2026-11-14T01:15:06Z"
+ },
+ "e05-lap2:1114003324-06f08aae31": {
+  "est_final_delta_ms": -230.0,
+  "verdict": "plausible",
+  "reason": "Launch GOOD 28.241 on lap 3's line, passes lap 3's clip point at 28.76 but no contact; its continuation k7 found the clip, so worth what k7 shows.",
+  "session": "J1114-003801",
+  "utc": "2026-11-14T00:38:29Z"
+ },
+ "e05-lap2:1114001959-c1c493d88f": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Lap-3-like 56-tick Metal arch U-turn, launch GOOD 28.241 (0.44 m, err 3.7), 0.39 s ahead of the old GOOD launches. No sculpture contact (4 m off); superseded by k6/k7 from it.",
+  "session": "J1114-003801",
+  "utc": "2026-11-14T00:38:29Z"
+ },
+ "e05-lap2:1114000905-f7ca6fbf6a": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "poor",
+  "reason": "Launch 28.233 but 5.6 m side, v err 14.5; superseded by k3 line. No contact.",
+  "session": "J1114-003801",
+  "utc": "2026-11-14T00:38:29Z"
+ },
+ "e05-lap2:1114010947-e53e8e31ac": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Lap 3's pre-clip attitude (153,-33,97) at 28.70, uturn GOOD 28.120, but the launch is 3.4 m off (not GOOD) and it passes 1.4 m over the sculpture with no contact. It is the right tumble but has no clip or deck yet. Base only.",
+  "session": "J1114-011439",
+  "utc": "2026-11-14T01:15:06Z"
+ },
+ "e05-lap2:1114010948-e75c6ebc2a": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "poor",
+  "reason": "A 2-tick clip at 28.78 in lap 3's attitude (contacts.py checked), but too hard: 944->833, exit v (-143,11,181), 26 off. It drops under the deck (y 74 at 30.8) and ends on grass, so it can't be carried as is. It's the near-miss base for an attitude-correct clip; a7 showed that a heavier v term makes it worse.",
+  "session": "J1114-011439",
+  "utc": "2026-11-14T01:15:06Z"
+ },
+ "e05-lap2:1114013803-7cd6bcd37a": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Clip GOOD 28.879 (best yet, 0.42 before human), lap-3 post-clip attitude to 29.5, lands at human spot 30.77 at 822 km/h but pitch -36: no noseboost/platform. Needs the landing rebuilt; c2 shows pitch is movable.",
+  "session": "J1114-015137",
+  "utc": "2026-11-14T01:52:10Z"
+ },
+ "e05-lap2:1114014422-c756905b32": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Same clip 28.879; landing pitch -67 at human spot 30.74 (0.41 early) but 822->98 km/h, no platform. Best base for the landing; c5 (-72) continues it. Unproven: no noseboost yet.",
+  "session": "J1114-015137",
+  "utc": "2026-11-14T01:52:10Z"
+ },
+ "e05-lap2:1114022747-9810c0627a": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Clip GOOD 28.88; lands deck 30.75 (0.40 s before human) in human's landing attitude and noseboosts 818->921, but turns -32 into west border; landing turn unsolved. If the +138 turn is found keeping the boost, platform ~30.97; discounted for the unsolved turn and no carry yet.",
+  "session": "J1114-022824",
+  "utc": "2026-11-14T02:29:00Z"
+ },
+ "e05-lap2:1114022748-68746efb76": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "poor",
+  "reason": "Turn +145 is right but 818->326 slide over 82 ticks; no CP, would reach platform late. Shows turn and boost are not yet compatible in this window.",
+  "session": "J1114-022824",
+  "utc": "2026-11-14T02:29:00Z"
+ },
+ "e05-lap2:1114025332-05f039a665": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "Platform 31.00 at 999 km/h (goal met in time), out v (273,2.5,49) ~ lap 3's (277,0,-7) but vz +49: drifts N, 78-tick scrape 31.36-32.13 989->760, hit at (418,89,550), no ring A. Turn nose pinned from 30.70 (e11). Unproven past the CP; best anchor.",
+  "session": "J1114-030427",
+  "utc": "2026-11-14T03:05:01Z"
+ },
+ "e05-lap2:1114023909-a2aca503f9": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "Platform 30.98 but 830 km/h, roll -129, sliding landing with no kick; hits the platform CP block 31.05, 828->196. Hard to carry on at speed; superseded by e8.",
+  "session": "J1114-030427",
+  "utc": "2026-11-14T03:05:02Z"
+ },
+ "e05-lap2:1114032028-ee334009c9": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "e8's platform 31.00 carried through rings A/B/C 32.21/32.37/32.56 (0.36-0.41 s ahead of human), but nose-up at ~715 km/h into ring C's low south frame -> 148 km/h; fix the ring-C arrival (human pre-touch 32.45 state) and the road at ~34.6 keeps most of the gain",
+  "session": "J1114-034050",
+  "utc": "2026-11-14T03:41:24Z"
+ },
+ "e05-lap2:1114033701-b93f17a8e3": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "same rings as f3, ring-C exit heads NE toward road but only 464 km/h after a frame hit (human 950); ~2 s to the road at half speed eats most of the 0.36 s lead; fix comes upstream of ring C (from f3), not here",
+  "session": "J1114-034050",
+  "utc": "2026-11-14T03:41:24Z"
+ },
+ "e05-lap2:1114041214-9316246aa9": {
+  "est_final_delta_ms": -330.0,
+  "verdict": "plausible",
+  "reason": "platform 30.97 heading E 980; rings A/B/C 32.08/32.20/32.33 at 944 (lap-3 pace +0.08), crosses ring C at lap 3's spot/height, but attitude ypr -161/62/-23 vs lap 3 13/52/-97: no frame touch, 15-tick edge scrape 32.39-32.53 then east to x 954 and stops. Needs the ring-C turn north; best base for it.",
+  "session": "J1114-041901",
+  "utc": "2026-11-14T04:19:46Z"
+ },
+ "e05-lap2:1114040055-6b4964d3a6": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "plausible",
+  "reason": "same CP fix as r3 (platform 30.97, E 980, rings at 943) but crosses ring C 2.5 m high (y 104.5); r3 supersedes it.",
+  "session": "J1114-041901",
+  "utc": "2026-11-14T04:19:46Z"
+ },
+ "e05-lap2:1114045038-8d5130c9d2": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "poor",
+  "reason": "r3 line, platform 30.97, rings to 32.33; first ring-C touch but a frame hit at y108 (6 m high), not nose-first: turn -51 to heading 42 (lap 3 38) yet 941->671, falls 50-80 m short of road CP; air steering (s4) did not recover. Direction right, speed lost.",
+  "session": "J1114-045726",
+  "utc": "2026-11-14T04:57:58Z"
+ },
+ "e05-lap2:1114045453-187c784bd0": {
+  "est_final_delta_ms": -220.0,
+  "verdict": "poor",
+  "reason": "r3 line; 1-tick Metal ring-C touch 1.4 m from lap 3's spot (good place) but pitch +61 vs lap 3 ~52 nose-first: bounces 944->603, turn only -9, no road. s8 (out-v term) no gain. Useful as place-base only; arrival attitude must change.",
+  "session": "J1114-045726",
+  "utc": "2026-11-14T04:57:58Z"
+ },
+ "e05-lap2:1114053229-aa9de4e9ed": {
+  "est_final_delta_ms": -330.0,
+  "verdict": "plausible",
+  "reason": "r3's line (platform 30.97, rings 32.09/32.21/32.33 at 943, lap-3 pace +0.08) with lap 3's ring-C pitch (59 vs 57) but yaw 130 vs 5 and roll -128 vs -107; no ring-C touch, no road CP, stops at x 1335. Pitch fixed, yaw not: same worth as r3 until a touch turns it north.",
+  "session": "J1114-053702",
+  "utc": "2026-11-14T05:37:35Z"
+ },
+ "e05-lap2:1114060439-072c7fd984": {
+  "est_final_delta_ms": -230.0,
+  "verdict": "poor",
+  "reason": "platform 30.97, rings 32.09/32.21/32.33; lightest ring-C touch yet (937->802) but high frame y109, heading 66 vs lap 3 38, flies on east to (955,79,738) at 34.96, ~200 m from road CP; no road. Better than s1 (-200) on speed only.",
+  "session": "J1114-061303",
+  "utc": "2026-11-14T06:13:43Z"
+ },
+ "e05-lap2:1114063852-5c92716682": {
+  "est_final_delta_ms": -280.0,
+  "verdict": "plausible",
+  "reason": "Platform 30.97 = r3; ring C at 942 with lap 3's yaw/pitch/z at 32.28 but y 104.4 (+2.3) and roll 120 off; no touch, no road. Same unproven r3 line; slightly below r3/t4 since the Y family loses height/roll.",
+  "session": "J1114-064934",
+  "utc": "2026-11-14T06:50:22Z"
+ },
+ "e05-lap2:1114072112-6929ffe4e3": {
+  "est_final_delta_ms": 350.0,
+  "verdict": "poor",
+  "reason": "Platform 30.97 (goal met) carried to road but at 35.46 (+0.46 vs human 35.00, +1.27 vs target), 380 km/h roll -69 after hitting the CP block: the 0.4 s platform gain is lost in ring C->road. Valuable as proof the r3 line reaches road; the arrival itself is poor.",
+  "session": "J1114-072607",
+  "utc": "2026-11-14T07:26:40Z"
+ },
+ "e05-lap2:1114075817-5ab81489e5": {
+  "est_final_delta_ms": 600.0,
+  "verdict": "dead",
+  "reason": "road 35.45 (w6 35.46) but lands nose-up pitch +66 on the CP block and bleeds to 29 km/h: not continuable; the U-turn speed/attitude is set by the ring-C touch, not 34.40+",
+  "session": "J1114-080310",
+  "utc": "2026-11-14T08:03:34Z"
+ },
+ "e05-lap2:1114083504-13bb5e423f": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "poor",
+  "reason": "first nose-down ring-C crossing (pitch -67) at 944, but 6.7 m high (y 108.7), no touch, no road; height and pitch trade (y2/y4)",
+  "session": "J1114-083910",
+  "utc": "2026-11-14T08:39:47Z"
+ },
+ "e05-lap2:1114083505-bb0b958bd0": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "poor",
+  "reason": "1-tick nose-down south-frame touch 32.31 keeps 810 km/h but turns only -22 (lap 3 -52), flies NE, no road CP; superseded by y8",
+  "session": "J1114-083910",
+  "utc": "2026-11-14T08:39:47Z"
+ },
+ "e05-lap2:1114083851-a35ab0f33e": {
+  "est_final_delta_ms": -230.0,
+  "verdict": "plausible",
+  "reason": "best ring-C touch on r3 line so far: 1-tick south-frame touch, 944->811 (s1 671), turn -27 vs lap 3 -52, still improving; no road CP yet, still 7 m high",
+  "session": "J1114-083910",
+  "utc": "2026-11-14T08:39:47Z"
+ },
+ "e05-lap2:1114091033-df33b0b9a1": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "z1 from y8: ring-C south-frame touch 32.31 faster (843 vs y8 811) but turn pinned at -25 (lap 3 -52); flies NE, no road CP. z2 (exit v aimed at CP) unchanged -> y-line south-frame touch can't make the north turn. Platform 30.98. Not continuable to road as is; estimate assumes a different ring-C contact.",
+  "session": "J1114-091530",
+  "utc": "2026-11-14T09:16:09Z"
+ },
+ "e05-lap2:1114094525-191302fa3d": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "a4: lap 3 ring-C spot/yaw at 32.31 but pitch 83 (lap3 57), roll 69; bounces 945->532, no turn, no road; not continuable",
+  "session": "J1114-095327",
+  "utc": "2026-11-14T09:54:02Z"
+ },
+ "e05-lap2:1114095047-9632564a02": {
+  "est_final_delta_ms": -180.0,
+  "verdict": "poor",
+  "reason": "a6: 1-tick Metal ring-C touch at lap 3's spot 32.32, 942->811 but turn -10 (lap3 -52), flies NE, no road CP; outcome score stalled (a7 +120 s no change)",
+  "session": "J1114-095327",
+  "utc": "2026-11-14T09:54:02Z"
+ },
+ "e05-lap2:1114102036-d995a61e6a": {
+  "est_final_delta_ms": -180.0,
+  "verdict": "poor",
+  "reason": "a6 + exit-v score: same 1-tick ring-C touch 32.32, 846 km/h (a6 811) but turn -9 (lap 3 -52), pitch 72, flies NE, no road CP; a6 basin pinned at -10. Not continuable as is.",
+  "session": "J1114-103223",
+  "utc": "2026-11-14T10:32:52Z"
+ },
+ "e05-lap2:1114102425-c0ff5d06dd": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "ring C 32.33 at 926 km/h with lap 3's roll and spot, but yaw 163 vs lap 3 5, pitch 82, turn -2; kick-only yaw fix (b6) falls to family R. Speed kept, heading wrong; no road CP.",
+  "session": "J1114-103223",
+  "utc": "2026-11-14T10:32:52Z"
+ },
+ "e05-lap2:1114110049-cd779c8f1f": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "poor",
+  "reason": "Human lap-2 line minus gas release: ring C 32.90 (-0.02), touch 807->1000, but exit heading 46 deg lands on grass 110 m SE of road CP at 34.78; heading pinned by pre-32.39 approach (g6-g9, h2). Platform 31.38 = human, so even carried on the gain is only ring-C exit speed (~tens of ms), far from -520.",
+  "session": "J1114-111004",
+  "utc": "2026-11-14T11:10:35Z"
+ },
+ "e05-lap2:1114114553-d42821171b": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "First ring-B turning contact (32.19, 947->848, turn -23) at near-target ring pace, but exit heading 70 vs ~38 needed, lands on grass east of road CP. New contact type worth one more session (add ring-C turn after it); ring-C basins on r3 have all stayed poor.",
+  "session": "J1114-114603",
+  "utc": "2026-11-14T11:46:33Z"
+ },
+ "e05-lap2:1114125223-c6335778fe": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Road 35.10 at 309 km/h after sliding on the CP block 20 m west of the human's Rubber spot, yaw 120-150 vs human -75; slower and worse than a2aa (34.99, 535). Value is the ring-C exit (970 km/h, heading 35), but it's still the human line: at best about human pace +-0.05 at the road, far from the 34.19 target.",
+  "session": "J1114-125916",
+  "utc": "2026-11-14T12:59:58Z"
+ },
+ "e05-lap2:1114153002-c94a48923f": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Platform 31.04 (-0.34 vs human) with lap 3's pre-landing yaw: the first platform arrival of family 2. Exits east at 819 km/h, 20 m north of lap 3's z 523 line (lap 3 954 km/h), so the ring-C geometry is untested. The worker reports the score still improving at 200 s. Not yet carried to ring C or road.",
+  "session": "J1114-153024",
+  "utc": "2026-11-14T15:31:00Z"
+ },
+ "e05-lap2:1114152606-2f3f7c8e87": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "Clip waypoint with lap 3's pre-landing yaw/pitch (84,-70 vs 79,-77). It hits the north border with no platform CP on its own; its worth is shown by its child s7 (platform 31.04).",
+  "session": "J1114-153024",
+  "utc": "2026-11-14T15:31:00Z"
+ },
+ "e05-lap2:1114160824-ff2f8ddb3f": {
+  "est_final_delta_ms": -180.0,
+  "verdict": "plausible",
+  "reason": "Platform 31.13 (-0.25 vs human) at 983 km/h nose-down on the 75-deg kick, slides east at 970 and lifts off the north border at 31.55 at 910-926 km/h, y 97/z 545 at x 389: ~2 m low and 4 m north of ring A. Faster and closer to lap 3's line than s7 (819 km/h); search still improving. Not carried to ring A or road yet.",
+  "session": "J1114-160841",
+  "utc": "2026-11-14T16:09:18Z"
+ },
+ "e05-lap2:1114160619-ef56c0c339": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "Same 75-deg kick as a8, platform 31.13 at 954 km/h, lap-3-like nose-down slide at 910-960, but runs into the north border at 31.6 with no lift-off found (a7). Superseded by a8, which lifts off from this line.",
+  "session": "J1114-160841",
+  "utc": "2026-11-14T16:09:18Z"
+ },
+ "e05-lap2:1114160619-543452e1ba": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "s7's platform 31.04 plus a 2nd deck kick to vy +22, but only 800 km/h east and ~4 m under ring A at x 400; a ring-A refit (a3) stayed in the same basin. Slower than the 75-deg line.",
+  "session": "J1114-160841",
+  "utc": "2026-11-14T16:09:18Z"
+ },
+ "e05-lap2:1114164213-fffded81ce": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "poor",
+  "reason": "b6: a8 line, platform 31.13 (target 30.90), ring A 32.30 but hits the rim (399,104,533) 874->514 and climbs away, no ring C/road; lift-off vz pinned ~-23 so the line meets the rim at z 532-535. Diagnostic near-miss, not better than a8.",
+  "session": "J1114-164558",
+  "utc": "2026-11-14T16:46:31Z"
+ },
+ "e05-lap2:1114165248-e2bebd6c07": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Clears ring A rim (b6 hit it): rings A/B/C 32.32/32.47/32.61, 0.31 s ahead of human, but 834->790 km/h (lap 3 ~918 at C) and no ring-C touch, flies east. Best base through the rings on the a8 line; needs a turning ring-C touch with more entry speed.",
+  "session": "J1114-172248",
+  "utc": "2026-11-14T17:23:26Z"
+ },
+ "e05-lap2:1114171453-037703ff42": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "Ring-C turning touch at lap 3's spot (461,101,525) 32.62 but 783->734, turn -40, heading 55 (road needs ~37); exit vz pinned ~116 (c4-c7), turn trades against speed. No road CP; needs a second contact or more entry speed.",
+  "session": "J1114-172248",
+  "utc": "2026-11-14T17:23:26Z"
+ },
+ "e05-lap2:1114175034-354edb4013": {
+  "est_final_delta_ms": -130.0,
+  "verdict": "plausible",
+  "reason": "c3 minus the human gas release: rings A/B/C 32.34/32.48/32.62 (~0.30 ahead of human), ring-C touch keeps 821 km/h (c3 734) but exit heading 48.7 deg vs road's ~37; passes 130 m south of road CP. Real gain over c3; still needs ~12 deg more turn (second contact or pre-touch heading).",
+  "session": "J1114-175951",
+  "utc": "2026-11-14T18:00:32Z"
+ },
+ "e05-lap2:1114191054-afabf269ca": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "First ring-C exit on the road heading (37.3 deg, 828 km/h, rings 0.30 s ahead of human). No road CP: passes the trigger x at 35.00 (human 35.00, target 34.19) at y 11, too low, grazing grass at 34.8. If a height fix holds the time, road ~34.85-34.95, about human pace, so roughly 0.1 s carried to the line, not lap-3 pace",
+  "session": "J1114-191355",
+  "utc": "2026-11-14T19:14:25Z"
+ },
+ "e05-lap2:1114194907-9ff083a894": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Road 35.05 (+0.05 vs human) at 776 km/h nose-level, but no U-turn: goes on east along z 955 and is at 395 km/h by 35.20. Only worth something if a U-turn off the block is found from it; otherwise behind the human lap.",
+  "session": "J1114-195122",
+  "utc": "2026-11-14T19:51:50Z"
+ },
+ "e05-lap2:1114194040-afbac9072c": {
+  "est_final_delta_ms": 600.0,
+  "verdict": "dead",
+  "reason": "Road 35.09 but slides to a stop on the block (84 km/h at 35.8); cannot be carried on. Superseded by its child g8.",
+  "session": "J1114-195122",
+  "utc": "2026-11-14T19:51:50Z"
+ },
+ "e05-lap2:1114194041-0454a936c1": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "No road CP. Family-2 line reaching the human's block spot (764,27.9,923) at 34.90 (human 34.85) but at 786 vs 922 km/h and upside down, so it dives under the block. Best family-2 base for the block contact if the attitude can be fixed; on its own behind the human.",
+  "session": "J1114-195122",
+  "utc": "2026-11-14T19:51:50Z"
+ },
+ "e05-lap2:1114201903-2fc9ff4261": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Road 35.06 (+0.06 vs human) at 744 km/h; first family-2 reversal west off the block wall, but at 480 km/h (lap 3 leaves at 630->1000) and it misses end ring 1 entirely (grass at 46.99). Shows the U-turn exists, not that it pays; carry to end ring 1 before rating higher.",
+  "session": "J1114-203124",
+  "utc": "2026-11-14T20:31:55Z"
+ },
+ "e05-lap2:1114202840-ae7485a1ac": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Road 35.08 at 486 km/h after bouncing off the block border at the human's spot (773,28,931) with g8's attitude; no U-turn. Value is as a base: v3 (unsubmitted) already gives it the human attitude at 781 km/h, still slows to 499 and goes east.",
+  "session": "J1114-203124",
+  "utc": "2026-11-14T20:31:55Z"
+ },
+ "e05-lap2:1114205726-c495902398": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Road 35.06 at 749 km/h (+0.87 vs target), same arrival as u1. Block reversal keeps 485 km/h but climbs to y 66 and flies 7 s to grass at 42.85, no end ring 1 (human 39.52). Not carriable as is; family-2 ~780 km/h entry does not U-turn on the block.",
+  "session": "J1114-210755",
+  "utc": "2026-11-14T21:08:21Z"
+ },
+ "e05-lap2:1114233132-179b1c3db1": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "Re-rated J1115-012838: its best child b1 has failed the block U-turn in two sessions (bistable border height, slides east or under). Road 34.93 at 902 but nothing carried to end ring 1.",
+  "session": "J1115-012838",
+  "utc": "2026-11-15T01:29:25Z"
+ },
+ "e05-lap2:1115000116-e6a10cc142": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "Re-rated J1115-012838: two sessions (c2/d/e and W1115-005219 s1-s9, ~15 refits) found no U-turn from b1's block arrival. With the human attitude the border height is bistable (-2 m: under the border, 941->447; +1.4 m: slides east ~490). Speed is right (937) but no carried-on arrival; worth human pace +0.15 until one reaches end ring 1.",
+  "session": "J1115-012838",
+  "utc": "2026-11-15T01:29:25Z"
+ },
+ "e05-lap2:1115000117-984f19b405": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "c2: rough U-turn from b1 (34.40-35.25). Reverses at 35.00 off the east wall but leaves at 666 km/h heading (-181,3,-35), not lap 3's (-226,4,-155), climbs to y 90 and bleeds to 350 km/h, grass at 46.99; no end ring 1. Arrival cannot be carried on as is; b1 is the base, not c2.",
+  "session": "J1115-001142",
+  "utc": "2026-11-15T00:12:12Z"
+ },
+ "e05-lap2:1115003838-2e7e91cbfe": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "Launch GOOD 28.239 at 999 km/h (same as k6 06f0, which was never carried), but the sculpture clip is hard: 28.76, 978->532 km/h, the clip crossing is off (miss 5.4 m, v err 107), no platform. As it stands the arrival can't be carried on. It is worth something only as a base for a reversal/launch-attitude search. 9 searches show that the 999 launch and a soft clip are paired against each other on this reversal.",
+  "session": "J1115-004904",
+  "utc": "2026-11-15T00:49:45Z"
+ },
+ "e05-lap2:1115015927-921055fc0e": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "road 34.94 at 901 but 7 m N of lap 3's line, border hit low, goes east 351; U-turn outcome search pinned ~400 m/s off. Same value as b1.",
+  "session": "J1115-020721",
+  "utc": "2026-11-15T02:07:45Z"
+ },
+ "e05-lap2:1115015928-a1f96bc408": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "road 34.97 on lap 3's line with lap 3's attitude at 909, but 1.8 m low and goes east; t6 U-turn search pinned 400 off, t9/t10 (lap 3 spot+attitude+height) still east. No U-turn from this arrival at 909 km/h.",
+  "session": "J1115-020721",
+  "utc": "2026-11-15T02:07:45Z"
+ },
+ "e05-lap2:1115031557-34824a3574": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Road 34.94 at 770 like b1/c2, but the block exit climbs (y 100 at 36.6, 550 km/h) with no end ring 1. r7's vel.y<10 condition found nothing in 349k, so this westward exit can't be flattened from b1's arrival. Same class as u1/b2/c2; worth no more than c2 (+200) until a flat exit is shown.",
+  "session": "J1115-032028",
+  "utc": "2026-11-15T03:20:51Z"
+ },
+ "e05-lap2:1115034955-d710dbba34": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "dead",
+  "reason": "Human line to 35.40 + grass search: ER1 39.48 (-0.04) at y 44 misses the bluewall; no ER2 in a4 207k, a6 scripted, a9 y<43.3 variant. Not carryable; worth at most the human's lap (0), the grass alone holds ~0.04.",
+  "session": "J1115-035742",
+  "utc": "2026-11-15T03:58:02Z"
+ },
+ "e05-lap2:1115042501-0689d832a6": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "Road 34.98 (human 35.00, -20) on the human/b1 line, so the platform and rings are only human pace. Its value is the block U-turn: lap 3's two-hit model, out west at 998 km/h v(-252,-1,-116) against the human's 871 v(-236,4,-52), flat at 960. But the exit is 25 deg south of west and flies at y~33 south of the human grass line. w7 ended 70 m off lap 3's grass spot, and w8 only reached the human spot by bleeding to 702 km/h. Not carried to end ring 1, so only part of the 128 km/h survives. Best road-exit base so far for road->endring1, not for the road CP time.",
+  "session": "J1115-043543",
+  "utc": "2026-11-15T04:36:26Z"
+ },
+ "e05-lap2:1115050825-aa8e62a7ca": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "J1115-051208: road 34.98 (human pace) via w5's west U-turn, grass noseboost to 1000, ER1 39.44 (-0.08) at 820 km/h y45, but exits ER1 ~30 m/s more westward than human; x9 air-only can't re-aim, so ER2 unproven. Value is the hand-off past road, not a road-CP gain (+0.79 vs target).",
+  "session": "J1115-051208",
+  "utc": "2026-11-15T05:12:36Z"
+ },
+ "e05-lap2:1115054756-e633abf9ce": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "w5 road 34.98 (human pace) carried to ER1 39.34 (-0.18) at 882 km/h, but vx -63 (~17 deg W of human), no RoadMain bounce, no ER2; ER1 gain unproven past ER2. Road gap is upstream.",
+  "session": "J1115-054821",
+  "utc": "2026-11-15T05:48:52Z"
+ },
+ "e05-lap2:1115053612-8d48b4ca8c": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "Same w5/x8 line, ER1 39.38 at 854, heads 17 deg W, no ER2; dominated by y7.",
+  "session": "J1115-054821",
+  "utc": "2026-11-15T05:48:52Z"
+ },
+ "e05-lap2:1115061457-882397239a": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "dead",
+  "reason": "Road 34.95 (-0.05 vs human) but block arrival with wrong roll bounces east at 360 km/h; b5 (w4 U-turn score) and b6 (w3 attitude score) both stayed east. Same east-bounce class as b1/p5/g8 refits; the ring-C exit-speed gain (850 vs 826) does not reach the road CP faster than w5 (34.98, carried to ER1).",
+  "session": "J1115-062642",
+  "utc": "2026-11-15T06:27:10Z"
+ },
+ "e05-lap2:1115074142-6f5b18ee4f": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "r3 line (platform 30.97, ring C 32.34); first r3-line ring-C touch turning toward the road (-38) but 929->740 and y 110 (8 m high); passes 34.96 at (860,61,818), no road CP. Lap 3's touch gains (919->1000); this loses 190 km/h. Base for a height-down step only.",
+  "session": "J1115-074157",
+  "utc": "2026-11-15T07:42:21Z"
+ },
+ "e05-lap2:1115092656-260f1bf629": {
+  "est_final_delta_ms": 1350.0,
+  "verdict": "poor",
+  "reason": "Launch GOOD 28.301 at 998 km/h via lap 3's reversal shape (out v -260,0,-45), but 0.06 s behind a1/k6's 999 launches at 28.24 and the clip is hard (28.82, -209 km/h), no platform; h6/h7 found no soft clip from it. Value is the reversal shape as a base, not a time; nothing carried past clip.",
+  "session": "J1115-093344",
+  "utc": "2026-11-15T09:34:17Z"
+ },
+ "e05-lap2:1115101049-1dc5e0e5cf": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "Clip GOOD 28.923 (0.06 m, 894) on h5's 998 launch line, deck noseboost 839->935 at 30.75, but it turns north into the north border at 31.0, no platform. Clip is 0.04 s behind c94a's 28.880 (platform 31.04); worth it only if the deck turn goes NE like lap 3.",
+  "session": "J1115-101107",
+  "utc": "2026-11-15T10:11:43Z"
+ },
+ "e05-lap2:1115100154-71e965ebab": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Clip GOOD 28.923; nose-down deck landing 30.70 bounces NW, no platform. Superseded by j8.",
+  "session": "J1115-101107",
+  "utc": "2026-11-15T10:11:43Z"
+ },
+ "e05-lap2:1115095721-8c55e1c496": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Clip GOOD 28.923 (0.15 m, 896); deck contact 30.7 16 m south of lap 3's, no platform. Base for j5/j8, superseded.",
+  "session": "J1115-101107",
+  "utc": "2026-11-15T10:11:43Z"
+ },
+ "e05-lap2:1115094732-429a8a7566": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "First GOOD soft clip on the 998 line (28.924, 0.37 m, v err 9.3, near the limit), no platform. Superseded by j4/j8.",
+  "session": "J1115-101107",
+  "utc": "2026-11-15T10:11:43Z"
+ },
+ "e05-lap2:1115094233-4936d59b23": {
+  "est_final_delta_ms": 500.0,
+  "verdict": "poor",
+  "reason": "Clip off (1.75 m, v err 22.7), 2-tick soft clip, no platform. Superseded.",
+  "session": "J1115-101107",
+  "utc": "2026-11-15T10:11:44Z"
+ },
+ "e05-lap2:1115104744-86cc2c3f8c": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "promising",
+  "reason": "clip GOOD 28.923; deck kick 30.88 to 1000 km/h heading 54 deg NE, reaches x109 z543 at 31.10, ~3 m north of platform CP; a slightly more easterly kick should take CP ~31.12 (human 31.38) at ~1000 km/h heading toward ring A. Not yet carried; first j-line arrival that turns NE at speed.",
+  "session": "J1115-104808",
+  "utc": "2026-11-15T10:48:39Z"
+ },
+ "e05-lap2:1115104424-36a97cf4cc": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "clip GOOD; deck kick NE (v 80,2,266) at 999 but into north border at 31.03, no platform; superseded by k7 which is further east.",
+  "session": "J1115-104808",
+  "utc": "2026-11-15T10:48:39Z"
+ },
+ "e05-lap2:1115104043-bbf486749e": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "j8 with more search: same clip GOOD 28.923, noseboost 945 but still north into the border; base for k6/k7, superseded.",
+  "session": "J1115-104808",
+  "utc": "2026-11-15T10:48:39Z"
+ },
+ "e05-lap2:1115104043-3a5d65c3d6": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "roll term: landing roll nearer lap 3 but bounces NW off deck at 800 with no noseboost; landing 15 m south of lap 3's; worse than k1.",
+  "session": "J1115-104808",
+  "utc": "2026-11-15T10:48:39Z"
+ },
+ "e05-lap2:1115105621-f8b0717baa": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "platform 31.05 at 982 (k7 missed it); superseded by m2 which carries it through rings A/B/C; no road",
+  "session": "J1115-112717",
+  "utc": "2026-11-15T11:27:58Z"
+ },
+ "e05-lap2:1115110204-4b8c7ce8c3": {
+  "est_final_delta_ms": -170.0,
+  "verdict": "plausible",
+  "reason": "rings A/B/C 32.26/32.40/32.55, 0.37 ahead of human, but 794 km/h ring-C entry (lap 3 918), attitude wrong, no touch, goes east; road unproven",
+  "session": "J1115-112717",
+  "utc": "2026-11-15T11:27:58Z"
+ },
+ "e05-lap2:1115111911-53e9d65951": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "poor",
+  "reason": "base only: pre-touch 6 m high (y 108), ypr (30,35,-128), no ring-C touch; superseded by m6",
+  "session": "J1115-112717",
+  "utc": "2026-11-15T11:27:58Z"
+ },
+ "e05-lap2:1115112404-fcf6e58660": {
+  "est_final_delta_ms": -190.0,
+  "verdict": "plausible",
+  "reason": "best ring-C pre-touch so far: 32.50 at y 103, pitch 60 roll -116 (lap 3 57/-107) but yaw 51 vs 5; m7 yaw fix became a hard frame hit; entry 789 km/h; no road yet",
+  "session": "J1115-112717",
+  "utc": "2026-11-15T11:27:58Z"
+ },
+ "e05-lap2:1115123316-d4c0ee5b47": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "First run with lap 3's nose-down deck slide and slide pop (31.25 vy +27 at 932 vs lap 3 +25 at 955), but platform 31.15 is behind m1 31.05/c94a 31.04 and vz +38 (lap 3 0.4) sends it north of ring A into the x 412 wall. A base for the pop, not an arrival; needs the kick moved to lap 3's x 85 z 522.",
+  "session": "J1115-124204",
+  "utc": "2026-11-15T12:42:34Z"
+ },
+ "e05-lap2:1115165431-88cebfd2d3": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Clip GOOD 28.878 at 873 with lap 3's pre-landing attitude, but path is set by the soft clip exit (vz<=175): lands 30.75 at (79.5,90.3,487.7), 26 m S of lap 3, into the north wall, no platform. Base for a4's launch-stage exit, not progress.",
+  "session": "J1115-170457",
+  "utc": "2026-11-15T17:05:28Z"
+ },
+ "e05-lap2:1115181728-89fd466471": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "Platform 31.17 (p2 31.15, m1 31.05). Has lap 3's deck pop (31.35-31.40 vy +23 at 929) with kick vz cut to +17 (p2 +38, lap 3 ~0), but still 6 m north of the rings and hits the ring-C frame at x 410 z 541. No rings, no road. Best family-3 pop base, not progress at the focus.",
+  "session": "J1115-182002",
+  "utc": "2026-11-15T18:20:33Z"
+ },
+ "e05-lap2:1115181728-785bdfff03": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "Platform 31.18, kick vz +18.6 but flat slide with no pop; bleeds to 635 km/h by x 439. No lift for ring A; useful only as q7's base.",
+  "session": "J1115-182002",
+  "utc": "2026-11-15T18:20:33Z"
+ },
+ "e05-lap2:1115185441-4efd1cd9e8": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "Platform 31.22 (human 31.38, pace 30.90) with lap 3's kick v at lap 3's z, but no pop: slides under the rings at 690 km/h, no road. r8 found no pop from the slide alone. Same failure as q4 (-50 poor), better line.",
+  "session": "J1115-185724",
+  "utc": "2026-11-15T18:57:56Z"
+ },
+ "e05-lap2:1115191028-f272cc601c": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "Family 3 from r6: vz~0 kick (276,1,4.5) 993 and now a pop (vy +23 at x 170, 936), platform 31.13 (behind c94a 31.04). But ~4 m low at ring A (y 98 at x 392), hits the lower frame and stops dead: cannot be carried on as is.",
+  "session": "J1115-193508",
+  "utc": "2026-11-15T19:35:41Z"
+ },
+ "e05-lap2:1115192854-6b84e523f4": {
+  "est_final_delta_ms": -70.0,
+  "verdict": "poor",
+  "reason": "From s2: pop at lap 3's spot x~155 (vy +20.5 at 955), flat vz 4 along z 520-523, platform 31.13. Best family-3 pop so far, but y 98.6 at x 394, under ring A's lower frame, stops dead; s7 shows the ring-A height is set before the pop (slide height/kick), so needs ~+4 m from upstream.",
+  "session": "J1115-193508",
+  "utc": "2026-11-15T19:35:41Z"
+ },
+ "e05-lap2:1115204109-3b1f8cfb43": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Rings A/B/C 32.10/32.22/32.34 at 908 km/h, at lap 3's ring-C touch place 1 m high with lap 3's yaw (+0.09 vs lap 3 pace). But it doesn't touch the frame, and pitch 89 (lap 3 57) and roll are off, so it flies east with no road. u7/u8 show the pitch is pinned on this deck kick. The best ring-C hand-off so far. It's worth this only if a frame touch can be made.",
+  "session": "J1115-205036",
+  "utc": "2026-11-15T20:51:07Z"
+ },
+ "e05-lap2:1115212754-685b5da824": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "u5 line (platform 30.97, rings 0.54 ahead); first ring-C Metal touch but 919->702 nose-up pitch +80, turn -20 only (lap 3 gains to 1000, -52). Same speed-loss pin as d11/m-series; no road.",
+  "session": "J1115-213134",
+  "utc": "2026-11-15T21:32:18Z"
+ },
+ "e05-lap2:1115212754-453cd3d8eb": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "u5 line, ring-C pre-touch attitude nearer lap 3 (pitch 61 v 57, 912 km/h) but vz -30, roll 180, no touch, flies east; vz/pitch trade off (a7). No road.",
+  "session": "J1115-213134",
+  "utc": "2026-11-15T21:32:18Z"
+ },
+ "e05-lap2:1115220308-039369e11d": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "poor",
+  "reason": "Best ring-C entry on the u5/a4 line (941 km/h, lap 3 918), but a glance: 941->834, out vz +57, heading 76 vs lap 3 38, flies east, no road CP. b2-b7 show exit vz pinned ~+50 on this line; not carryable as is.",
+  "session": "J1115-220942",
+  "utc": "2026-11-15T22:10:01Z"
+ },
+ "e05-lap2:1115231612-465e5c353c": {
+  "est_final_delta_ms": 600.0,
+  "verdict": "poor",
+  "reason": "Stage-1 base only: reversal at lap 3's place (28.15, 961 km/h) but exits vz -51.5, z 3-4 m low by x 521, hits arch block, no launch crossing; superseded by s5.",
+  "session": "J1115-232410",
+  "utc": "2026-11-15T23:24:36Z"
+ },
+ "e05-lap2:1115232057-83c0461b14": {
+  "est_final_delta_ms": 580.0,
+  "verdict": "plausible",
+  "reason": "Reversal now matches lap 3's z and vz (-47.5) and pops vy +51 over the arch block at 898 km/h, but no launch: vz stays -45 where lap 3 turns to +145, so no northward exit. Best stage-2 base on 6929 line; worth only what a launch from it shows.",
+  "session": "J1115-232410",
+  "utc": "2026-11-15T23:24:37Z"
+ },
+ "e05-lap2:1115235207-c3772da2db": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "first real launch on s1/s5 line on lap 3's time, but vy 74 vs 54: 5.5 m high at the sculpture, hit 895->295; no carry",
+  "session": "J1116-000057",
+  "utc": "2026-11-16T00:01:35Z"
+ },
+ "e05-lap2:1115235646-87917affe2": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "launch GOOD 28.277 and lap 3's 43.20 state at 28.75 on lap 3's time, but the clip is too hard (978->493) and v7's clip-only window found nothing; the platform's already met by q3/m1, so the value is a second line to the road",
+  "session": "J1116-000057",
+  "utc": "2026-11-16T00:01:35Z"
+ },
+ "e05-lap2:1116003128-5a0adfb03e": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "GOOD clip 28.914 but drags along sculpture 946->752, lands on slope 30.70, no platform; base only",
+  "session": "J1116-003855",
+  "utc": "2026-11-16T00:39:27Z"
+ },
+ "e05-lap2:1116003128-e7ddf23c29": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "plausible",
+  "reason": "one-tick clip 941->829 like lap 3 but over-turned v(-147,10,176), 826 km/h, miss 1.98 m; lands slope, stops on CP block, no platform. Best base for family-3 line from v6",
+  "session": "J1116-003855",
+  "utc": "2026-11-16T00:39:27Z"
+ },
+ "e05-lap2:1116011421-5a673fbde1": {
+  "est_final_delta_ms": 140.0,
+  "verdict": "poor",
+  "reason": "p5's line with deck/rings reworked from 31.20: road 34.93 unchanged (target 34.19), block hit now on the Rubber border 1.5 m from lap 3's hit 1 and keeps 547 km/h (p5 350), but still exits east with no U-turn/ER1; contact-only search from it (b1) also goes east. Better bugcp base than p5, not yet a carried arrival.",
+  "session": "J1116-011716",
+  "utc": "2026-11-16T01:17:38Z"
+ },
+ "e05-lap2:1116014621-69cd0cb7ff": {
+  "est_final_delta_ms": 140.0,
+  "verdict": "poor",
+  "reason": "Block arrival in lap 3's attitude (ypr -168,-3,68; v 153,-59,200; 931) but ~3 m N / 1 m low of hit 1; lands on block top 931->416 and goes east, road 34.93 same as a9, no U-turn (f3 contact-only also east). Useful as attitude hand-off base only.",
+  "session": "J1116-015459",
+  "utc": "2026-11-16T01:55:19Z"
+ },
+ "e05-lap2:1116030459-5a2a72cd3c": {
+  "est_final_delta_ms": 180.0,
+  "verdict": "poor",
+  "reason": "lap 3's deck line from m1 (ring A at lap 3's point, 907 km/h) but no ring-C touch, flies east; base for the nosebug, not an arrival that carries on",
+  "session": "J1116-031154",
+  "utc": "2026-11-16T03:12:35Z"
+ },
+ "e05-lap2:1116030459-854aaf3c7f": {
+  "est_final_delta_ms": 160.0,
+  "verdict": "poor",
+  "reason": "lap 3's pre-touch attitude at ring C but ~1 m high, no touch, flies east; superseded by c3",
+  "session": "J1116-031154",
+  "utc": "2026-11-16T03:12:35Z"
+ },
+ "e05-lap2:1116031133-e423ecbe9e": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "plausible",
+  "reason": "nearest yet to lap 3's ring-C pre-touch state (height and attitude match, 894 km/h) but 2.8 m north, no touch, flies east; search was still improving; value depends on the touch actually turning toward road",
+  "session": "J1116-031154",
+  "utc": "2026-11-16T03:12:35Z"
+ },
+ "e05-lap2:1116060503-6532bd7c59": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Family-1 lap-2-style ER2 clip: ring2exit 26.371 but 6.4 m off (4.9 up), exit vy +11.7 pinned; 51-tick grind 948->660, then 27.64 touch nose-up 649->180 at (455,74.6,66.5): no noseboost, no arch. Arrival cannot be carried as is; only the clip spot is new.",
+  "session": "J1116-061545",
+  "utc": "2026-11-16T06:16:25Z"
+ },
+ "e05-lap2:1116064346-3a0e7320ec": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "GOOD ring2exit 26.371 1.51 m, v(189,3,10) 683 km/h: lap 3's north-rim exit with no grind, vy +3. Like ccc6/6b49 (6b49 reached platform 30.97). Uncarried: a1's tail slides on the straight at 557 km/h pitch -31; needs a nose-down stage then noseboost. Roll 50 is a risk.",
+  "session": "J1116-065234",
+  "utc": "2026-11-16T06:53:03Z"
+ },
+ "e05-lap2:1116072218-16293e3074": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "GOOD ring2exit 26.371 1.43 m 696 km/h, a hair better than c4 (+150) and rotates nose-down earlier, but meets the straight ~27.05 at pitch -53 and slides with no noseboost; n7/n8 converge back to the same line, so the 25.21-26.34 clip window is pinned. Not carried to platform; worth c4's estimate, no more.",
+  "session": "J1116-073209",
+  "utc": "2026-11-16T07:32:39Z"
+ },
+ "e05-lap2:1116080610-de68f18257": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "s2: ring2exit GOOD 0.36 m, err 11.5, clean one-tick clip 948->650 with no post-clip speed loss (n3/c4 lose ~130 km/h), but it meets the straight at x 300 with pitch -31 and slides; no noseboost. Not carried, so same as c4/n3.",
+  "session": "J1116-080948",
+  "utc": "2026-11-16T08:10:18Z"
+ },
+ "e05-lap2:1116080609-4e6a1d9836": {
+  "est_final_delta_ms": 170.0,
+  "verdict": "plausible",
+  "reason": "s5: ring2exit off (1.26 m, v err 26). Reaches lap 3's nose attitude (pitch -84) at the 26.92 touch, but 2-3 m high/east of lap 3's (289,74,91) touch; the touch turns it south v(113,-1,-141) with no boost. Shows the attitude can be reached; height at x 285-290 is the blocker. Not carried.",
+  "session": "J1116-080948",
+  "utc": "2026-11-16T08:10:19Z"
+ },
+ "e05-lap2:1116083614-49b0c2d4d6": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "Clip GOOD 28.880 err 2.2 (best velocity match on c94a's line) and lap-3 landing yaw/roll, but lands 15 m south of lap 3's deck spot and slides NW into the north wall: no platform, kicks a4/a5 dead. Worth only as a landing base if clip-exit vz reaches ~184; c94a (platform 31.04) stays the better carried arrival.",
+  "session": "J1116-084659",
+  "utc": "2026-11-16T08:47:29Z"
+ },
+ "e05-lap2:1116091634-fdcabe17c5": {
+  "est_final_delta_ms": 190.0,
+  "verdict": "poor",
+  "reason": "Clip GOOD 28.879, 0.41 m, but exit (-160,15,178) is ~1.5 m low and 8 m/s off; hits the deck edge ~30.65, bounces into the north wall, no platform. b5/b6 show the clip exit is pinned for windows from 27.30; height/heading trade off. Same no-platform class as a3.",
+  "session": "J1116-092449",
+  "utc": "2026-11-16T09:25:05Z"
+ },
+ "e05-lap2:1116095418-55845c9128": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Launch=lap3's (998) and clip GOOD 28.864, but lands at pitch -57 and bounces 823->443; superseded by L5 from it. No platform.",
+  "session": "J1116-100328",
+  "utc": "2026-11-16T10:03:44Z"
+ },
+ "e05-lap2:1116095948-6d1394f188": {
+  "est_final_delta_ms": 140.0,
+  "verdict": "plausible",
+  "reason": "Launch GOOD 28.239, clip exit (-163,18.5,183) 886 = lap 3's, at 30.70 in lap 3's 45.20 pre-landing state; L6 shows a deck kick is reachable (841->967) but aimed NNE over the CP. Best hand-off on the chain; platform ~31.0 if kick aimed at (277,1,-7).",
+  "session": "J1116-100328",
+  "utc": "2026-11-16T10:03:44Z"
+ },
+ "e05-lap2:1116103835-e90baa692d": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "promising",
+  "reason": "Platform 30.89 (meets 30.90 goal) at 988, ring A 32.17 (-0.45) and ring B 32.38 (-0.39) vs human; but the NE kick hits the north border, it is 16-20 m north of the ring line and down to 570 km/h at B. If ring C nosebug works from here, road ~34.7.",
+  "session": "J1116-104047",
+  "utc": "2026-11-16T10:41:32Z"
+ },
+ "e05-lap2:1116101204-297a2b9613": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "Platform 30.91 at 987 but kick NE (239,3,140) into north border 985->830; carried (r1) 16 m north of ring A with no rings. k8 is the same arrival, carried further.",
+  "session": "J1116-104047",
+  "utc": "2026-11-16T10:41:32Z"
+ },
+ "e05-lap2:1116111227-d57132da58": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "k8 line carried: platform 30.89, rings A/B/C 32.18/32.33/32.49 (-0.43 vs human) with a real ring-C Metal touch, but out at 743 km/h heading 62 deg (lap 3 38 deg at 1000); road not reached. Earlier 49-62 deg ring-C exits did not reach the road fast, so the -430 lead will shrink.",
+  "session": "J1116-111818",
+  "utc": "2026-11-16T11:18:51Z"
+ },
+ "e05-lap2:1116115124-4519486ea7": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "W1116-111914 r5: platform 30.89 (k8 line), border exit flat east 844, at ring-A height x400 820 km/h but 1.4 m north of trigger, clips frame, no rings. Faster/flatter ring entry than a2 (if it threads A it beats a2's ring-C hand-off), unproven.",
+  "session": "J1116-115504",
+  "utc": "2026-11-16T11:55:35Z"
+ },
+ "e05-lap2:1116114440-216e78e8cb": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "poor",
+  "reason": "W1116-111914 r2: platform 30.89, flat east 850 after border touch but 8 m below ring A (y 91 at x 396); superseded by its child r5.",
+  "session": "J1116-115504",
+  "utc": "2026-11-16T11:55:36Z"
+ },
+ "e05-lap2:1117115222-c590f229b0": {
+  "est_final_delta_ms": -420.0,
+  "verdict": "promising",
+  "reason": "platform 30.89, deckexit GOOD 31.257, rings A/B/C 32.00/32.13/32.26 clean at ~895 km/h (lap-3 pace); but ring C 6 m north, no nosebug, ringCexit off, not carried to road. Value depends on finding the ring-C touch.",
+  "session": "J1117-120151",
+  "utc": "2026-11-17T12:02:21Z"
+ },
+ "e05-lap2:1117114516-06cab8db27": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "plausible",
+  "reason": "deckexit GOOD 31.257, ring A 32.01 at 880, then ring-B frame touch 877->710 vy+39; ring C high, no touch. Superseded by c2.",
+  "session": "J1117-120151",
+  "utc": "2026-11-17T12:02:21Z"
+ },
+ "e05-lap2:1117114048-87eb288b38": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "plausible",
+  "reason": "lap-3 two-hit deck turn found: platform 30.89, east hit at z 523.4, deckexit GOOD 31.259 948 km/h; hits ring A lower frame (pop vy 21 vs 25). Best base for z at ring C (vz +5 from here).",
+  "session": "J1117-120151",
+  "utc": "2026-11-17T12:02:21Z"
+ },
+ "e05-lap2:1117122411-edcd8d00b9": {
+  "est_final_delta_ms": -410.0,
+  "verdict": "plausible",
+  "reason": "d3: rings A/B/C 32.01/32.13/32.26 clean at 899 but z 526.4 at ring C (2 m north of lap 3), no nosebug; superseded by d4",
+  "session": "J1117-124010",
+  "utc": "2026-11-17T12:40:41Z"
+ },
+ "e05-lap2:1117122905-d8b9240355": {
+  "est_final_delta_ms": -420.0,
+  "verdict": "plausible",
+  "reason": "n1: rings 31.99/32.11/32.23 at 933-939 (lap-3 pace) but z 526.4 at ring C, flies east with no nosebug; superseded by d4",
+  "session": "J1117-124010",
+  "utc": "2026-11-17T12:40:41Z"
+ },
+ "e05-lap2:1117124002-949daf1ba7": {
+  "est_final_delta_ms": -440.0,
+  "verdict": "promising",
+  "reason": "d4 (score.py checked): platform 30.89, deckexit GOOD 31.258, rings A/B/C 31.99/32.11/32.23 at 930-936, ring C at z 524.55 = lap 3's touch z. No ringCexit/nosebug yet and not carried to road; ring-C touch and block U-turn still unproven",
+  "session": "J1117-124010",
+  "utc": "2026-11-17T12:40:41Z"
+ },
+ "e05-lap2:1117131250-e7d5677a31": {
+  "est_final_delta_ms": -430.0,
+  "verdict": "plausible",
+  "reason": "d4 child, 28.30-30.97 only: deckexit GOOD 31.259, rings A/B/C 31.99/32.11/32.24 on lap-3 pace, ring C at 917 km/h with lap 3's pre-touch velocity (255,3,0), z 525.5 (d4 524.55), but attitude further from lap 3 (ypr -106,-3,-162 vs 5,57,-107), light ring-A frame touch, no ring-C nosebug, not carried to the road. Alternative ring-C entry to d4, not better.",
+  "session": "J1117-131658",
+  "utc": "2026-11-17T13:17:21Z"
+ },
+ "e05-lap2:1117134903-b7fbbff445": {
+  "est_final_delta_ms": -440.0,
+  "verdict": "promising",
+  "reason": "Lap 3's deck nose slide kept, bump x~160 (lap 3 157), deckexit GOOD 31.257 with 0.9 m miss (best), rings A/B/C clean 32.00/32.13/32.26 at 913-920, ring C at lap 3's touch height/z, yaw -6 vs lap 3 5. No ring-C nosebug yet and outcome search after 31.40 found nothing; value rests on pre-touch pitch/roll in 30.85-31.12. Same as d4 but on lap 3's line.",
+  "session": "J1117-135451",
+  "utc": "2026-11-17T13:55:26Z"
+ },
+ "e05-lap2:1117134220-47d231b17f": {
+  "est_final_delta_ms": -400.0,
+  "verdict": "plausible",
+  "reason": "deckexit GOOD 31.262 but 2.5 m high, slide gone (deck pop vy 27), ring C 3 m above lap 3's touch, attitude pinned after 31.40 (5.1M attempts, 0 gains). A variant, weaker than p8.",
+  "session": "J1117-135451",
+  "utc": "2026-11-17T13:55:26Z"
+ },
+ "e05-lap2:1117134522-0379461059": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "poor",
+  "reason": "Lap 3's slide reproduced but bump at x 192, 4 m low at deckexit (off, 3.5 m), hits ring A's frame at 32.00. Superseded by its child p8.",
+  "session": "J1117-135451",
+  "utc": "2026-11-17T13:55:26Z"
+ },
+ "e05-lap2:1117142258-d6a9bced75": {
+  "est_final_delta_ms": -440.0,
+  "verdict": "plausible",
+  "reason": "p8 line, deckexit GOOD 31.259, rings 31.99/32.11/32.24 at 921-937 (faster than p8), pitch +23 toward lap 3's 57; still no ring-C touch and attitude pinned (a6/a7 no change), so not above p8",
+  "session": "J1117-143120",
+  "utc": "2026-11-17T14:31:43Z"
+ },
+ "e05-lap2:1117142259-452c84713d": {
+  "est_final_delta_ms": -400.0,
+  "verdict": "poor",
+  "reason": "p8 line, rings same times at ~900, roll matches lap 3 but yaw -61 and pitch 2, 1.3 m high; worse pre-touch state than a4, no touch",
+  "session": "J1117-143120",
+  "utc": "2026-11-17T14:31:43Z"
+ },
+ "e05-lap2:1117145903-375213b41e": {
+  "est_final_delta_ms": -320.0,
+  "verdict": "plausible",
+  "reason": "First ring-C frame touch on the p8/a4 line at lap 3's point (463,101,525.5), 32.24, 907->802; but a bounce up/NE (out v 210,38,62 vs lap 3 170,-15,219 at 1000), not carried, flies off to (921,122,660). Worth more than a4's clean pass (priced dead by the same session) only if the bounce becomes a noseboost; braking/steer at the touch tick do nothing, so it hinges on pre-touch attitude from the 31.10-31.98 air window.",
+  "session": "J1117-151840",
+  "utc": "2026-11-17T15:19:36Z"
+ },
+ "e05-lap2:1117154644-750c1f93ed": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "poor",
+  "reason": "s3 child, 30.85-32.20 hill-climb: ring C 32.2x at 871 km/h with pitch -52/yaw -53 (toward human lap-2 touch ypr 0,-74,144) but 1.1 m high, clean pass, no touch; clean pass priced dead (lands south of road block). o1-o3 (21k+19k runs) found no nose-down touch-and-turn within reach. Value is only as a pre-touch attitude base; height must drop earlier.",
+  "session": "J1117-155919",
+  "utc": "2026-11-17T16:00:22Z"
+ },
+ "e05-lap2:1118000457-59d84bcbd7": {
+  "est_final_delta_ms": 80.0,
+  "verdict": "poor",
+  "reason": "Ring-C nosebug at 32.39 (ringCexit 5.9 m off, 994 km/h) but its exit v (206,-16,183) and 49 deg heading are d6's (W1116-031259, v (207,-16.5,181), heading pinned), whose carries (g-line grass, block hit) gave at best ~35.35 at the road. e4 is ~0.2 s earlier than d6, so ~35.1 if carried the same way: worse than 34.93. Worth more only if the heading reaches ~38 deg, which e7 from 28.30 could not do.",
+  "session": "J1118-001812",
+  "utc": "2026-11-18T00:19:05Z"
+ },
+ "e05-lap2:1117235713-269ce5e54b": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "poor",
+  "reason": "Parent of e4, the same 49-deg nosebug exit (6.6 m off, 962 km/h); superseded by e4.",
+  "session": "J1118-001812",
+  "utc": "2026-11-18T00:19:06Z"
+ },
+ "e05-lap2:1118010048-9c340d3e5b": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "Road 35.15 (+0.15 vs human, +0.22 vs best 34.93) at only 399 km/h after a 47-tick block brake slide; pinned across 4 re-searches and no ER1 carry found (c2/r1-carry). Compare w5 34.98 at 598 -> ER1 39.34. Prices e4's 49-deg exit: no gain at the road.",
+  "session": "J1118-013621",
+  "utc": "2026-11-18T01:36:52Z"
+ },
+ "e05-lap2:1118040135-f1839cdfb5": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "Road 34.65 at 500 km/h (782,26.9,936.5), pitch 50 roll 33: earliest road arrival (prev 34.93), from the first ring-C exit off the 49-deg pin (36 deg, but 902 km/h, v err 31 m/s). Speed is like the human's road arrival (535 -> ER1 39.52, 4.5 s), so carried that way ~39.15 at ER1; but no ER1 carry found yet (only 580k + 745k CPU attempts) and pitch 50 is awkward. Priced at about half the 0.35 s road gain.",
+  "session": "J1118-041129",
+  "utc": "2026-11-18T04:12:01Z"
+ },
+ "e05-lap2:1118044319-6d4603056a": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "J1119-073245: W1119-064117 continued e1 into the human lap 2's road-CP border slide (a6, road 34.53) but the slide pitches nose-up and exits NE; roll/pitch trade off at 34.40, brake-held contact stages fail. Still no carry to ER1; lowered from -100.",
+  "session": "J1119-073245",
+  "utc": "2026-11-19T07:33:28Z"
+ },
+ "e05-lap2:1118042817-69f524b080": {
+  "est_final_delta_ms": -180.0,
+  "verdict": "plausible",
+  "reason": "Road 34.49 at 759 km/h, roll -141; parent of e1 which is the same time 51 km/h faster. ER1 carries 3.1M+2.9M nothing. Superseded by e1.",
+  "session": "J1118-045009",
+  "utc": "2026-11-18T04:50:37Z"
+ },
+ "e05-lap2:1118051258-77d488b521": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "road 34.49 at 759 (pitch 1, roll -135) = old c2's arrival; ring-C exit 924 made no road gain; ER1 carry (3.1M) found nothing. e1-line block exit still unproven after ~30M carry attempts, so priced below e1's earlier -200.",
+  "session": "J1118-052820",
+  "utc": "2026-11-18T05:28:53Z"
+ },
+ "e05-lap2:1118052431-f63c811048": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "J1118-060619: f1 (e1 sibling) got 2.8M ER1 + 5.8M road attempts in W1118-052918, nothing; same as e1, lowered from -160.",
+  "session": "J1118-060619",
+  "utc": "2026-11-18T06:06:55Z"
+ },
+ "e05-lap2:1118063045-327a6c734e": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Road 34.93 (0.05 earlier than parent w5) but at 719 km/h, pitch 56 roll 175: tumbling inverted, not w5's carried attitude (pitch 3 roll 104). Three ER1 carries (710k exact, 1.33M and 606k approx) found nothing. Worth only the human lap until carried.",
+  "session": "J1118-064228",
+  "utc": "2026-11-18T06:43:18Z"
+ },
+ "e05-lap2:1118070504-b29d977ffa": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Road 34.94 (-0.06 vs human) at 803 km/h but inverted (pitch 57, roll 178), the same state as c1 327a (poor). Carrying it to ER1 failed twice (a3 4.1M, a5 1.7M). Not better than w5's carried 34.98->39.34.",
+  "session": "J1118-072118",
+  "utc": "2026-11-18T07:21:43Z"
+ },
+ "e05-lap2:1118072114-c6b76cbf43": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Same road 34.94 arrival as its parent a2, only faster (>800 km/h), still inverted. Not carried to ER1, and no evidence it can be.",
+  "session": "J1118-072118",
+  "utc": "2026-11-18T07:21:43Z"
+ },
+ "e05-lap2:1118075211-c6a19ee4e2": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "y7 (w5 line) re-searched 35.10-38.50: road 34.98 unchanged, ER1 39.19 (human 39.52, -0.33; y7 39.34) at 959 km/h vs y7 882, pitch 62 roll 154 at (48.3,37.9,305.6). Best carried ER1 so far, but the road time is only human pace and no ER1 arrival on this line has been carried to ER2 (y7's ER2 carry failed). Worth more than y7 (-60) for its speed; ER1 gain unproven past ER2.",
+  "session": "J1118-075928",
+  "utc": "2026-11-18T08:00:10Z"
+ },
+ "e05-lap2:1118085926-d727595431": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "Family 2 from w5: uturn GOOD 28.171, launch 28.282 at 999 km/h, but passes 14.6 m north of the sculpture with no contact. The clip is off, and nothing on this line has reached the platform yet. Many GOOD clips (28.86-28.88) already exist upstream.",
+  "session": "J1118-091443",
+  "utc": "2026-11-18T09:15:12Z"
+ },
+ "e05-lap2:1118090548-5f1bd143a0": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "f2g child: launch 28.286, 5.5 m from the clip point but still NO sculpture contact, so the clip is off. Closest family-2-from-w5 base so far; needs a contact guard before it can be priced at the platform.",
+  "session": "J1118-091443",
+  "utc": "2026-11-18T09:15:12Z"
+ },
+ "e05-lap2:1118134633-58c39fdce9": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Accelerate kept (rule OK). Lap-3-style ring-C noseboost 32.23 933->996, rings on target (ring C 32.24 vs target 32.25), ringCexit 32.346 at 994 km/h but 5.3 m off and heading 46 vs lap 3's 38 (v err 39); flies 95 m east of the block onto grass at 34.38, best road-proximity miss 76 m after ~20M attempts. Speed at exit is the best yet, but no road route from this exit; worth about e1's -200 only if the ring-C contact is re-aimed ~8 deg north.",
+  "session": "J1118-141443",
+  "utc": "2026-11-18T14:15:09Z"
+ },
+ "e05-lap2:1118144841-57aca3b782": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "Accelerate kept (rule OK). Ring-C noseboost 996 km/h, ringCexit 32.340 (target 32.35), miss 3.47 m (a2 5.3) but v err 42.6 and heading 44.5 deg vs lap 3's 38. The session showed the exit heading is pinned at 44-46 deg for every pre-touch attitude tried (a2's, lap 3 nose-up, human nose-down, vy<0 guard). No road route is known from a ~45 deg exit (a2: 76 m miss after ~20M). The time is on target, but the state cannot be carried on as it is.",
+  "session": "J1118-145200",
+  "utc": "2026-11-18T14:52:40Z"
+ },
+ "e05-lap2:1118150513-f3fc46d734": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "ringCexit 32.338 miss 2.09 m err 33 at 994 km/h (best exit on the 488c/h1 line), but heading 43.5 still pinned: line passes ~40 m above the road block, point score stalls at 65 m; no road",
+  "session": "J1118-152908",
+  "utc": "2026-11-18T15:29:35Z"
+ },
+ "e05-lap2:1118151901-9c890ca3dc": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "ring-C exit vy -15 at 968 km/h, heading 45; finds a contact past ring C (GT curve 848,25,907 at 34.3) but it is a steep face: head-on 938->82, nose-first 938->149, reversal only at 314 km/h; 65 m east of road CP, no road",
+  "session": "J1118-152908",
+  "utc": "2026-11-18T15:29:35Z"
+ },
+ "e05-lap2:1118155152-6ddcb59c3b": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "family 2 on w5 line: launch 1.77 m off, clip plane 2.64 m but 1.9 m high, NO sculpture contact, so clip is off; better than f2i (5.55 m) but no platform path yet",
+  "session": "J1118-160712",
+  "utc": "2026-11-18T16:07:38Z"
+ },
+ "e05-lap2:1118155153-4f059a0982": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "family 2: launch GOOD 28.290 (968 km/h) but clip plane 2.17 m, 1.55 m high, NO sculpture contact, so clip off; nearest family-2 crossing on w5's line, best base for the contact",
+  "session": "J1118-160712",
+  "utc": "2026-11-18T16:07:38Z"
+ },
+ "e05-lap2:1118163842-6c91671430": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "family 2 from b5: first sculpture contact on w5's line (28.90) but clip off: miss 3.77 m, 3.6 m low, v err 24, vy ~0, 825 km/h, launch line lost; no platform, ballistic path passes far under the deck. Not carryable as is",
+  "session": "J1118-165210",
+  "utc": "2026-11-18T16:52:37Z"
+ },
+ "e05-lap2:1118172029-4c790ce6da": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "a10: first lap-3-style ring2exit carried to a noseboost (611->979, = human lap 2's 41.58 boost); lap-1 line 27.64 (-0.03). Arch arrival 27.65 ~10 m north and high (v 250,18,21 906 km/h), flies over the arch, no U-turn yet: value hinges on finding one. Not anchor until carried.",
+  "session": "J1118-173003",
+  "utc": "2026-11-18T17:30:32Z"
+ },
+ "e05-lap2:1118171625-947b4a761a": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "b8: GOOD ring2exit 26.370 with lap 3's post-clip attitude, but stops dead on the straight (94 km/h); superseded by its descendant a10.",
+  "session": "J1118-173003",
+  "utc": "2026-11-18T17:30:32Z"
+ },
+ "e05-lap2:1118171408-0f9cadd232": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "b7: ring2exit off (3.31 m, 2.96 up), no noseboost; intermediate step, superseded by a10.",
+  "session": "J1118-173003",
+  "utc": "2026-11-18T17:30:32Z"
+ },
+ "e05-lap2:1118171408-e7868294f2": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "a3: lap 3 post-clip attitude but exit vy +25, 7.1 m miss, 19 m high; superseded.",
+  "session": "J1118-173003",
+  "utc": "2026-11-18T17:30:32Z"
+ },
+ "e05-lap2:1118221858-b41cc313e6": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "J1118-223209: ringCexit near-miss (32.425, 1.5 m, 931 km/h) only; exit vy -27 lands on grass under the block at 34.25, no road CP. Faster ring C than e1 (905 vs 880) but no usable surface ahead; not a road base.",
+  "session": "J1118-223209",
+  "utc": "2026-11-18T22:32:34Z"
+ },
+ "e05-lap2:1118230350-1332e4938f": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "J1118-233325: e1-line road 34.49 at 856, eastbound on the block top like e1; same no-carry problem, superseded by r8/w4.",
+  "session": "J1118-233325",
+  "utc": "2026-11-18T23:33:53Z"
+ },
+ "e05-lap2:1118232355-5bf691b998": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "Revised from -100: W1119-054850 showed its post-ring-C path is fixed (air brake moves attitude, not path); the block yaw tops out ~147 vs lap 3's 189, and GT-curve contacts from it only turn ESE at 540-670 km/h. Still a road arrival at 34.49, but no westward exit found.",
+  "session": "J1119-064019",
+  "utc": "2026-11-19T06:40:48Z"
+ },
+ "e05-lap2:1118233047-8b97805a95": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "J1119-123038 revised: W1119-113843 showed w4's westward kick is rigid (one-tick brake release 34.50-34.55 always gives the same nose-up kick, vy +130; other timings lose it; windows from 34.20/33.90 and a position score still climb to y 174 by 36.00). Dead as a carry to ER1.",
+  "session": "J1119-123038",
+  "utc": "2026-11-19T12:31:09Z"
+ },
+ "e05-lap2:1119001636-d7c075059e": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "Road 34.51 at 830 eastbound, like r2/r8; not a carry. Value is the block-arrival attitude (yaw within 17 deg of lap 3 at the same spot/velocity as lap 3 48.60); no westward exit found from it in ~10M. Sibling b11 hit lap 3's attitude but 15 m low.",
+  "session": "J1119-002558",
+  "utc": "2026-11-19T00:26:17Z"
+ },
+ "e05-lap2:1119010346-d55a424703": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "poor",
+  "reason": "Lap 3 block attitude on the line at 34.45, but 6 m west of lap 3's border hit; lands flat on road asphalt, eastbound; no west exit in 5M, lap-3 graft leaves east",
+  "session": "J1119-011809",
+  "utc": "2026-11-19T01:18:35Z"
+ },
+ "e05-lap2:1119010346-dd3b757ada": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "At lap 3's 48.65 spot at 34.45, attitude partial (160,-20,61), 856 vs 968 km/h; Metal block contact stops it eastbound; best attitude+position base, no carry yet",
+  "session": "J1119-011809",
+  "utc": "2026-11-19T01:18:36Z"
+ },
+ "e05-lap2:1119011750-c2c33806c8": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "plausible",
+  "reason": "Platform 30.89 + deckexit GOOD 31.259 at 958 km/h, but ring B grind (590) and ring C 568; worth it only if rings re-found at ~1000",
+  "session": "J1119-011809",
+  "utc": "2026-11-19T01:18:36Z"
+ },
+ "e05-lap2:1119014956-ea09b31ab9": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "Accelerate added (not removed; accelerate_changed null), on-rule. Platform 30.89, rings 31.96/32.08/32.20 at 958-965 clean on lap 3's line, +90 km/h vs e1 family, but no ring-C touch (yaw 104 vs 3) and ~13M outcome attempts found no exit; no road. A speed base, not an arrival.",
+  "session": "J1119-021050",
+  "utc": "2026-11-19T02:11:13Z"
+ },
+ "e05-lap2:1119020315-1b7975fe47": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "plausible",
+  "reason": "Revised (J1119-044846): carried by W1119-035710 to q1/q3: attitude and spot reached, but no ring-C touch that keeps it (bounces vy +43, or attitude lost when lower). -150 was generous.",
+  "session": "J1119-044846",
+  "utc": "2026-11-19T04:49:24Z"
+ },
+ "e05-lap2:1119023156-c2eba3b257": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "ring-C touch at 941 km/h (d5 908) but exit heading 46 deg with d5's 37-deg geometry lost; hits the GT curve at (853,28,904) and stops, no road; the road time box from it gives 35.31 at 282 km/h. Speed gain real, arrival not carryable.",
+  "session": "J1119-030242",
+  "utc": "2026-11-19T03:03:05Z"
+ },
+ "e05-lap2:1119034742-1178404011": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "Revised (J1119-044846): line rigid after the deck (85 air-brake taps are no-ops, 3 exact searches return k3 unchanged); no second grass contact after 34.23 (window 34.20-35.20, 1.9M). Turn stays -37; no road.",
+  "session": "J1119-044846",
+  "utc": "2026-11-19T04:49:25Z"
+ },
+ "e05-lap2:1119034743-ddf97c2590": {
+  "est_final_delta_ms": 350.0,
+  "verdict": "poor",
+  "reason": "Lands upside down on top of the GT curve at 34.30 at 959 km/h; ~6M (h2/h3) found no westward exit. ringCexit 4.9 m off at 991 is only a waypoint near-miss.",
+  "session": "J1119-035540",
+  "utc": "2026-11-19T03:56:16Z"
+ },
+ "e05-lap2:1119043550-f9ea2b35ca": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "Revised (J1119-054734): continued by W1119-045657 (v1, v5-v9, ~15M). Every ring-C touch from this attitude bounces (vy +44..+63) or stops dead (867->128), and the light ring-A tap gives a clean pass. No road. Gas line 0/7.",
+  "session": "J1119-054734",
+  "utc": "2026-11-19T05:48:12Z"
+ },
+ "e05-lap2:1119041946-2205761491": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "q1: lap 3 pre-touch attitude at 32.16 but 2.6 m high, clean pass, no touch; superseded by its child q3. Outcome stages with vz guard and jolt (q5/q6 bounce) found nothing.",
+  "session": "J1119-044846",
+  "utc": "2026-11-19T04:49:24Z"
+ },
+ "e05-lap2:1119052633-8821770563": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "poor",
+  "reason": "Platform 30.89 and rings on target (-10), lap 3's pre-ring-C velocity at 32.20, but the attitude is flat (-12,7,-179) vs lap 3's (3,57,-107) and it passes ring C clean with no road. The worker's v5-v9 show that bottom-frame touches from this family bounce or stop. As it stands it is below q3, whose attitude is kept.",
+  "session": "J1119-054734",
+  "utc": "2026-11-19T05:48:05Z"
+ },
+ "e05-lap2:1119062443-e6362b2e1d": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Road 34.50 at 836 on lap 3's block spot, but yaw 162 vs lap 3's -171 (~27 deg off) and pitch -37; it stops on the block's north side. Block-contact searches from it (c2 5.5M, n1 5M) give no westward turn (414 km/h east). Attitude base only, no carry.",
+  "session": "J1119-064019",
+  "utc": "2026-11-19T06:40:48Z"
+ },
+ "e05-lap2:1119072402-e52fecc531": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "road 34.53 after the human lap 2's border slide, but nose-up in the slide and leaves NE at 490 km/h; contact-stage and brake-held searches found no westward exit. Not carryable as is.",
+  "session": "J1119-073245",
+  "utc": "2026-11-19T07:33:01Z"
+ },
+ "e05-lap2:1119123022-1ea468028a": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "revised J1119-132406: continued by W1119-123210 to s8, which reproduces the human's border noseboost at 34.58 (1000 km/h, human velocity). No westward exit yet.",
+  "session": "J1119-132406",
+  "utc": "2026-11-19T13:24:30Z"
+ },
+ "e05-lap2:1119130610-ce13713501": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "road ~34.50; human-like landing and nose -86 at y 27.7, but no boost, hits the block north edge at 34.60 and leaves NE at 450. Superseded by its child s8.",
+  "session": "J1119-132406",
+  "utc": "2026-11-19T13:24:29Z"
+ },
+ "e05-lap2:1119131549-6bb71465df": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "road 34.50; first human-style border noseboost: 1000 km/h at 34.58-34.60, v (-114,0,-253) vs human (-119,0,-249) at 35.06, 0.46 s ahead, 5.6 m east. Stops dead at 34.66 (no 2nd westward kick). Best base for the 2nd kick; worth ~-300 if it gets the human's exit, so +150 until it does.",
+  "session": "J1119-132406",
+  "utc": "2026-11-19T13:24:30Z"
+ },
+ "e05-lap2:1119132353-40fbf37237": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "road 34.50; boost kept (1000 at 34.60) but points SSE v (55,1,-272), block-edge hit -> 705 km/h SSE, climbing; not west (human -242,5,-64). 90 s search, still improving; base for a longer run but not carryable now.",
+  "session": "J1119-132406",
+  "utc": "2026-11-19T13:24:30Z"
+ },
+ "e05-lap2:1119135017-dd73b0d294": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "boost points west (-270,0,-65) at 1000 but 35.15 bump turns it north, climbs to y99 at 580; superseded by a5/a6",
+  "session": "J1119-141633",
+  "utc": "2026-11-19T14:16:54Z"
+ },
+ "e05-lap2:1119135942-9e412bd94b": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "westward carry at 880->805 but y52 flight lands at (18,11,804) 37.95, far NW of lap 2's grass line; ER1 needs a big turn",
+  "session": "J1119-141633",
+  "utc": "2026-11-19T14:16:55Z"
+ },
+ "e05-lap2:1119141257-12bf3680ba": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "plausible",
+  "reason": "first carry to the human's grass spot (409,10,839) at 36.45 vs human 36.52, but lands flat 710->400; needs the grass noseboost, ER1 unproven",
+  "session": "J1119-141633",
+  "utc": "2026-11-19T14:16:55Z"
+ },
+ "e05-lap2:1119144959-e9c9f39cbb": {
+  "est_final_delta_ms": 600.0,
+  "verdict": "poor",
+  "reason": "Nose-down grass noseboost at 38.00 (803->1000 S) but lands at (20,11,801), ~500 m from ER1, low at y 10-18 under the road; the height variant reaches ER1 z only ~40.2 vs human 39.52. Shows the brake-from-35.20 air recipe works, the place is wrong.",
+  "session": "J1119-150845",
+  "utc": "2026-11-19T15:09:07Z"
+ },
+ "e05-lap2:1119150235-37a5050245": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "plausible",
+  "reason": "Revised from +80: W1119-150936 got d1's landing nose-down with human pitch/roll, brake held, yaw biased, and still no boost (f5-f9). Early grass spot is real but the boost there is unproven.",
+  "session": "J1119-155947",
+  "utc": "2026-11-19T16:00:08Z"
+ },
+ "e05-lap2:1119155136-c29a41f9e8": {
+  "est_final_delta_ms": 120.0,
+  "verdict": "plausible",
+  "reason": "Same road 34.50 arrival as d1; grass landing at 36.97 now nose-down (pitch -83) with the human's roll reachable (f7), but no noseboost: 778->700 slide. Pitch/roll/brake/yaw all ruled out (f7-f9), so the boost cause is unknown; ER1 not reached. Base for grass-boost work only.",
+  "session": "J1119-155947",
+  "utc": "2026-11-19T16:00:08Z"
+ },
+ "e05-lap2:1119164849-adf72a4531": {
+  "est_final_delta_ms": 60.0,
+  "verdict": "plausible",
+  "reason": "Road 34.50; first run to reproduce the human's 2nd grass kick (100,10,672) 38.00, 0.10 s early, 934 km/h climbing; misses ER1 15 m W / 18 m low (vy 22 vs 42). Closest to ER1 of the 34.49 family; needs vy from earlier window.",
+  "session": "J1119-165401",
+  "utc": "2026-11-19T16:54:25Z"
+ },
+ "e05-lap2:1119163009-a69ab249ec": {
+  "est_final_delta_ms": 110.0,
+  "verdict": "plausible",
+  "reason": "Road 34.50; 36.99 grass kick SW along human line at 816-847 but wheels-down, y 9-13, passes 25 m under ER1; b7/b8 found no lift. Superseded by b9.",
+  "session": "J1119-165401",
+  "utc": "2026-11-19T16:54:25Z"
+ },
+ "e05-lap2:1119172411-1ebb52b3e6": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "Road 34.50; border boost re-aimed SW onto lap 3's post-block line (9 m from lap 3 at 34.90, offset -14.20, 946-961 km/h) - largest upside of the family (ER1 ~38.6 at lap-3 pace), but 10-15 m high from a pinned 34.80 edge bump and crashes at (512,29,731) 35.95; c12 moved north and still hits at (492,23,748). Needs to fly at y~13 there.",
+  "session": "J1119-174614",
+  "utc": "2026-11-19T17:46:36Z"
+ },
+ "e05-lap2:1120002940-3635d7a8a8": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Ring-A tap gives lap 3's pre-touch attitude but vy +18 lifts it 6 m over ring C: no touch, ring C 32.24 (907), flies east, no road. Attitude/height trade-off base only.",
+  "session": "J1120-003959",
+  "utc": "2026-11-20T00:40:20Z"
+ },
+ "e05-lap2:1120002941-3187b58676": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Same clean 32.20 ring C as e156; east-route asphalt contact at pitch -38 too flat to noseboost (931->876, slide). Road not reached; east route unproven.",
+  "session": "J1120-003959",
+  "utc": "2026-11-20T00:40:21Z"
+ },
+ "e05-lap2:1120003948-ba562fae54": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "24d0 boost through the gate but platform CP at only 470 km/h, no deck exit or rings. Search still improving: base for a longer run, not an arrival.",
+  "session": "J1120-003959",
+  "utc": "2026-11-20T00:40:21Z"
+ },
+ "e05-lap2:1120013130-21dc6bb168": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "plausible",
+  "reason": "revised J1120-024304: W1120-015200 spent 2.5M exact attempts; the 3-tick grass bounce is rigid (y 19.5 at the CP plane under three scores), lift to the trigger not shown",
+  "session": "J1120-024304",
+  "utc": "2026-11-20T02:43:30Z"
+ },
+ "e05-lap2:1120012027-1684301055": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "58c3 child: grass noseboost to 968 but heading -58 deg, passes x784 25 m north of the road-CP trigger and 5 m low; refinements (~1M) fall back to the same boost. Superseded by 21dc.",
+  "session": "J1120-013146",
+  "utc": "2026-11-20T01:32:08Z"
+ },
+ "e05-lap2:1120023535-395fb5e448": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "flat due-west grass boost at y 11 passes under/south of the road CP trigger (needs y 25-31.8); fast (1000) but misses the CP, no carry; knowledge only (second boost family)",
+  "session": "J1120-024304",
+  "utc": "2026-11-20T02:43:22Z"
+ },
+ "e05-lap2:1120023535-64da0d7ea4": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "grass boost SW at 1000, nose +35 and a vy +18 kick at 34.52, but heading SW away from the CP plane, no road CP; knowledge only",
+  "session": "J1120-024304",
+  "utc": "2026-11-20T02:43:23Z"
+ },
+ "e05-lap2:1120032857-81951656ec": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "plausible",
+  "reason": "Clean ring C 32.20 at 959, y 100.5 (2 m lower than e156, 0.9 m over the frame), v(266,-6,1); still no touch and no surface ahead (exit off by 33 m, lands on east asphalt and stalls). Best base for a ring-C touch, not a carry yet.",
+  "session": "J1120-033438",
+  "utc": "2026-11-20T03:35:07Z"
+ },
+ "e05-lap2:1120031003-3654dbdd85": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Ring C 32.24 at 918 after a ring-A tap (940->925): lap 3's pre-touch velocity but 1 m high, no touch, exit off 38 m to east border and stalls. Slower than e156/8195; ring-A-tap attitude family already marked exhausted.",
+  "session": "J1120-033438",
+  "utc": "2026-11-20T03:35:07Z"
+ },
+ "e05-lap2:1120035732-879ad0bb1d": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "ring C 32.20 then ring-C-only bottom-frame slide 959->817, pitch 33 roll 88, brake no effect: speed lost, no exit shown",
+  "session": "J1120-042618",
+  "utc": "2026-11-20T04:26:41Z"
+ },
+ "e05-lap2:1120041600-a6ede56a3d": {
+  "est_final_delta_ms": 180.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.20, 1-tick touch at lap 3's spot (463,102,524) 959->949 but attitude yaw32/pitch0 not (5,57); exit v(263,5,3) east, no north turn yet; not carried to road",
+  "session": "J1120-042618",
+  "utc": "2026-11-20T04:26:41Z"
+ },
+ "e05-lap2:1120050934-5f122c9c2f": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "a6ed + post-touch velocity score saturated: out v(249,23,21), turn -5, still due east past ring C; same arrival as a6ed, attitude rigid",
+  "session": "J1120-051900",
+  "utc": "2026-11-20T05:19:25Z"
+ },
+ "e05-lap2:1120050935-5b52836a68": {
+  "est_final_delta_ms": 350.0,
+  "verdict": "poor",
+  "reason": "first legal deck slide (slow spin) but 941 km/h and y 94 at x 400: passes under ring A; base for the deck family only",
+  "session": "J1120-051900",
+  "utc": "2026-11-20T05:19:25Z"
+ },
+ "e05-lap2:1120050935-7c7dd67ba1": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "deck slide + lap-3-like pitch 49 but 7 m low, hits ring A bottom frame 942->623",
+  "session": "J1120-051900",
+  "utc": "2026-11-20T05:19:26Z"
+ },
+ "e05-lap2:1120051337-c01e0391ad": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "closest attitude to lap 3 at ring C (pitch 53 vs 57, spot (461,102,525)) with clean A/B, but hard hit 933->476, ring C 32.26; best base for the touch, arrival not carriable as is",
+  "session": "J1120-051900",
+  "utc": "2026-11-20T05:19:26Z"
+ },
+ "e05-lap2:1120055514-27e6271677": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "lap-3 attitude (4,72) at x 457 but 2 m high, no touch; ring C 32.24 at 915; lowering it turns yaw west (k2-k10), so the attitude does not survive a touch",
+  "session": "J1120-061437",
+  "utc": "2026-11-20T06:15:02Z"
+ },
+ "e05-lap2:1120055514-70793a4806": {
+  "est_final_delta_ms": 350.0,
+  "verdict": "poor",
+  "reason": "hard 1-tick hit at lap 3's spot but upside down (ypr -122,20,-169), 930->627, exit v(154,76,27) climbing; not carryable to the road",
+  "session": "J1120-061437",
+  "utc": "2026-11-20T06:15:02Z"
+ },
+ "e05-lap2:1120060720-28d1a1b824": {
+  "est_final_delta_ms": 220.0,
+  "verdict": "poor",
+  "reason": "light touch at lap 3's spot 925->914 but no north turn, exit v(253,19,8) due east like a6ed; ring C 32.24, slower than a6ed's 32.20 at 959",
+  "session": "J1120-061437",
+  "utc": "2026-11-20T06:15:02Z"
+ },
+ "e05-lap2:1120064644-feb2405f92": {
+  "est_final_delta_ms": 330.0,
+  "verdict": "poor",
+  "reason": "Ring C 32.23 with the first legal north-turning touch (out v 208,28,62) but flat (pitch 0), 930->790 then a 51-tick frame grind to 649; worker's u10 shows inputs in the grind change nothing and the line lands at (1110,10,717), far east of the road CP. Not carriable as is; useful only as the south-line pass position.",
+  "session": "J1120-070659",
+  "utc": "2026-11-20T07:07:15Z"
+ },
+ "e05-lap2:1120074540-06b64fcf4d": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Ring-B 1-tick tap (32.10, vy +31) gives lap 3's ring-C attitude (pitch 54/roll -115) but 2.3 m high and rising, no touch; superseded by 9b78.",
+  "session": "J1120-075938",
+  "utc": "2026-11-20T07:59:59Z"
+ },
+ "e05-lap2:1120075405-9b78bd40a5": {
+  "est_final_delta_ms": 220.0,
+  "verdict": "plausible",
+  "reason": "Ring-B tap kept (vy +17), ring C 32.24 at (462.6,102.6,526.9) pitch 58.5: lap 3's attitude within 0.6 m height, 2.6 m north of the touch spot; no touch yet. Nearest legal ring-C pre-touch state; road not shown.",
+  "session": "J1120-075938",
+  "utc": "2026-11-20T07:59:59Z"
+ },
+ "e05-lap2:1120083610-59211a407a": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "ring C 32.24 at lap 3's z (524.6) and attitude (10,58,-131) but 1.6 m high, no ring-C touch; height/pitch coupled on the ring-B tap; nothing carried",
+  "session": "J1120-085140",
+  "utc": "2026-11-20T08:51:57Z"
+ },
+ "e05-lap2:1120084305-c51fb45085": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "passes lap 3's touch spot 0.5 m high at 901 km/h but pitch 32 (lap 3 57), no touch; softer tap trades spin for height; not carried",
+  "session": "J1120-085140",
+  "utc": "2026-11-20T08:51:57Z"
+ },
+ "e05-lap2:1120100821-eb3dfa6ba0": {
+  "est_final_delta_ms": 230.0,
+  "verdict": "poor",
+  "reason": "ring C 32.25 at lap 3's spot (z 524.4) via ring-B south-slope tap, but pitch 37 and no touch; exits east like 5921, no carry",
+  "session": "J1120-104529",
+  "utc": "2026-11-20T10:45:53Z"
+ },
+ "e05-lap2:1120103751-90c815a177": {
+  "est_final_delta_ms": 280.0,
+  "verdict": "poor",
+  "reason": "ring-C touch 32.22 at lap 3's spot but flat (pitch -25..-35), 931->786, out v(199,44,73); ringCexit 21.6 m / 160 m/s off, like feb2 (dead end)",
+  "session": "J1120-104529",
+  "utc": "2026-11-20T10:45:54Z"
+ },
+ "e05-lap2:1120104228-3e9015d507": {
+  "est_final_delta_ms": 280.0,
+  "verdict": "poor",
+  "reason": "ring C 32.23 touch, 865 km/h but flat, vz +48; ringCexit 28 m off; feb2-type flat north turn, no boost",
+  "session": "J1120-104529",
+  "utc": "2026-11-20T10:45:54Z"
+ },
+ "e05-lap2:1120113053-4cbc9cb293": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "ring C 32.24 nose-first boost-touch (933->997); ringCexit 32.338 miss 1.84 m, v err 31 (needs 20), heading 46 vs lap 3 52: marginal gain on f3fc, same rigid pocket (position/nose/roll all fixed); no road",
+  "session": "J1120-113734",
+  "utc": "2026-11-20T11:37:55Z"
+ },
+ "e05-lap2:1120121712-461ba8fcd5": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "ring C 32.24 (=4cbc), second nose-down boost pocket 930->1000 but exit heading 44.6 (lap 3 38-52), ringCexit 32.339 miss 2.63 m, v err 37.6 (>20): no GOOD exit, worse than 4cbc (1.84/31). Same 58c3 family, no carry yet.",
+  "session": "J1120-122949",
+  "utc": "2026-11-20T12:30:15Z"
+ },
+ "e05-lap2:1120130716-2f2ea7f64f": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "poor",
+  "reason": "ring C 32.24 but touch at f3fc spot throws it up (882 km/h, vy +36), wrong attitude; vz only -8.4; no ringCexit crossing near GOOD; below 4cbc. Lineage: descends from 4cbc despite parent a6ed",
+  "session": "J1120-132230",
+  "utc": "2026-11-20T13:22:49Z"
+ },
+ "e05-lap2:1120134919-028dcb2a77": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "poor",
+  "reason": "landing-family base: lap-3 north boost reproduced but deck exit 19.9 m south, no rings",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120135443-79e5448586": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "poor",
+  "reason": "deck exit 16.2 m south (vz -70 basin), no rings; superseded by 39ab",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120135939-6a45d1bb5d": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "poor",
+  "reason": "deck exit 15.8 m south, misses ring A; superseded by 39ab",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120140422-39ab80f26f": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "new landing-family arrival: rings 31.98/32.11/32.23 clean, ring C 923 km/h but z 532.6 pitch -20, no touch; base for the ring-C touch, not carried",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120140800-a86996066f": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "deck exit 3.66 m but hits ring A frame (479 km/h); waypoint only",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120141216-d8f3e01c29": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.23 at the f3fc/461b pocket spot (462,101.9,526) vz -2 at 924 (slower than f3fc 933, per the model nearer 38 deg) but flat, no touch; best base for a pocket touch",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120141555-d1d94e5ffe": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "d8f3 line with nose down (pitch -79) at ring C 32.24 but 1.4 m high, no touch; search still improving",
+  "session": "J1120-141608",
+  "utc": "2026-11-20T14:16:38Z"
+ },
+ "e05-lap2:1120144308-d76400689f": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.24 at 924, nose -73 but y 102.25 (0.5 m above the pocket), no touch; nose and height coupled via air inputs; unproven until a touch",
+  "session": "J1120-150825",
+  "utc": "2026-11-20T15:08:45Z"
+ },
+ "e05-lap2:1120150318-2094e43722": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.23 at 926 at pocket height (462.9,101.87,526.8) but pitch -43, no touch; deck-only window nearly converged; best base for a pocket touch on the landing line, unproven",
+  "session": "J1120-150825",
+  "utc": "2026-11-20T15:08:45Z"
+ },
+ "e05-lap2:1120155516-e240dcc71a": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "Lap-3-style boost touch at (462.4,101.6,523.7) 32.22, ring C 32.24 at 1000 km/h (1 tick behind interim 32.23); ringCexit 32.343 miss 1.99 m err 20.4, nearest yet but not GOOD. Rigid to air inputs; t10 carry lands on grass 34.66, 43.6 m off road approach. Best ringCexit base.",
+  "session": "J1120-160104",
+  "utc": "2026-11-20T16:01:32Z"
+ },
+ "e05-lap2:1120154151-9fcc9b2613": {
+  "est_final_delta_ms": -115.0,
+  "verdict": "plausible",
+  "reason": "Same touch as e240, ringCexit err 20.6 miss 2.0 m; superseded by e240, not carried.",
+  "session": "J1120-160104",
+  "utc": "2026-11-20T16:01:32Z"
+ },
+ "e05-lap2:1120153630-c8f36b2748": {
+  "est_final_delta_ms": -90.0,
+  "verdict": "plausible",
+  "reason": "First boost touch at lap 3's spot (925->1000) on the d764 line; ringCexit err 25.7 miss 3.08 m, exits 43 deg; parent of 9fcc/e240.",
+  "session": "J1120-160104",
+  "utc": "2026-11-20T16:01:32Z"
+ },
+ "e05-lap2:1120164148-d4bff8d2ae": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "Clean ring C 32.23 at lap 3's touch spot (463.2,101.0,524.2), 927 km/h, pitch -10 roll -51; no touch, so no ringCexit. Same arrival class as 39ab (-100): meets the 32.23 half of the interim target, but the frame boost zone lies before the trigger, so a touch must come a tick earlier. Unproven until a touch + carry.",
+  "session": "J1120-165257",
+  "utc": "2026-11-20T16:53:18Z"
+ },
+ "e05-lap2:1120173140-a1a4bbe245": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "e156 line + 1-tick ring-A bottom-frame scrape 940->882; thrown up, ring C 32.25 at y 110 (vy +32), no touch, no ringCexit GOOD. Base for 7267 only.",
+  "session": "J1120-174539",
+  "utc": "2026-11-20T17:45:59Z"
+ },
+ "e05-lap2:1120173600-726774cffa": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "Ring-A scrape 940->902 then flat: clean ring C 32.24 at lap 3's touch spot (462.8,102.0,524.0) at 896 km/h (lap 3 918), pitch -25 roll -156. No touch/boost yet (s9 air window: none), no GOOD ringCexit, no road. Unproven; landing-family plausibles have run ~100 ms generous.",
+  "session": "J1120-174539",
+  "utc": "2026-11-20T17:45:59Z"
+ },
+ "e05-lap2:1121000941-8ea10e08f4": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "ring C 32.24 at lap 3's spot/height on the 7267 scrape line, but flat attitude and a slowing frame hit at 32.25 (895->882, vy +14), no boost; worse hand-off than 7267/bfc0",
+  "session": "J1121-001900",
+  "utc": "2026-11-21T00:19:17Z"
+ },
+ "e05-lap2:1121000942-bfc02fd571": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "clean ring C 32.24 at (464.3,101.7,525.3) 906 km/h vz -5.7, pitch -36: pocket height, part nose-down, no touch yet; same value as 7267, best base on the scrape line but no boost found at any reachable attitude so far",
+  "session": "J1121-001900",
+  "utc": "2026-11-21T00:19:17Z"
+ },
+ "e05-lap2:1121010359-007333fff0": {
+  "est_final_delta_ms": -20.0,
+  "verdict": "poor",
+  "reason": "re-rated: W1121-011100 ~22M post-CP: rolls up the BiSlope at ~250 km/h, rigid; cannot be carried to end ring 1 on its west arrival.",
+  "session": "J1121-020122",
+  "utc": "2026-11-21T02:01:44Z"
+ },
+ "e05-lap2:1121004301-379cef3957": {
+  "est_final_delta_ms": -130.0,
+  "verdict": "plausible",
+  "reason": "same e240 touch, road 34.72 at 520 km/h after GT-curve slide; parent of 0073, slightly worse",
+  "session": "J1121-010945",
+  "utc": "2026-11-21T01:10:18Z"
+ },
+ "e05-lap2:1121015753-181f0ad19c": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "W1121-020442 (~85M): no carry to end ring 1. Border boost only goes S/climbing; best non-boost exit 424 km/h, lands tail-first on grass (540,11,837) at 37.10, ~0.6 s behind the human's grass boost",
+  "session": "J1121-025541",
+  "utc": "2026-11-21T02:56:03Z"
+ },
+ "e05-lap2:1121020100-351a71c004": {
+  "est_final_delta_ms": 400.0,
+  "verdict": "dead",
+  "reason": "W1121-020442: 543->998 is a hit on the CP block's south Rubber border at 34.92, leaves along its normal (S, vy +100..+133, y 150-250); a direction score can't turn it SW. Dead end",
+  "session": "J1121-025541",
+  "utc": "2026-11-21T02:56:04Z"
+ },
+ "e05-lap2:1121030452-e82888e165": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "Boost touch on ring C frame 932->1000, ring C 32.24, but exit heading 46 deg v(199,2,192), further east than e240's 42 whose line was shown not to carry past the road CP (lap 3 needs ~38). Rigid to exit scores (~12M). Touch at z 527.8 vs lap 3's 525.",
+  "session": "J1121-034823",
+  "utc": "2026-11-21T03:48:46Z"
+ },
+ "e05-lap2:1121033920-fda9ed2118": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "Right place and speed (lap 3's touch spot 463.5,101.8,525.0 at 913 km/h) but pitch -45 roll 172: 50-tick frame grind 913->653, no boost; forced-boost and attitude searches (~34M) found nothing. Useful only as a position reference.",
+  "session": "J1121-034823",
+  "utc": "2026-11-21T03:48:46Z"
+ },
+ "e05-lap2:1121040111-ba0d5b187f": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "ring C 32.21 boost but over-turned: exit 19 deg climbing, ringCexit miss 11.6 m err 104; only useful as the parent of 965f",
+  "session": "J1121-044150",
+  "utc": "2026-11-21T04:42:16Z"
+ },
+ "e05-lap2:1121040640-965fbb4f43": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.21 with boost at lap 3's spot area; first GOOD ringCexit 32.306 (miss 0.55, err 10.1, 996 km/h), meets interim carry. Exit 2 m/s too high in vy (-8 vs -15): overflies the road CP by ~17 m; carry unproven",
+  "session": "J1121-044150",
+  "utc": "2026-11-21T04:42:16Z"
+ },
+ "e05-lap2:1121042627-8e2fb063cb": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "ring C 32.21, ringCexit GOOD 32.309 (miss 1.19, err 10.0, vy -15); reaches x 784 at the trigger height 11 m north of the road CP trigger. Nearest road approach yet on lap 3's line; carry unproven",
+  "session": "J1121-044150",
+  "utc": "2026-11-21T04:42:16Z"
+ },
+ "e05-lap2:1121051038-8ebfb47eab": {
+  "est_final_delta_ms": -130.0,
+  "verdict": "plausible",
+  "reason": "ringCexit GOOD 0.3 m at 32.311 with lap 3's block-arrival velocity, but crosses x 784 8-10 m high / 10 m south; no road CP, carry unproven",
+  "session": "J1121-053455",
+  "utc": "2026-11-21T05:35:23Z"
+ },
+ "e05-lap2:1121051039-433074ad05": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "GOOD exit but 40 deg heading crosses ~40 m south of the trigger; its road carry (715e) needed a grind to 299 km/h",
+  "session": "J1121-053455",
+  "utc": "2026-11-21T05:35:23Z"
+ },
+ "e05-lap2:1121052619-715e816c17": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "road 34.92 (human 35.00, best 34.70) but 299 km/h after a 53-tick grind, heading E onto the GT curve; same not-carryable class as 0073",
+  "session": "J1121-053455",
+  "utc": "2026-11-21T05:35:23Z"
+ },
+ "e05-lap2:1121052619-c50b99ed66": {
+  "est_final_delta_ms": -140.0,
+  "verdict": "plausible",
+  "reason": "passes 4.9 m from lap 3's border U-turn spot ~4 m above the border, no contact; nearest approach yet but rigid (0 gains in 1.2M), carry unproven",
+  "session": "J1121-053455",
+  "utc": "2026-11-21T05:35:23Z"
+ },
+ "e05-lap2:1121053440-a1bfed78f5": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "ring C 32.20 at lap 3's touch spot at 958 but no touch, flies east; only a base for the forced-boost recipe",
+  "session": "J1121-053455",
+  "utc": "2026-11-21T05:35:23Z"
+ },
+ "e05-lap2:1121055356-2ff636bb4c": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "ringCexit GOOD 32.308, best exit err 4.9 v(168,-11,220); crosses x784 inside trigger z but ~7-10 m above trigger top, no contact, rigid in height (min y 42.4). Needs ~8 m lower; carry unproven.",
+  "session": "J1121-062649",
+  "utc": "2026-11-21T06:27:11Z"
+ },
+ "e05-lap2:1121061637-978ff451fa": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "ringCexit GOOD err 10.7; hits GT curve 34.15 at trigger height 1 m south of trigger, 965->442 going east; no valid road CP in 8.2M. Slow east-going arrival, like the e240-line grinds.",
+  "session": "J1121-062649",
+  "utc": "2026-11-21T06:27:11Z"
+ },
+ "e05-lap2:1121062634-c8541d1ed2": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "Downward ring-C boost basin exit v(220,-67,156), ringCexit off 12.2 m, lands ~33.3 at (692,27,698) and slows to 535. Not carryable itself; shows deck window can change exit vy.",
+  "session": "J1121-062649",
+  "utc": "2026-11-21T06:27:11Z"
+ },
+ "e05-lap2:1121070031-280c824540": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "ringCexit GOOD 32.308 err 12.7; new nose-down basin crosses x784 at trigger height (y~24) but 25 m south (z~908), brackets 2ff6 (z946,y40). No road CP; carry unproven, my carry plausibles run ~100 ms generous.",
+  "session": "J1121-071827",
+  "utc": "2026-11-21T07:18:49Z"
+ },
+ "e05-lap2:1121071147-fa27f16c1d": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "ringCexit GOOD err 15.6, lap 3's heading 36.7 but vy -30; nose-down grass touch 34.05 (975->906), bounces NE under the road gate at y 14. Lap-1 grass model base; no road CP yet (0 valid in ~200k CPU). Speed kept is its value.",
+  "session": "J1121-071827",
+  "utc": "2026-11-21T07:18:50Z"
+ },
+ "e05-lap2:1121083951-eeacee6e0e": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "fa27 + brake held 33.90-34.10 over the 34.05 grass touch: noseboost 975->999 (fa27 unbraked 975->904), turn +81, but lands SE (845,11,882) 34.36, nearest pass 14-16 m from the road trigger; bounce vy +32 max vs ~+60 needed. Keeps speed, carry to road unproven; touch attitude must change.",
+  "session": "J1121-085450",
+  "utc": "2026-11-21T08:55:13Z"
+ },
+ "e05-lap2:1121094835-527f7e1265": {
+  "est_final_delta_ms": 300.0,
+  "verdict": "poor",
+  "reason": "No road CP: braked grass touch at 34.05 becomes a 1000 km/h U-turn heading SW away from the trigger (703,10,804 at 34.56); the road CP is behind it. Speed is kept but the arrival cannot be carried to the road without a second turn. Useful only as evidence that the grass touch can be steered, not as a base.",
+  "session": "J1121-095420",
+  "utc": "2026-11-21T09:54:34Z"
+ },
+ "e05-lap2:1121125631-acdfbf017e": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "ring C 32.21, lands at lap 1's grass spot (871,11,847) but crashes 947->15 brake off; ringCexit 7.6 m off; superseded by its child 4d4c",
+  "session": "J1121-131425",
+  "utc": "2026-11-21T13:14:44Z"
+ },
+ "e05-lap2:1121130931-4d4cab4546": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "nose-down (pitch -84) 947 km/h at lap 1's grass-chain spot 34.19; base for lap-1 NW noseboost/slide kick; no road CP shown, my carry estimates run ~100 generous",
+  "session": "J1121-131425",
+  "utc": "2026-11-21T13:14:44Z"
+ },
+ "e05-lap2:1121130932-c6ff37d790": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "plausible",
+  "reason": "braked noseboost 947->1000 turn -43 heading north at lap 1's 20.07-contact spot; NW slide + kick still missing (vel 220-245 m/s off lap 1's NW boost); lap 1 got CP 0.65 s after -> ~34.85 if carried; unproven",
+  "session": "J1121-131425",
+  "utc": "2026-11-21T13:14:45Z"
+ },
+ "e05-lap2:1121132258-861cb0b5f6": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "c6ff's 34.20 grass touch turned NW (lap 1's 20.07 contact), flies to road trigger 2.5 m low; superseded by its child 6fdf (road 34.68)",
+  "session": "J1121-140653",
+  "utc": "2026-11-21T14:07:23Z"
+ },
+ "e05-lap2:1121132832-6fdf4a26fa": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "Road 34.68 (human 35.00, target 34.19) heading W at 691 via lap 1's grass chain; post-CP lands pitch -45 and wheel-slides SW ~650, no boost yet; carry to ER1 unproven (past road carries gave 0.3+ s back)",
+  "session": "J1121-140653",
+  "utc": "2026-11-21T14:07:23Z"
+ },
+ "e05-lap2:1121134437-c45eed65f7": {
+  "est_final_delta_ms": -70.0,
+  "verdict": "plausible",
+  "reason": "Same 34.68 CP, exit 773 km/h W; then wheels slide SW ~660, rigid CP contact; ER1 carry unproven",
+  "session": "J1121-140653",
+  "utc": "2026-11-21T14:07:23Z"
+ },
+ "e05-lap2:1121140439-2e463be5d1": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "Road 34.68 at 776, exit vy -22 (vs -44): ~0.2 s more air, best base for a nose-down grass landing toward lap 1's 21.45 spot; ER1 carry unproven",
+  "session": "J1121-140653",
+  "utc": "2026-11-21T14:07:23Z"
+ },
+ "e05-lap2:1121142855-bdd11d7a98": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "Grass noseboost 672->1000 at 36.18-36.60 SW, but at 36.60 it is at (534,860), ~70 m behind the human lap 2's 36.55 boost spot (465,865): the road's 0.32 s lead is mostly gone by then. Carryable (on the grass at 1000), but unproven past 36.83 (994->717).",
+  "session": "J1121-150011",
+  "utc": "2026-11-21T15:00:47Z"
+ },
+ "e05-lap2:1121145434-e07a3f3178": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "plausible",
+  "reason": "Lap 3's diagonal grass line held near 1000 to 37.0, skims at 977/953, but reaches lap 3's slide area (171-232, 504-601) at 37.99-38.43, about 0.7-0.9 s after road vs lap 3's 2.89 s road->51.59, so ER1 ~39.5 if carried like lap 3 (= human 39.52), and it crashes 933->457 at 38.43 still ~40 m below ER1. Road gain not kept yet.",
+  "session": "J1121-150011",
+  "utc": "2026-11-21T15:00:47Z"
+ },
+ "e05-lap2:1121154542-3b5397f570": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "plausible",
+  "reason": "ER1 39.33 (human 39.52, -190) at 923 km/h, clean pass; but flies SSW ~40 m west of the bluewall and lands nose-down on grass at 40.27 without ER2. Gain at ER1 real; ER2 hand-off unproven, so discount ~130.",
+  "session": "J1121-155835",
+  "utc": "2026-11-21T15:59:08Z"
+ },
+ "e05-lap2:1121153726-bf9bb8269f": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "ER1 39.34 but frame touch 924->796 and exit WSW rigid (v(-141,27,-153)), far off the bluewall heading; superseded by 3b53.",
+  "session": "J1121-155835",
+  "utc": "2026-11-21T15:59:08Z"
+ },
+ "e05-lap2:1121153309-830f9cc150": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "No ER1: reaches ER1 plane ~39.38 but 15 m low, frame hit. Superseded by bf9b/3b53.",
+  "session": "J1121-155835",
+  "utc": "2026-11-21T15:59:08Z"
+ },
+ "e05-lap2:1122000004-59322c91c1": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "ringC 32.21, ringCexit GOOD 1.66 m, exit vy -15 (2ff6 -11) at 997 km/h, but heading 40.3 deg: crosses x784 at (783,38.6,902), 10 m high AND 40 m south of the trigger, no road CP. Further from the trigger than 2ff6; useful only as evidence that touch pitch trades exit vy for heading.",
+  "session": "J1122-000831",
+  "utc": "2026-11-22T00:08:48Z"
+ },
+ "e05-lap2:1122005154-2b23baa201": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "poor",
+  "reason": "GOOD ringCexit 32.306 with the needed exit vy -20, but heading 40 deg (2.6 deg too east) so it crosses x784 south of the trigger; bistable touch (roll 73 vs 50-67) rigid under heading+vy scores; no road CP. Same class as 5932.",
+  "session": "J1122-005949",
+  "utc": "2026-11-22T01:00:10Z"
+ },
+ "e05-lap2:1122004350-cf88b1dc34": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Knowledge lead: new ring-C boost basin (pitch -29) exits vy +38 at 40 deg, ringCexit 5.3 m high; flies far over the road trigger, no straight crossing possible.",
+  "session": "J1122-005949",
+  "utc": "2026-11-22T01:00:10Z"
+ },
+ "e05-lap2:1122014533-7472bdfdce": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "Ring C 32.24 at 933 km/h via a lap-3-like non-capped deck kick (new slow-arrival basin), but forced-boost exit v(198,-11,193) heads 46 deg, ringCexit missed by 4.2 m, vy -11 (needs ~-18). No road CP. Worth as a base for the slow touch (a19/b19 attitudes), not as an arrival.",
+  "session": "J1122-015226",
+  "utc": "2026-11-22T01:52:44Z"
+ },
+ "e05-lap2:1122021648-30858d6611": {
+  "est_final_delta_ms": -130.0,
+  "verdict": "promising",
+  "reason": "First line-1 road CP: 34.24 (+0.05 vs target, -0.44 vs line 2) by lap 3's straight ring-C exit, 912 km/h on the CP block at trigger height. Carry unproven: lands flat, SW U-turns found only at 420-460 km/h (lap 3 keeps ~900); ER1 needs <=39.33.",
+  "session": "J1122-024652",
+  "utc": "2026-11-22T02:47:27Z"
+ },
+ "e05-lap2:1122023538-6c02a4ea45": {
+  "est_final_delta_ms": -110.0,
+  "verdict": "plausible",
+  "reason": "Road 34.25 with contact on lap 3's 48.67 border spot (781.8,26.4,937.4) at 935, but attitude pitch -10 roll -54 rigid and brake by hand gives turn +43 at ~418: lap 3's nose-first braked U-turn not reachable from this spin yet.",
+  "session": "J1122-024652",
+  "utc": "2026-11-22T02:47:27Z"
+ },
+ "e05-lap2:1122021427-64e48af258": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "Lap 3's ring-C exit heading 37.6 deg, 997 km/h, crosses gate 10-12 m low; superseded by its child 3085 (road 34.24).",
+  "session": "J1122-024652",
+  "utc": "2026-11-22T02:47:27Z"
+ },
+ "e05-lap2:1122021158-75c3056a87": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Ring-C touch at lap 3's z, exit 36.4 deg, 14 m low at the gate, no road CP; a step to 64e4/3085.",
+  "session": "J1122-024652",
+  "utc": "2026-11-22T02:47:27Z"
+ },
+ "e05-lap2:1122031934-11b3e0a8d0": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.23 (0.01 ahead of 3085), same basin and attitude (yaw -46, roll -54), contacts lap 3's border spot but Metal slope turn +38 brake off (~389 km/h out); 3085's block U-turn carries only at 450-470 and its grass touch won't boost, so the 0.77 s road lead is mostly given back unless the ring-C touch gives lap 3's backwards tumble",
+  "session": "J1122-033913",
+  "utc": "2026-11-22T03:39:29Z"
+ },
+ "e05-lap2:1122040516-39acbc6722": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.25 on the CP block's Rubber border at human lap 2's contact attitude (yaw -62/3/-36, same v) 0.71 s ahead, 6 m east; U-turn out only 238-330 so carry to ER1 unproven",
+  "session": "J1122-043107",
+  "utc": "2026-11-22T04:31:24Z"
+ },
+ "e05-lap2:1122042156-feedfb4cc2": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "road 34.27 hits human lap 2's exact border contact point with the same velocity 0.73 s ahead, but roll -54 lands flat on Metal 943->397; needs ~+25 deg roll for the braked nosebug U-turn; carry unproven",
+  "session": "J1122-043107",
+  "utc": "2026-11-22T04:31:24Z"
+ },
+ "e05-lap2:1122051231-6bf61956bb": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.27; first CP contact now on the Rubber border at roll -38, bounce 943->677 matching human lap 2 (922->679) 0.6 s early, spins to pitch -73/roll +63; no boost yet, so the gain is only potential",
+  "session": "J1122-052323",
+  "utc": "2026-11-22T05:23:50Z"
+ },
+ "e05-lap2:1122051231-aa0e219351": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "road 34.27; human nosebug attitude reached but at the second touch on flat Metal 30 m NE; no boost (<=401); same base as 6bf6, slightly worse",
+  "session": "J1122-052323",
+  "utc": "2026-11-22T05:23:50Z"
+ },
+ "e05-lap2:1122051457-0777b7361c": {
+  "est_final_delta_ms": -50.0,
+  "verdict": "plausible",
+  "reason": "road 34.27; first boost on the CP border (Rubber slope 68, 34.17-34.33, 943->999 at roll -27) but it launches NW and up v(-176,109,184) to (615,124,1137), then 412->2 on concrete; 3 SW-turning attempts failed. Best base for a border boost, direction unsolved",
+  "session": "J1122-052323",
+  "utc": "2026-11-22T05:23:50Z"
+ },
+ "e05-lap2:1122072902-181b19bc47": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "Reaches human lap 2's 35.02 pre-kick state 0.72 s early (784.6,27.4,951.3, 699, pitch -78) but yaw -89 vs human -3 and it crashes into the z~952 face at 34.31 (164 km/h), brake or not; yaw fix rigid in 3 tries (pre-contact -30..-47, wall yaw/pitch trade off). Valuable base, but as an arrival it cannot be carried.",
+  "session": "J1122-074318",
+  "utc": "2026-11-22T07:43:45Z"
+ },
+ "e05-lap2:1122080042-67c0a3905a": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "no-boost carry measured (W1122-092739): 1132 m from ER1 at 39.6; no westward exit found",
+  "session": "J1122-101841",
+  "utc": "2026-11-22T10:19:03Z"
+ },
+ "e05-lap2:1122081017-5ee4cd0e76": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "road 34.25, reproduces lap 3's Rubber hit (940->632) but leaves nose-up (pitch +66) and crashes into the z~952 face 612->116; useful only as a step to 55ff",
+  "session": "J1122-083502",
+  "utc": "2026-11-22T08:35:25Z"
+ },
+ "e05-lap2:1122082223-55ffa04379": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "no-boost carry measured (W1122-092739): SE kick line ends ~1 km from ER1 at 39.6; worth nothing at ER1 until a westward boost exists",
+  "session": "J1122-101841",
+  "utc": "2026-11-22T10:19:03Z"
+ },
+ "e05-lap2:1122091223-5fc9ca0c7f": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "Road 34.25 same as 55ff; kick rotated SE->SSE (heading 148, 1000 km/h) but still clips the block's south edge at 34.43 and keeping speed runs east to the GT curve, away from ER1. Not SW; no carry. Only a step toward a SW kick, not an arrival worth more than 55ff.",
+  "session": "J1122-092650",
+  "utc": "2026-11-22T09:27:13Z"
+ },
+ "e05-lap2:1122133531-a2f0e07624": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "fb89 + one air brake press: lap 3's CP-border attitude (-174/8/64) at road 34.24, but 2.3 m low (y 27.4 vs 29.7), lands on the block's Metal bevel and dies NE; no carry. Same basin as 67c0 (attitude without height), which carried to nothing.",
+  "session": "J1122-140657",
+  "utc": "2026-11-22T14:07:35Z"
+ },
+ "e05-lap2:1122140647-3c7c1b07ee": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "985c air-window attitude search: -167/-4/76 at 34.20, road 34.24 at 913, still 2.3 m low, lands on Metal top; attitude alone not enough. Equivalent to a2f0 on the 3085 line.",
+  "session": "J1122-140657",
+  "utc": "2026-11-22T14:07:35Z"
+ },
+ "e05-lap2:1122134653-60f96006c2": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "poor",
+  "reason": "Deck-window height search: lap 3's height at the border spot (y 29.3, 936 km/h), ringCexit GOOD 32.349, but attitude lost (131/-21/8), no road CP (bounces off Metal at 34.21), air brake inert. Best base for height only.",
+  "session": "J1122-140657",
+  "utc": "2026-11-22T14:07:35Z"
+ },
+ "e05-lap2:1122161054-a9806c88b7": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "approach base: ringCexit GOOD 32.346 at 986 km/h, 1.9 m high / 19 deg yaw off at the border, lands on asphalt top, no road CP; worth what e417 shows",
+  "session": "J1122-164102",
+  "utc": "2026-11-22T16:41:26Z"
+ },
+ "e05-lap2:1122161055-ecc8c46348": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "road 34.21 but 956->27 km/h dead stop on the block; not carryable",
+  "session": "J1122-164102",
+  "utc": "2026-11-22T16:41:27Z"
+ },
+ "e05-lap2:1122163752-a9c9f0caec": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "exit vy -17 basin, 990 km/h, 0.9 m above lap 3 at x 779, attitude off, no road CP",
+  "session": "J1122-164102",
+  "utc": "2026-11-22T16:41:27Z"
+ },
+ "e05-lap2:1122163752-e417f4176f": {
+  "est_final_delta_ms": -10.0,
+  "verdict": "plausible",
+  "reason": "lap 3's border attitude (-169/-3/80 vs -172/-5/66) and Rubber border hit, 0.9 m high, 960->529, no road CP; best base for the border U-turn, unproven",
+  "session": "J1122-164102",
+  "utc": "2026-11-22T16:41:27Z"
+ },
+ "e05-lap2:1122191736-3726854582": {
+  "est_final_delta_ms": -10.0,
+  "verdict": "plausible",
+  "reason": "e417 + one air press 32.90: lap 3's Rubber-face contact (slope 72, 51 ticks) but ~1 m high and bleeds 960->369 (lap 3 968->899); brake inert over the contact, needs the height (exit vy) first. Best base on e417's line.",
+  "session": "J1122-192208",
+  "utc": "2026-11-22T19:22:31Z"
+ },
+ "e05-lap2:1122190956-4523ca19a0": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "a12 sibling + press 33.00: 53-tick contact but on the curb top ~1 m high, 960->425, no road CP; c4 (3726) is the better contact surface.",
+  "session": "J1122-192208",
+  "utc": "2026-11-22T19:22:31Z"
+ },
+ "e05-lap2:1122190956-24b5b5224f": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "first hit 960->622 like lap 3, but attitude -67/68/-165 and it crosses the block north to the far border (621->239); not carryable to the road.",
+  "session": "J1122-192208",
+  "utc": "2026-11-22T19:22:31Z"
+ },
+ "e05-lap2:1122200616-ee469fd2c2": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "road 34.27 on 0777's line; first fast WEST border kick (v(-208,76,133) 930) but it climbs at 76 m/s to an elevated structure at (511,109,1133), no noseboost (734); flattening it costs the speed (worker's grids, vy<70 no valid run). Right direction, wrong height; not carried to ER1",
+  "session": "J1122-202213",
+  "utc": "2026-11-22T20:22:48Z"
+ },
+ "e05-lap2:1122215604-2f4730c8c6": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "11b3 road 34.23; slow SW block U-turn (484 km/h) re-boosted to 1000 on grass; wheels kick only vy +24, 14 m under ER1 at 39.45, ER1 not collected. Even collected ~39.5 (human 39.52): road gain given back",
+  "session": "J1122-221106",
+  "utc": "2026-11-22T22:11:27Z"
+ },
+ "e05-lap2:1122220219-16f7450ad3": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "from 2f47: kick vy +36, 24 m from ER1 centre at 39.40, not collected; best case ER1 ~39.5, human pace, road gain lost",
+  "session": "J1122-221106",
+  "utc": "2026-11-22T22:11:28Z"
+ },
+ "e05-lap2:1122220647-e4d85671f5": {
+  "est_final_delta_ms": 80.0,
+  "verdict": "plausible",
+  "reason": "from 16f7: vy +43 kick reaches ER1 height ~20 m east/short at 39.45, not collected; collected ER1 ~39.5 (human 39.52, 3b53 39.33). Carry-able but no gain shown",
+  "session": "J1122-221106",
+  "utc": "2026-11-22T22:11:28Z"
+ },
+ "e05-lap2:1122221052-8de40f5574": {
+  "est_final_delta_ms": 60.0,
+  "verdict": "plausible",
+  "reason": "best of the grass-U-turn family: 17.5 m from ER1 centre at 39.55, not collected; would be ~39.55 at ER1, behind 3b53's 39.33 and the human's 39.52",
+  "session": "J1122-221106",
+  "utc": "2026-11-22T22:11:28Z"
+ },
+ "e05-lap2:1122222032-11bec5d7f3": {
+  "est_final_delta_ms": 220.0,
+  "verdict": "poor",
+  "reason": "ER1 39.60 after the slow SW block U-turn + 2 s grass drive; exits SW, rigid on kick/drive windows, can't make 39.33; line ~42.40",
+  "session": "J1122-230229",
+  "utc": "2026-11-22T23:03:01Z"
+ },
+ "e05-lap2:1122223421-ea322dc426": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "ER1 39.58 at 680 km/h heading SW, flies off to (-130,29,83); same rigid grass line as 11be, ~0.25 s short of the 39.33 bar",
+  "session": "J1122-230229",
+  "utc": "2026-11-22T23:03:01Z"
+ },
+ "e05-lap2:1122225219-5043d180d6": {
+  "est_final_delta_ms": -120.0,
+  "verdict": "plausible",
+  "reason": "road 34.20 at 932 on lap 3's border surface (Rubber slope 44, y 28.5) but 960->518 east, no U-turn yet; value depends on the U-turn",
+  "session": "J1122-230229",
+  "utc": "2026-11-22T23:03:01Z"
+ },
+ "e05-lap2:1122225224-9a4c82b1ac": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.20 but 618 km/h at the CP, Rubber-44 contact bleeds 960->294 heading east; weaker sibling of 5043",
+  "session": "J1122-230229",
+  "utc": "2026-11-22T23:03:01Z"
+ },
+ "e05-lap2:1122225718-4e1a11e9fb": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "road 34.19 (= target) at 943 km/h, lap-3 border position/attitude; hit on block Metal slope 25 (not lap 3's Rubber), 960->328, turn +38, no U-turn; not carried",
+  "session": "J1122-230229",
+  "utc": "2026-11-22T23:03:01Z"
+ },
+ "e05-lap2:1123004006-3cccc8cc1d": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "road 34.20; reproduces lap 3's first Rubber hit and 48.78 pre-noseboost state (2 m/4 m/s/15 deg); north-face nose kick flips vx (a19) or vz (a23) but not both, then stops. Nearest base to lap 3's U-turn; unproven.",
+  "session": "J1123-005255",
+  "utc": "2026-11-23T00:53:22Z"
+ },
+ "e05-lap2:1123003339-2a60d47974": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.20; hits lap 3's noseboost spot but vz 179 vs 149, stops 706->284. 3ccc supersedes.",
+  "session": "J1123-005255",
+  "utc": "2026-11-23T00:53:22Z"
+ },
+ "e05-lap2:1123003338-a4bd2c5eec": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "road 34.20; lap 3's first hit reproduced (631 km/h), then flies NE to the north face and stops; parent of 3ccc.",
+  "session": "J1123-005255",
+  "utc": "2026-11-23T00:53:22Z"
+ },
+ "e05-lap2:1123003338-ff29f5ca6e": {
+  "est_final_delta_ms": -30.0,
+  "verdict": "plausible",
+  "reason": "road 34.19; lap 3's exact border arrival (pos/vel within ~1, ypr ~10 deg), but rubber hit 960->909 with no U-turn.",
+  "session": "J1123-005255",
+  "utc": "2026-11-23T00:53:22Z"
+ },
+ "e05-lap2:1123012916-fc656c2c2f": {
+  "est_final_delta_ms": -80.0,
+  "verdict": "plausible",
+  "reason": "first 997 km/h reversal on the CP block top (v(-128,0,-246) at 34.38), road 34.20; heading too far south, dies on the south lip z~932; no cpexit",
+  "session": "J1123-014520",
+  "utc": "2026-11-23T01:45:40Z"
+ },
+ "e05-lap2:1123013127-5cf826160b": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "997 reversal v(-195,1,-197) at 34.36 but 17 m east of lap 3's; clips south border 980->540; cpexit 34.784 19.7 m off at 417 - not a carry yet, best base for a more westward/northern reversal",
+  "session": "J1123-014520",
+  "utc": "2026-11-23T01:45:41Z"
+ },
+ "e05-lap2:1123014336-85b721ef3d": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "same as 5cf8 (reversal 997 v(-197,1,-195) 34.36), still clips south border 980->559; nearest cpexit crossing 34.754 19.1 m off at 466; best base",
+  "session": "J1123-014520",
+  "utc": "2026-11-23T01:45:41Z"
+ },
+ "e05-lap2:1123023539-3a39929d93": {
+  "est_final_delta_ms": 50.0,
+  "verdict": "plausible",
+  "reason": "Best cpexit so far: 34.621, 3.96 m off, but 667 km/h WSW v(-170,12,-71), 90 m/s off lap 3's exit (needs 900+); exit looks rigid on every window 34.20-34.55; grass 36.47 at 632 with no boost. Faster than the grass line (+200), but ~300 km/h short of lap 3's carry.",
+  "session": "J1123-024541",
+  "utc": "2026-11-23T02:46:03Z"
+ },
+ "e05-lap2:1123022818-66a7badd17": {
+  "est_final_delta_ms": 70.0,
+  "verdict": "plausible",
+  "reason": "cpexit 34.615, 6.5 m off, 680 km/h v(-167,19,-86), err 81; south-border clip 980->734 instead of ->540. Same rigid ~670 km/h exit as 3a39, further off the point, grass later (36.75 at 577).",
+  "session": "J1123-024541",
+  "utc": "2026-11-23T02:46:03Z"
+ },
+ "e05-lap2:1123042154-3c3ee932fb": {
+  "est_final_delta_ms": -20.0,
+  "verdict": "plausible",
+  "reason": "First lap-3-style spike U-turn leaving the CP block in clean flight at 928 km/h; cpexit 34.489 on target time but 8 m off, heading ~-102 vs -124 (err 106), vy +30; heading rigid at -100 on 6 windows and the air carry goes straight W, 40 m up. Best base for the road; worth more than 3a39 (+50) only if the heading can be turned.",
+  "session": "J1123-043640",
+  "utc": "2026-11-23T04:37:08Z"
+ },
+ "e05-lap2:1123042154-fcaf1d513e": {
+  "est_final_delta_ms": -15.0,
+  "verdict": "plausible",
+  "reason": "Twin of 3c3e: cpexit 34.489, 8.5 m off, 926 km/h, v(-249,26,-57), slightly lower vy; same -100 heading problem.",
+  "session": "J1123-043640",
+  "utc": "2026-11-23T04:37:08Z"
+ },
+ "e05-lap2:1123041927-4bc386a56b": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "plausible",
+  "reason": "Spike + W slide on block, cpexit 34.494 but 10 m off at 741 km/h, then a hit takes it to 613; superseded by its children 3c3e/fcaf.",
+  "session": "J1123-043640",
+  "utc": "2026-11-23T04:37:09Z"
+ },
+ "e05-lap2:1123041708-efabd09c65": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "Exact lap-3 exit velocity at 34.34 but 16 m south: clips the border 997->424, cpexit 34.740 at 324 km/h. Useful only as a reference state; forcing z>938.5 loses the 2nd touch.",
+  "session": "J1123-043640",
+  "utc": "2026-11-23T04:37:09Z"
+ },
+ "e05-lap2:1123041004-e5d0bc430c": {
+  "est_final_delta_ms": 200.0,
+  "verdict": "poor",
+  "reason": "Spike at 34.29 exits due south and stops on the south border at 34.39; intermediate step.",
+  "session": "J1123-043640",
+  "utc": "2026-11-23T04:37:09Z"
+ },
+ "e05-lap2:1123053954-d42d73f253": {
+  "est_final_delta_ms": -40.0,
+  "verdict": "plausible",
+  "reason": "cpexit 34.503 at 903 km/h heading -134 (lap 3 -124), err 50.9 best so far, but 8.5 m south and 4.7 m high after hopping the south border at vy +28; first fast exit in lap 3's direction, position off",
+  "session": "J1123-054237",
+  "utc": "2026-11-23T05:42:57Z"
+ },
+ "e05-lap2:1123053227-12bc99996e": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "poor",
+  "reason": "lap 3-style one-tick spike to -135 at 995, but clips the south border 969->628; cpexit 34.520 at 644 km/h, too slow to carry",
+  "session": "J1123-054237",
+  "utc": "2026-11-23T05:42:58Z"
+ },
+ "e05-lap2:1123053443-51479f0886": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "poor",
+  "reason": "spike -132, predicted z 932.5, still clips border 973->767; cpexit 34.502 3.2 m at 723 km/h, err 91.6; base for d42d only",
+  "session": "J1123-054237",
+  "utc": "2026-11-23T05:42:58Z"
+ },
+ "e05-lap2:1123051349-cd1c0547db": {
+  "est_final_delta_ms": -15.0,
+  "verdict": "plausible",
+  "reason": "cpexit 34.487 6.7 m at 967 km/h but WSW climbing exit heading ~-100 (vy +29); same basin as 3c3e, not the -124 exit the human wants",
+  "session": "J1123-054237",
+  "utc": "2026-11-23T05:42:58Z"
+ },
+ "e05-lap2:1123055824-e64ff417b4": {
+  "est_final_delta_ms": -45.0,
+  "verdict": "plausible",
+  "reason": "d42d hop line refined: cpexit 34.500, 904 km/h, heading -132..-138, 7.9 m off, err 43 (best so far); still hops (vy +26), not GOOD; carry untested",
+  "session": "J1123-063347",
+  "utc": "2026-11-23T06:34:05Z"
+ },
+ "e05-lap2:1123060425-98b2d4fe06": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "poor",
+  "reason": "flat 4620 km/h spike to heading -130.6 but clips the south border (972->781, turns -108); cpexit 750 km/h, err 88.5",
+  "session": "J1123-063347",
+  "utc": "2026-11-23T06:34:05Z"
+ },
+ "e05-lap2:1123061958-a3d20ef420": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "poor",
+  "reason": "best spike direction so far (-128.7, flat, 995) but projected z 933.1 vs ~936 needed: clips the border 974->788; cpexit 759 km/h, 5.9 m. Best base for the spike-position search",
+  "session": "J1123-063347",
+  "utc": "2026-11-23T06:34:05Z"
+ },
+ "e05-lap2:1123070715-822d6549f7": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "north-family spike at lap 3's exact spot (790.6,953.9) but heading -145 vs -124.5; clips south border 956->601, cpexit 5.1 m off at 535 km/h; not a carry. Useful as a north-family state (spot right, heading wrong), behind a3d2 (-128.7)",
+  "session": "J1123-072610",
+  "utc": "2026-11-23T07:26:26Z"
+ },
+ "e05-lap2:1123080133-1e27f4c4d9": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "poor",
+  "reason": "lap 3's first Rubber hit + rotation reproduced, but no spike: north-face scrape to ~230 km/h at 34.30; base only",
+  "session": "J1123-081909",
+  "utc": "2026-11-23T08:19:29Z"
+ },
+ "e05-lap2:1123080551-a6e4452c10": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "poor",
+  "reason": "spike at 34.28 heading -127.5 but clips the south border: cpexit 6.6 m off, 721 km/h, err 115; not a carry",
+  "session": "J1123-081909",
+  "utc": "2026-11-23T08:19:29Z"
+ },
+ "e05-lap2:1123081147-6292e761a5": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "plausible",
+  "reason": "best spike heading so far (-126.6 vs lap 3 -124.5) on lap 3's first-hit line; projected z at x766 934.1 needs ~936, still clips; best base for the spike-position search",
+  "session": "J1123-081909",
+  "utc": "2026-11-23T08:19:29Z"
+ },
+ "e05-lap2:1123085453-5412bec932": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "cpexit position near-miss (0.92 m) but v(-178,12,-70): heading ~-112 vs needed -124 direction (-216,-148), 689 km/h, err 87.5; spike heading -136 (worse than 6292's -126.6). Same class as 98b2: right spot, wrong direction and too slow to reach ER1 on lap 3's line.",
+  "session": "J1123-091023",
+  "utc": "2026-11-23T09:10:43Z"
+ },
+ "e05-lap2:1123103156-85ef8f6ffc": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "spike -138 at 6292's spot (790.1,951.9), clips south border 34.37; cpexit 0.71 m but 662 km/h, err 93.7: wrong direction, not a carry; 6292 (-126.6) is further along",
+  "session": "J1123-105810",
+  "utc": "2026-11-23T10:58:29Z"
+ },
+ "e05-lap2:1123105753-b2717f6d0b": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "spike -132.8 at same spot, still clips south border; cpexit 2.18 m/724 km/h err 86.2 (best err of spike family) but heading still worse than 6292's -126.6; near-miss only",
+  "session": "J1123-105810",
+  "utc": "2026-11-23T10:58:30Z"
+ },
+ "e05-lap2:1123113428-c7c5d6086c": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "poor",
+  "reason": "road 34.20 but spike heads WNW -73 and dies on the north face (265 km/h); no cpexit; knowledge lead only",
+  "session": "J1123-115024",
+  "utc": "2026-11-23T11:50:46Z"
+ },
+ "e05-lap2:1123114420-77e6276d15": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "road 34.20, lap 3's pre-spike velocity at 34.27 but spike goes SSE +166.7 at 997 km/h, ~70 deg off lap 3's -124; no cpexit; not a base over 6292 (-126.6)",
+  "session": "J1123-115024",
+  "utc": "2026-11-23T11:50:46Z"
+ },
+ "e05-lap2:1123114740-f9fe8a6743": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "child of 77e6, spike +169 (climbs ~1 deg/pair, plateau); same SSE side ~67 deg off -124; no cpexit",
+  "session": "J1123-115024",
+  "utc": "2026-11-23T11:50:46Z"
+ },
+ "e05-lap2:1123123833-d3ec8dec7a": {
+  "est_final_delta_ms": 12.0,
+  "verdict": "plausible",
+  "reason": "double spike, cpexit 34.505 miss 5.21 m, 871 km/h, v err 37.8 (lowest); airborne over south rim but heading -117/vy +17 and 4 m side; not GOOD",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:03Z"
+ },
+ "e05-lap2:1123122826-5361c4e432": {
+  "est_final_delta_ms": 12.0,
+  "verdict": "plausible",
+  "reason": "double spike base of d3ec: cpexit 34.505 miss 4.85 m, 873 km/h err 39.8; second spike ~11 m south of lap 3 line; best base for pulling it north",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:03Z"
+ },
+ "e05-lap2:1123122617-414ee9afdd": {
+  "est_final_delta_ms": 18.0,
+  "verdict": "plausible",
+  "reason": "double spike, cpexit 4.29 m too high, heading -116, err 52.1, 891 km/h; superseded by 5361",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:03Z"
+ },
+ "e05-lap2:1123122409-bf37dda07a": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "first double spike over south rim at 900+, cpexit miss 5.49 m (4.87 up), err 63.2; ancestor of 5361",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:03Z"
+ },
+ "e05-lap2:1123121951-5aeb23ed5e": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "b271 post-spike tweak: 1.96 m but 726 km/h, err 84.8, still clips the rim; slow exit is not the wanted carry",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:04Z"
+ },
+ "e05-lap2:1123120352-5b956a9d02": {
+  "est_final_delta_ms": 40.0,
+  "verdict": "poor",
+  "reason": "double spike flat west heading -107, clips rim at 34.45, cpexit miss 10.95 m; superseded by 822d-family double spikes",
+  "session": "J1123-124139",
+  "utc": "2026-11-23T12:42:04Z"
+ },
+ "e05-lap2:1123131713-b8516c7e31": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "single spike on lap 3's exit line (0.8-1.2 m) at 995 km/h, heading -128, but pinned at y 27.4 and hits the south rim 34.40; cpexit miss 5.02 m, err 94.9, 767 km/h; heading plateaus -128",
+  "session": "J1123-133432",
+  "utc": "2026-11-23T13:34:57Z"
+ },
+ "e05-lap2:1123131714-d790dca0bd": {
+  "est_final_delta_ms": 35.0,
+  "verdict": "poor",
+  "reason": "second spike has lap 3's exact exit velocity at 997 km/h but 10 m south after a 6-tick slide; hits rim 34.37 at 383 km/h; knowledge only",
+  "session": "J1123-133432",
+  "utc": "2026-11-23T13:34:57Z"
+ },
+ "e05-lap2:1123132158-c892fa4761": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "double spike clears the south rim at lap 3's pass (x764 z935) at 982 km/h, but heading -102 (needs -124), cpexit side 9.83 m, err 140; rim passable is knowledge",
+  "session": "J1123-133432",
+  "utc": "2026-11-23T13:34:57Z"
+ },
+ "e05-lap2:1123135552-624bd0a21a": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "cpexit 34.493 miss 1.46 m at 914 km/h but heading ~-109, err 70.2, vy +15; 2nd spike 9 m south of lap 3's exit so a -124 line hits the rim; plateaued. Not GOOD, not a carry.",
+  "session": "J1123-143209",
+  "utc": "2026-11-23T14:32:26Z"
+ },
+ "e05-lap2:1123141948-40b16af5f2": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "Knowledge lead: at 34.32 2.6 m from lap 3's exit point heading -133, 989 km/h (closest state yet), but a third block-top spike at 34.35 turns it due west, cpexit 18.5 m. Not carriable as is.",
+  "session": "J1123-143209",
+  "utc": "2026-11-23T14:32:27Z"
+ },
+ "e05-lap2:1123150249-680d2a4078": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "first airborne exit over the south rim at 900+ (2nd spike vy +25), cpexit 34.492 nearest legal 2.61 m by harness but heading -114, err 52; basin converged at err ~50, no GOOD, not a carry",
+  "session": "J1123-154249",
+  "utc": "2026-11-23T15:43:09Z"
+ },
+ "e05-lap2:1123163623-957ecc3e3e": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "cpexit 1.54 m at 920 km/h but heading ~-107 (v -241,17,-84, err 69.7): same class as 624b; the rim-edge 2nd spike caps heading at -103..-114, so no -124 exit to end ring 1. Road 34.20.",
+  "session": "J1123-163635",
+  "utc": "2026-11-23T16:36:53Z"
+ },
+ "e05-lap2:1123172529-7ece3be97b": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "First reproduction of lap 3's single block-top wheel spike (0.2 m from 48.80 spot, 997 km/h) but heading -133 vs -124; the 20 m/s velocity miss sends it onto the south rim at (766,932): cpexit 0.66 m but 747 km/h, err 70 (not GOOD). Right mechanism; needs ~9 deg more west at the spike to clear the rim at speed.",
+  "session": "J1123-172731",
+  "utc": "2026-11-23T17:28:04Z"
+ },
+ "e05-lap2:1123172322-3725294e55": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "plausible",
+  "reason": "Lap 3's 48.77 block-top contact reproduced within 1 m and its attitude, at 650 km/h; no spike itself but its child 7ece fires lap 3's spike. Value is as a base for the spike-heading search.",
+  "session": "J1123-172731",
+  "utc": "2026-11-23T17:28:04Z"
+ },
+ "e05-lap2:1123171120-193deee6c8": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "Knowledge: lap 3's first-hit attitude via ring-C touch; slide 2 m short, no spike, leaves east at 665. Superseded by 3725/7ece.",
+  "session": "J1123-172731",
+  "utc": "2026-11-23T17:28:04Z"
+ },
+ "e05-lap2:1123203641-ee071fc04a": {
+  "est_final_delta_ms": 10.0,
+  "verdict": "plausible",
+  "reason": "spike at lap 3's heading -124.7/997 on lap 3's line, still 955 km/h at x 762.5; 0.4-1 m too low, clips SW border -> cpexit 5.8 m/716. Closest hand-off state yet; unproven until border cleared",
+  "session": "J1123-204203",
+  "utc": "2026-11-23T20:42:25Z"
+ },
+ "e05-lap2:1123200523-b57246e7e2": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "plausible",
+  "reason": "single spike -127/997, 0.8 m from lap 3 exit pt at 34.34 but 1.4 m low; border clip -> cpexit 3.43 m/796. Superseded by ee07's heading",
+  "session": "J1123-204203",
+  "utc": "2026-11-23T20:42:25Z"
+ },
+ "e05-lap2:1123202012-48b7fd7fb1": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "cpexit 1.11 m err 48 but 845 km/h (<924, speed not recoverable per human); border clip only softened, basin converged",
+  "session": "J1123-204203",
+  "utc": "2026-11-23T20:42:25Z"
+ },
+ "e05-lap2:1123211005-cc790dbd85": {
+  "est_final_delta_ms": -90.0,
+  "verdict": "poor",
+  "reason": "ER1 38.83 (720 km/h) on human lap 2's grass slide from cpexit near-miss 624b (914, no GOOD); crosses ER1 rising vy+21, overflies bluewall, ER2 rigid across 6+ scores: cannot be carried. Also against the 11-23 rule (no ER1 carry from near-misses).",
+  "session": "J1123-213446",
+  "utc": "2026-11-23T21:35:13Z"
+ },
+ "e05-lap2:1123211808-a70f33047c": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "poor",
+  "reason": "ER1 38.82, same rising crossing as cc79; ER2 shown rigid (min vy after ER1 +19). Dead end as it stands; carry test from a near-miss, against the 11-23 rule.",
+  "session": "J1123-213446",
+  "utc": "2026-11-23T21:35:13Z"
+ },
+ "e05-lap2:1124003758-4a9f6329d1": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "plausible",
+  "reason": "lap 3's single-spike line at -123.5/999, airborne post-spike like lap 3, but ~0.8 m low (spike vy -1 vs +6.8) so it glances the SW border -> cpexit 3.48 m/862 err 64; right heading, needs height",
+  "session": "J1124-010709",
+  "utc": "2026-11-24T01:07:31Z"
+ },
+ "e05-lap2:1124003759-087857fa28": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "rim double-spike family from ee07: 2nd spike -118.6, border clip -> 921, heading -110, cpexit 2.74 m err 68; rim family heading capped short of -124",
+  "session": "J1124-010709",
+  "utc": "2026-11-24T01:07:31Z"
+ },
+ "e05-lap2:1124005705-f8fa2b3669": {
+  "est_final_delta_ms": 5.0,
+  "verdict": "plausible",
+  "reason": "nearest cpexit yet: 1.71 m, 931 km/h, err 43.2 (3.2 over GOOD) via soft block-top touch over the border; heading -115 vs -124 and vy +14 set by the rim spike, refits converged at 42.3-43",
+  "session": "J1124-010709",
+  "utc": "2026-11-24T01:07:31Z"
+ },
+ "e05-lap2:1124010055-71fe7752d8": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "plausible",
+  "reason": "refit of f8fa: cpexit 1.76 m, 932 km/h, err 42.4 (2.4 over GOOD); converged on 33.95-34.48 incl. blips; heading -115 from the rim spike is the remaining error",
+  "session": "J1124-010709",
+  "utc": "2026-11-24T01:07:31Z"
+ },
+ "e05-lap2:1124011949-0d81f74ce5": {
+  "est_final_delta_ms": 5.0,
+  "verdict": "plausible",
+  "reason": "d3ec double-spike family on exact physics: cpexit miss 5.34 m, err 37.5 (passes) but 898 km/h (GOOD 924); speed lost at the 34.36 south-rim bounce, converged 897-898 over many windows. Same road arrival as the anchor line; 1 of 3 GOOD criteria short, rigid.",
+  "session": "J1124-015810",
+  "utc": "2026-11-24T01:58:32Z"
+ },
+ "e05-lap2:1124013907-f58e16e410": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "plausible",
+  "reason": "lap 3's line from 4a9f: single spike -124/999, one-wheel block-top ride, lift at 34.41 (vy +15, 960, -124.2) but ~0.25 m low at x 760 (28.04 vs 28.29), clips the SW border -> cpexit 5.94 m/err 113/722. Right direction, height short; closer than 4a9f's 0.8 m but its own cpexit is worse.",
+  "session": "J1124-015810",
+  "utc": "2026-11-24T01:58:32Z"
+ },
+ "e05-lap2:1124023437-3399af743d": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "Knowledge lead: westward single spike (-121/999) still descends and clips the SW border edge (z~931.5) at 34.44, 963->813; cpexit 8.76 m at 794 km/h, far from GOOD. Road 34.20 is fine but the exit can't be carried. Useful only for mapping the border edge (height y>=28.3 needed).",
+  "session": "J1124-025023",
+  "utc": "2026-11-24T02:50:41Z"
+ },
+ "e05-lap2:1124033920-cc24cb5d2a": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "poor",
+  "reason": "new lifted-east-then-turned-west family; cpexit err 27.7 / 990 km/h pass but 24.3 m to the side; superseded by its children 693b/ba49",
+  "session": "J1124-034220",
+  "utc": "2026-11-24T03:42:46Z"
+ },
+ "e05-lap2:1124034046-693b0e84d3": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "plausible",
+  "reason": "cc24 pull: cpexit 34.525, err 32.8, 986 km/h pass GOOD, miss 20.8 m; superseded by ba49",
+  "session": "J1124-034220",
+  "utc": "2026-11-24T03:42:46Z"
+ },
+ "e05-lap2:1124034201-ba492ad3b8": {
+  "est_final_delta_ms": 10.0,
+  "verdict": "plausible",
+  "reason": "road 34.20 (ee07 line); cpexit 34.521 err 27.2 at 984 km/h pass GOOD, miss 17.7 m side (needs <=6), pull still improving ~3 m/min; first family passing both err and speed; unproven whether the side miss closes",
+  "session": "J1124-034220",
+  "utc": "2026-11-24T03:42:46Z"
+ },
+ "e05-lap2:1124035819-79b572c37a": {
+  "est_final_delta_ms": 20.0,
+  "verdict": "poor",
+  "reason": "road 34.20 on ba49's line; cpexit err 25.5/987 pass but side miss floored at 16.2 m (0 improvements in 550k on the offset): turn-back family rigid, can't reach GOOD",
+  "session": "J1124-043607",
+  "utc": "2026-11-24T04:36:29Z"
+ },
+ "e05-lap2:1124043247-42c7cc63b6": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "south-spike leg cuts the side miss to 10.9 m but err 75.5 at 826 km/h (fails both); direction and speed given away",
+  "session": "J1124-043607",
+  "utc": "2026-11-24T04:36:29Z"
+ },
+ "e05-lap2:1124043557-639b0ffbde": {
+  "est_final_delta_ms": 30.0,
+  "verdict": "poor",
+  "reason": "10.56 m, err 83.4, 816 km/h; south leg not longer (border contact after it); worse than 42c7 on err/speed",
+  "session": "J1124-043607",
+  "utc": "2026-11-24T04:36:29Z"
+ },
+ "e05-lap2:1124060254-539414cdf8": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "cpexit miss 1.25/932 km/h pass but heading -110 (err 65.3) rigid under refits; not a usable lap-3 exit",
+  "session": "J1124-064313",
+  "utc": "2026-11-24T06:43:34Z"
+ },
+ "e05-lap2:1124061141-4483b205fb": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "err 39.2 passes but 4.4 m high (miss 6.54) and 901 km/h, both rigid; south-heading family",
+  "session": "J1124-064313",
+  "utc": "2026-11-24T06:43:34Z"
+ },
+ "e05-lap2:1124062850-27151120b4": {
+  "est_final_delta_ms": 25.0,
+  "verdict": "poor",
+  "reason": "converges onto 0d81 basin: miss 5.30, err 37.5, 897 km/h speed floor",
+  "session": "J1124-064313",
+  "utc": "2026-11-24T06:43:34Z"
+ },
+ "e05-lap2:1124063629-b64933d187": {
+  "est_final_delta_ms": 15.0,
+  "verdict": "plausible",
+  "reason": "best base: cpexit miss 0.57, err 39.8 both GOOD; only speed fails (855 vs 924), rigid in refits so far",
+  "session": "J1124-064313",
+  "utc": "2026-11-24T06:43:34Z"
+ },
+ "e05-lap2:1124124050-9738af61d7": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.68 falling (pitch 62), clean ring pass at 700 km/h from cpexit-GOOD 71fe; best set-up for lap 3's bluewall noseboost, but no bluewall contact found yet and post-wall max 551-580 km/h so far; 0.34 off the 38.34 goal",
+  "session": "J1124-124302",
+  "utc": "2026-11-24T12:43:41Z"
+ },
+ "e05-lap2:1124121431-2d71594b1a": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.63 (best legal, 0.29 off goal 38.34), clean at 742 km/h but rising vy +25 at y 44.6 and overflies the bluewall; needs the post-ER1 RoadMain bounce (a11/9738) to come down, which costs time",
+  "session": "J1124-124302",
+  "utc": "2026-11-24T12:43:41Z"
+ },
+ "e05-lap2:1124121204-44f023b4cd": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "ER1 38.72 rising vy +35 at y 57.6, 690 km/h, then ring-edge scrape 38.74-39.24; a70f-class high/rising arrival, superseded by its children 2d71/9738",
+  "session": "J1124-124302",
+  "utc": "2026-11-24T12:43:41Z"
+ },
+ "e05-lap2:1124132240-0644dcaba5": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.64 at 747 km/h on lap 3's own ER1 spot, same class as 2d71 (38.63): heading -144 and rising (lap 3 -165 falling), so no bluewall carry shown; ER2 unreached.",
+  "session": "J1124-133430",
+  "utc": "2026-11-24T13:34:50Z"
+ },
+ "e05-lap2:1124132240-5ac9cdc363": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "No ER1. Fast approach (40-tick grass noseboost to 985, no arch-ring bump): 958 km/h at the tube (2d71: 824), under ER1 at 38.40 but 25 m low and nose-up (pitch +61), no lift found in ~8 searches. Potential ER1 ~38.40 unproven; best base for the upstream family.",
+  "session": "J1124-133430",
+  "utc": "2026-11-24T13:34:50Z"
+ },
+ "e05-lap2:1124142135-cd13c0046f": {
+  "est_final_delta_ms": -300.0,
+  "verdict": "promising",
+  "reason": "ER1 38.66 then lap 3's bluewall noseboost 622->1000 leaving v(229,-1,-157) ~ lap 3; first run past ER1 heading for ER2 at the cap. Inner-corner contact 39.58 costs 996->492 (lap 3 grazes); fix that and ER2 ~40.1 is in reach.",
+  "session": "J1124-142540",
+  "utc": "2026-11-24T14:26:06Z"
+ },
+ "e05-lap2:1124141941-502f6e466e": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "First bluewall noseboost (622->999) but leaves north; its child cd13 fixes the direction with a heading cond, so the contact is reusable.",
+  "session": "J1124-142540",
+  "utc": "2026-11-24T14:26:06Z"
+ },
+ "e05-lap2:1124141728-bef43900d2": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.66 via ring-frame turn to -165, lap 3's wall attitude at 39.10 (623 km/h); carried by 502f/cd13 to the noseboost.",
+  "session": "J1124-142540",
+  "utc": "2026-11-24T14:26:06Z"
+ },
+ "e05-lap2:1124141509-9cbfc1a120": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "poor",
+  "reason": "Touches the bluewall at lap 3's spot but pitch -38 and stops dead (626->155); superseded by bef4.",
+  "session": "J1124-142540",
+  "utc": "2026-11-24T14:26:06Z"
+ },
+ "e05-lap2:1124141139-cffe1f5e66": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.66 (+0.03 on 2d71) via 2-tick ring-frame touch turning to -165 falling; the only ER1 pass that hands off to the bluewall (carried by bef4->cd13).",
+  "session": "J1124-142540",
+  "utc": "2026-11-24T14:26:06Z"
+ },
+ "e05-lap2:1124162931-a20ceef04f": {
+  "est_final_delta_ms": -150.0,
+  "verdict": "plausible",
+  "reason": "ER2 40.21 (human 40.93, lap3 pace 40.07) after 1-tick corner kick + slope touch; carried to line 42.31 by 0e06 without straight noseboost (360 km/h). With the ER2 clip leaving vy<=0 and a noseboost ~41.9.",
+  "session": "J1124-171249",
+  "utc": "2026-11-24T17:13:13Z"
+ },
+ "e05-lap2:1124165617-4356825df8": {
+  "est_final_delta_ms": 250.0,
+  "verdict": "poor",
+  "reason": "ER2 40.22 clean pass, vy +119 kept, climbs over the straight; knowledge only.",
+  "session": "J1124-171249",
+  "utc": "2026-11-24T17:13:13Z"
+ },
+ "e05-lap2:1124165617-68b32883aa": {
+  "est_final_delta_ms": 0.0,
+  "verdict": "poor",
+  "reason": "ER2 40.22 keeps 608 km/h but y 85-87 above the straight and drifting south; lane recovery cost ~100 km/h in W1124-162200's tests.",
+  "session": "J1124-171249",
+  "utc": "2026-11-24T17:13:13Z"
+ },
+ "e05-lap2:1124175516-c3dcd791b7": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "ER2 40.21 at 803 km/h with a slowdown-free 1-tick clip, but leaves SE and climbing v(196,49,-86); turning it east brought back the lateral slowdown (2 pairs) and a 38.67-40.19 search at 700+ found nothing. Worth knowing, not yet a base for the straight.",
+  "session": "J1124-180638",
+  "utc": "2026-11-24T18:07:01Z"
+ },
+ "e05-lap2:1124184739-d43d15aa2a": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "No ER1. U-turn exit misses cpexit GOOD (err 45.9 > 43), against feedback 2026-11-24 (work only from a GOOD exit). Faster grass drive (942 km/h at 37.60) but passes south of the tube with no lift; position-only searches stall 39 m from the tube top. Knowledge only.",
+  "session": "J1124-185824",
+  "utc": "2026-11-24T18:58:40Z"
+ },
+ "e05-lap2:1125004527-2509b94298": {
+  "est_final_delta_ms": 150.0,
+  "verdict": "poor",
+  "reason": "no ER1: airborne 915-930 line from d43d's re-aimed noseboost, grass lift-turn at 37.96 peaks vy +34, passes ER1 plane 38.44 at x28 y24 (ring y 35-61); grass lifts cap below the ring",
+  "session": "J1125-005557",
+  "utc": "2026-11-25T00:56:16Z"
+ },
+ "e05-lap2:1125004954-830a08d30a": {
+  "est_final_delta_ms": 100.0,
+  "verdict": "poor",
+  "reason": "no ER1: hop line grazes lap 3's (112,464) post at 37.70, 912 km/h, pitch 0, no lift; base for a post-lift search (lift +60 would give ER1 ~38.35), unproven",
+  "session": "J1125-005557",
+  "utc": "2026-11-25T00:56:16Z"
+ },
+ "e05-lap2:1125012132-d09cf0dd30": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "promising",
+  "reason": "ER1 38.40 (target 38.33) in lap 3's ER1 state (falling, 889 km/h, v(-73,-31,-234)); edge bounce and bluewall spot at lap 3's times. Wall attitude nose-up/2 m low, no noseboost yet. cd13 line from ER1 38.66 gave +60; 0.26 s earlier -> ~-200 if the wall hand-off is found.",
+  "session": "J1125-014717",
+  "utc": "2026-11-25T01:47:47Z"
+ },
+ "e05-lap2:1125013616-398c0c4af4": {
+  "est_final_delta_ms": -200.0,
+  "verdict": "plausible",
+  "reason": "Refit of d09c, same ER1 38.40; arrives at the wall at lap 3's height but nose-up (+57), lands on CircuitBase then border, no noseboost. Same ceiling as d09c, not yet carried.",
+  "session": "J1125-014717",
+  "utc": "2026-11-25T01:47:47Z"
+ },
+ "e05-lap2:1125011909-3e7747e250": {
+  "est_final_delta_ms": -100.0,
+  "verdict": "plausible",
+  "reason": "ER1 38.39 (+0.06 vs target) but 12 m high and rising at 942 km/h, overflies the bluewall; its value is as parent of d09c (lap 3 state at 38.40). Not carryable as is.",
+  "session": "J1125-014717",
+  "utc": "2026-11-25T01:47:47Z"
+ },
+ "e05-lap2:1125020421-73440de2ee": {
+  "est_final_delta_ms": -750.0,
+  "verdict": "promising",
+  "reason": "ER1 38.41 + bluewall noseboost 859->1000 like lap 3 53.22; carried by 985c to ER2 39.74 and via 7b3f to line 41.52 (-660); straight noseboost still open",
+  "session": "J1125-023903",
+  "utc": "2026-11-25T02:39:41Z"
+ },
+ "e05-lap2:1125021056-985cdefcbe": {
+  "est_final_delta_ms": -750.0,
+  "verdict": "promising",
+  "reason": "ER2 39.74 on target, clean climbing pass 895 km/h; child 43f3 line 41.52 proves -660; straight noseboost (lap 3 clip->line 0.72 vs our 1.76) could add ~0.1-0.3",
+  "session": "J1125-023903",
+  "utc": "2026-11-25T02:39:42Z"
+ },
+ "e05-lap2:1125021536-7b3f56e35e": {
+  "est_final_delta_ms": -700.0,
+  "verdict": "promising",
+  "reason": "ER2 39.76 1-tick nose-up clip, no lateral slowdown, 614 km/h; carried to line 41.52 (43f3) along south border; a straight noseboost would beat it",
+  "session": "J1125-023903",
+  "utc": "2026-11-25T02:39:42Z"
+ },
+ "e05-lap2:1125023742-23d940ab60": {
+  "est_final_delta_ms": -250.0,
+  "verdict": "poor",
+  "reason": "ER1 38.38 (best) but ER1-frame touch 945->830 kills the bluewall carry; z=224 wall score from it found no valid run (200k/135k); 0.03 s at ER1 not worth losing the noseboost",
+  "session": "J1125-023903",
+  "utc": "2026-11-25T02:39:42Z"
+ },
+ "e05-lap2:1125034324-2fd747ffb3": {
+  "est_final_delta_ms": -640.0,
+  "verdict": "poor",
+  "reason": "Knowledge lead: lap 3's straight nose time/x (40.32, pitch -82, brake held) but 25 m south on the road edge at 553 km/h, 1-tick body touch, no noseboost (max kmh after: 569); no line. At best the 43f3 border-slide basin (~41.54).",
+  "session": "J1125-035307",
+  "utc": "2026-11-25T03:53:29Z"
+ },
+ "e05-lap2:1125043043-f4d07f9975": {
+  "est_final_delta_ms": -310.0,
+  "verdict": "poor",
+  "reason": "Finished 41.87 (0.35 behind 43f3). Knowledge: human-lap-2 corner exit reached 1.15 s early but nose-up; slope north-edge turn -> ER2 39.81 on ring top frame, lateral slowdown 823->506, 9-12 m high; line at 366 km/h. Not a base for the line.",
+  "session": "J1125-044433",
+  "utc": "2026-11-25T04:44:46Z"
+ },
+ "e05-lap2:1125054912-9e92e89a10": {
+  "est_final_delta_ms": -800.0,
+  "verdict": "promising",
+  "reason": "Human lap 2 CornerIn ride + slope turn reproduced 1.15 s early: v(248,105,+28) 974 km/h at 39.45 (human 40.60 v(250,119,12)); ~8 m north of ER2, so the clip still needs placing. Human carries this state to the line in 1.58 s -> ~41.0 if the clip/asphalt nose follow; discounted for the offset.",
+  "session": "J1125-054922",
+  "utc": "2026-11-25T05:49:48Z"
+ },
+ "e05-lap2:1125053808-03b1de26b3": {
+  "est_final_delta_ms": -650.0,
+  "verdict": "plausible",
+  "reason": "Human corner turn reproduced (v(229,1,-132) 952 at 39.25) but slope lifts NE without east turn; superseded as a base by its child 9e92 (slope turn found).",
+  "session": "J1125-054922",
+  "utc": "2026-11-25T05:49:48Z"
+ },
+ "e05-lap2:1125053808-bd2cf280f2": {
+  "est_final_delta_ms": -600.0,
+  "verdict": "plausible",
+  "reason": "ER2 39.78 clean at 845 but climbing NE, no line; same NE climb as 985c family, no straight hand-off; sub-43f3 only if the line can be found from a NE climb (not shown).",
+  "session": "J1125-054922",
+  "utc": "2026-11-25T05:49:48Z"
+ },
+ "e05-lap2:1125063037-37b6d0082d": {
+  "est_final_delta_ms": -1010.0,
+  "verdict": "promising",
+  "reason": "line 41.17 at 917 km/h, lap-3 ending (ER2 clip -> east noseboost) reproduced; clip still loses 684->549 laterally, ER2 39.86 vs 39.74 best",
+  "session": "J1125-064223",
+  "utc": "2026-11-25T06:42:53Z"
+ },
+ "e05-lap2:1125063719-3d832081c8": {
+  "est_final_delta_ms": -1010.0,
+  "verdict": "promising",
+  "reason": "line 41.17 at 924, same chain as 37b6, x-push score; nose-up pitch 44 roll 116 at line",
+  "session": "J1125-064223",
+  "utc": "2026-11-25T06:42:53Z"
+ },
+ "e05-lap2:1125062833-97b546dad3": {
+  "est_final_delta_ms": -1000.0,
+  "verdict": "plausible",
+  "reason": "line 41.18, superseded by its refit 37b6",
+  "session": "J1125-064223",
+  "utc": "2026-11-25T06:42:53Z"
+ },
+ "e05-lap2:1125060850-15cbabfdf9": {
+  "est_final_delta_ms": -190.0,
+  "verdict": "poor",
+  "reason": "line 41.99; lap-3 clip direction but lateral slowdown 625->503 and no noseboost; knowledge, superseded by 97b5/37b6",
+  "session": "J1125-064223",
+  "utc": "2026-11-25T06:42:53Z"
+ },
+ "e05-lap2:1125085026-2f13cacdff": {
+  "est_final_delta_ms": -1020.0,
+  "verdict": "promising",
+  "reason": "finished 41.16; 3d83 chain with a 978 km/h east cap at 40.46 (3d83 967). Same arrival family as 3d83, now the best line; still 0.20 s off lap-3 pace 40.96",
+  "session": "J1125-085202",
+  "utc": "2026-11-25T08:52:26Z"
+ },
+ "e05-lap2:1125114745-fd9dca1bd1": {
+  "est_final_delta_ms": -1000.0,
+  "verdict": "poor",
+  "reason": "ER1 38.35 (0.06 ahead of 2f13) but no road touch: keeps vx -121 and flies 15-20 m west of the bluewall; forcing the top touch drags to 137-724 km/h. Worth no more than 2f13's carry until a bluewall hand-off is shown.",
+  "session": "J1125-121039",
+  "utc": "2026-11-25T12:11:01Z"
+ },
+ "e05-lap2:1125125147-f18264113f": {
+  "est_final_delta_ms": -950.0,
+  "verdict": "poor",
+  "reason": "ER2 39.77 east at z 90, 0.07 s ahead of the 1a2f chain's clip, but leaves climbing vy +33 at 670 with lateral slowdown (534 by 40.40), no straight nose; vy/z trade off in the 985c basin across 8 pairs. Not carried.",
+  "session": "J1125-130154",
+  "utc": "2026-11-25T13:02:12Z"
+ },
+ "e05-lap2:1125143638-b1a25bbb59": {
+  "est_final_delta_ms": -900.0,
+  "verdict": "poor",
+  "reason": "ER2 clip 39.85 same tick as 1a2f, flag-free 702 km/h but exits climbing v(172,83,-38) (lap 3 is flat at ~624-631); the climb costs the straight-nose touch, no line found from it. Knowledge lead: shows the flag-free clip exists; base for the vy/vz slope-exit search only.",
+  "session": "J1125-144525",
+  "utc": "2026-11-25T14:45:42Z"
+ },
+ "e05-lap2:1125175301-2c00171967": {
+  "est_final_delta_ms": -900.0,
+  "verdict": "poor",
+  "reason": "ER2 39.84 (0.02 ahead of 1a2f) with 864 km/h pre-clip, but the clip exits up and south v(161,77,-45) at 663 km/h: no flat east exit for the cap recipe; like b1a2 (-900 poor). Worth only as a base for a clip refit.",
+  "session": "J1125-175330",
+  "utc": "2026-11-25T17:53:59Z"
+ },
+ "e05-lap2:1125200645-b5968414f2": {
+  "est_final_delta_ms": -560.0,
+  "verdict": "poor",
+  "reason": "ER2 39.77 clean at 981 but climbing vy +119; rigid after 39.30; its best descendant fb03 reaches the line at 41.63 unboosted",
+  "session": "J1125-203952",
+  "utc": "2026-11-25T20:40:24Z"
+ },
+ "e05-lap2:1125203152-e76e74034d": {
+  "est_final_delta_ms": -600.0,
+  "verdict": "poor",
+  "reason": "nose-down flag-free ER2 clip at lap 3's point 39.78 but 621 km/h and vy +27 (floor ~+24), 14 m high at the nose spot; flat descendant cd2f/fb03 only 41.63; lowering the clip found none",
+  "session": "J1125-203952",
+  "utc": "2026-11-25T20:40:24Z"
+ },
+ "e05-lap2:1125211055-58bc6204a9": {
+  "est_final_delta_ms": -540.0,
+  "verdict": "poor",
+  "reason": "finished 41.64 unboosted; flat ring-top ER2 clip lands on wheels at 40.44 at 1a2f's x, nose pitch capped ~-67, no boost (290k) -> at best ties 1a2f",
+  "session": "J1125-213147",
+  "utc": "2026-11-25T21:32:18Z"
+ },
+ "e05-lap2:1125230901-877a00ebbd": {
+  "est_final_delta_ms": -990.0,
+  "verdict": "plausible",
+  "reason": "d96d base: wall noseboost 1000 at 38.80 SE, 992-996 km/h past the corner, 12 m ahead of 1a2f at 39.35, but no CornerIn touch: slope throws it SSE v(140,72,-191), no ER2; 6 east-turn pairs found nothing. Speed is real, the turn is unproven.",
+  "session": "J1125-231848",
+  "utc": "2026-11-25T23:19:17Z"
+ },
+ "e05-lap2:1125231546-8c438f147d": {
+  "est_final_delta_ms": -1010.0,
+  "verdict": "plausible",
+  "reason": "d96d base: wall noseboost 1000 at 38.80 heading almost south v(67,-2,-269) = lap 3's wall exit; child b22 reaches lap 3's CornerIn place/time at 937 km/h but no contact (attitude yaw -55/roll -154 vs lap 3 86/168). Best base for the corner; needs lap 3's arrival attitude.",
+  "session": "J1125-231848",
+  "utc": "2026-11-25T23:19:17Z"
+ },
+ "e05-lap2:1125234508-37432b9bdf": {
+  "est_final_delta_ms": -1030.0,
+  "verdict": "plausible",
+  "reason": "lap-3 floor kick at 39.02-39.05 reproduced, slope boost 1000 at 39.45, ER2 39.83 clean at 944 (1a2f 39.86/846) but climbing vy +117; climbing ER2 passes have not converted before (f182, b596), clip ab84 flag-free but nose-up",
+  "session": "J1126-001024",
+  "utc": "2026-11-26T00:11:02Z"
+ },
+ "e05-lap2:1125235944-ab84791b04": {
+  "est_final_delta_ms": -1020.0,
+  "verdict": "plausible",
+  "reason": "flag-free ER2 frame clip at 637 (1a2f decays to 549) on 1a2f's z-85 line, but nose-up +53 and y 76.1 at x 288; touches the straight at 40.42 with no boost, finishes 41.66; worth ~0.05-0.1 s if the nose-down/cap comes from the clip contact, unproven after ~9 searches",
+  "session": "J1126-001024",
+  "utc": "2026-11-26T00:11:02Z"
+ },
+ "e05-lap2:1126043451-082b9e12e5": {
+  "est_final_delta_ms": -1060.0,
+  "verdict": "poor",
+  "reason": "top-bar ER2 clip 39.83 is 4 m ahead but flagged lateral slowdown 775->641 by 40.40, behind 88e8 by the nose spot; fall scores found no straight touch",
+  "session": "J1126-044703",
+  "utc": "2026-11-26T04:47:31Z"
+ },
+ "e05-lap2:1126043451-f605f96013": {
+  "est_final_delta_ms": -1040.0,
+  "verdict": "plausible",
+  "reason": "ER2 39.83 clean 949 km/h on 88e8's z, 5.4 m ahead, but flat climb passes under the top bar; no clip/touch found yet, like 3743/985c pass family",
+  "session": "J1126-044703",
+  "utc": "2026-11-26T04:47:31Z"
+ },
+ "e05-lap2:1126053259-5416475613": {
+  "est_final_delta_ms": -1030.0,
+  "verdict": "poor",
+  "reason": "Earlier nose touch 40.43 (x326) but at pitch -72..-76: slides at 735, no cap by 40.50 (700k), no line by 41.10; unboosted straight slides gave ~41.2 (2150). Behind 88e8 (41.07).",
+  "session": "J1126-053947",
+  "utc": "2026-11-26T05:40:19Z"
+ },
+ "e05-lap2:1126075441-71b33e061b": {
+  "est_final_delta_ms": -1080.0,
+  "verdict": "poor",
+  "reason": "flag-free top-bar clip 39.85 at 765 km/h (88e8 749) but 1.2 m higher; nose touch 40.52-40.53 x351 slides or caps 8 m behind 88e8's 40.50 cap and hits the ramp at x449; no east cap (530k), earliest boost none (375k)",
+  "session": "J1126-080241",
+  "utc": "2026-11-26T08:03:22Z"
+ },
+ "e05-lap2:1126075442-62b0de8948": {
+  "est_final_delta_ms": -1040.0,
+  "verdict": "poor",
+  "reason": "slope boost 39.45 on lap 3's z, ER2 clean pass 39.83 at 944 climbing, like 3743/f605; all north-rim clips ride the rim 50 ticks flagged, exit vy +17..+40 (W1125-194938 floor); no line base",
+  "session": "J1126-080241",
+  "utc": "2026-11-26T08:03:22Z"
+ },
+ "e05-lap2:1126094508-b294f56be2": {
+  "est_final_delta_ms": -1000.0,
+  "verdict": "poor",
+  "reason": "ER1 38.34 (earliest) via 36.48-36.58 slide turn-boost, but 7 m above the road deck heading west (vx -136): no road touch, flies west of the blue wall; no wall noseboost/kick hand-off. Knowledge only: an early boost lifts too much.",
+  "session": "J1126-095620",
+  "utc": "2026-11-26T09:56:55Z"
+ },
+ "e05-lap2:1126102918-1330237a90": {
+  "est_final_delta_ms": -1000.0,
+  "verdict": "poor",
+  "reason": "ER1 38.32 via ER1 frame touch, but 7 m above the road deck, no road touch; ring touch turns it west and slows to 632-896, flies west of the blue wall (39.61 at x -134), no ER2/line. Knowledge only, like b294.",
+  "session": "J1126-104648",
+  "utc": "2026-11-26T10:47:17Z"
+ },
+ "e05-lap2:1126113521-42a11fac9c": {
+  "est_final_delta_ms": -1080.0,
+  "verdict": "plausible",
+  "reason": "early floor-kick family: ER2 39.79 at 970 (0.06 s ahead of 88e8's ER2), but leaves ER2 climbing vy +85..+96, ballistic over the line at y 200; fall scores rigid. Worth 41.10 only if the slope exit (39.25-39.75) is changed to clip ER2's top bar or climb less; as-is not carriable",
+  "session": "J1126-113855",
+  "utc": "2026-11-26T11:39:29Z"
+ },
+ "e05-lap2:1126113522-cb191cb6a9": {
+  "est_final_delta_ms": -1040.0,
+  "verdict": "poor",
+  "reason": "sibling of 42a1 (ER2 39.81 at 947), same climbing clean pass, slower; not carried; use 42a1 as base",
+  "session": "J1126-113855",
+  "utc": "2026-11-26T11:39:29Z"
+ },
+ "e05-lap2:1126121019-5ba67c6167": {
+  "est_final_delta_ms": -690.0,
+  "verdict": "poor",
+  "reason": "ER2 top-bar clip 39.81 at 643 km/h; nose rotates up, no boost on the straight in 8 forced-boost searches; carried only to 41.49 (eaa4)",
+  "session": "J1126-123111",
+  "utc": "2026-11-26T12:31:45Z"
+ },
+ "e05-lap2:1126130458-fdf1937432": {
+  "est_final_delta_ms": -770.0,
+  "verdict": "poor",
+  "reason": "finished 41.41; top-bar clip 39.83 at 696, 3.8 m high at 88e8's touch x, nose up; no boost",
+  "session": "J1126-132411",
+  "utc": "2026-11-26T13:24:42Z"
+ },
+ "e05-lap2:1126130458-49df5f8876": {
+  "est_final_delta_ms": -720.0,
+  "verdict": "poor",
+  "reason": "clip 39.83 at 682, steep exit reaches the straight at x~290 by 40.26 but nose-up (+29), no boost; slides like eaa4 (41.49)",
+  "session": "J1126-132411",
+  "utc": "2026-11-26T13:24:42Z"
+ },
+ "e05-lap2:1126131542-75ffdb4eb3": {
+  "est_final_delta_ms": -800.0,
+  "verdict": "poor",
+  "reason": "first 42a1-family clip with 88e8's nose-down rotation, 724 km/h, 6 m ahead at 40.00, but exit vy +11 and y 86-87 to 40.40; descent and nose trade (W1126-123225 final pairs)",
+  "session": "J1126-132411",
+  "utc": "2026-11-26T13:24:42Z"
+ },
+ "e05-lap2:1126131922-4ed1580a5e": {
+  "est_final_delta_ms": -700.0,
+  "verdict": "poor",
+  "reason": "descends and noses down but lands 40.30 at pitch -42 heading SE (vz -45), 681 km/h; carried by 980b to only 42.12",
+  "session": "J1126-132411",
+  "utc": "2026-11-26T13:24:43Z"
+ },
+ "e05-lap2:1126132352-980b937f17": {
+  "est_final_delta_ms": -60.0,
+  "verdict": "poor",
+  "reason": "finished 42.12; nose -79 at 40.40 but 631 km/h heading SE, no boost",
+  "session": "J1126-132411",
+  "utc": "2026-11-26T13:24:43Z"
+ },
+ "e05-lap2:1126140350-50ebbb7de5": {
+  "est_final_delta_ms": -500.0,
+  "verdict": "poor",
+  "reason": "road touch 38.21 at deck NE corner, rigid heading; wall entry 5 m west hits wall top edge (859->332), no carry",
+  "session": "J1126-141620",
+  "utc": "2026-11-26T14:16:57Z"
+ },
+ "e05-lap2:1126140351-0e41a93396": {
+  "est_final_delta_ms": -550.0,
+  "verdict": "poor",
+  "reason": "ER1 38.32 but no road touch, flies over the blue wall at y 51 (fd9d/1330 type), never carried",
+  "session": "J1126-141620",
+  "utc": "2026-11-26T14:16:57Z"
+ },
+ "e05-lap2:1126140835-d5abc8ab06": {
+  "est_final_delta_ms": -850.0,
+  "verdict": "plausible",
+  "reason": "road touch 38.23 on 88e8's out-velocity, lands on 88e8's Rubber wall spot 38.74 but pitch -15, slides 859->666 no boost; needs the boost tick (~0.04 s on offer over 88e8)",
+  "session": "J1126-141620",
+  "utc": "2026-11-26T14:16:57Z"
+ }
+}

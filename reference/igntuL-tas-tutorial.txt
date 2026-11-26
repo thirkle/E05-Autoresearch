@@ -1,0 +1,1824 @@
+﻿TrackMania TAS Tutorial
+by igntuL
+Introduction
+This all-inclusive TMNF TASing Tutorial was written by igntuL (with help from Skycrafter), in an attempt to teach the community all I learned by trial and error in 3 years of TASing.
+To see what you’ll be able to do if you follow this Tutorial and practice enough, check my TAS Playlist on YouTube.
+
+
+This Tutorial is meant to cover everything from your first time opening TMInterface to becoming a good TASer and being able to make very optimized TAS runs.
+It’s still not 100% complete, as it’s missing proper tutorials on how to use the user-made plugins, but everything built-in is fully covered.
+It explains all the principles of TASing and how to make the right decisions, but to actually learn and keep improving you obviously need to put the notions to use and practice.
+The things to learn in order to learn TASing are very intertwined which means making a TASing Tutorial that's completely linear from start to end is impossible. I very often had to mention things in some sections that will be properly explained in later sections. 
+I tried my best to make it as linear as I could, so that you can potentially just read it from start to end and still understand, but I still added many hyperlinks so that you can also keep jumping back and forth between sections of the Tutorial.
+
+
+As this is a TASing Tutorial and not a TrackMania playing Tutorial, I will not be explaining what the tricks / techniques / bugs are and how they work, unless it’s strictly necessary to explain how to TAS them.
+If you feel like you’re lacking a lot of this information, you can watch this fantastic video by Fliks.
+
+
+🎮 What is TAS?
+TAS, or Tool-Assisted Speedrun, is a method of creating highly optimized game runs by controlling inputs frame by frame. It allows for precise movements and strategies that go beyond what is possible in real-time play (RTA), achieving faster and more efficient runs.
+TAS is not letting a computer or AI play for you. It’s a player driven process, where the TASer carefully plans and tests inputs to create the best possible run, with the help of computing power guided by the TASer himself.
+Being a good TrackMania TASer requires game sense, out of the box thinking, and ingenuity in directing the computing power (bruteforce) towards the correct goals.
+
+
+TrackMania’s TASing tool is TMInterface by donadigo, you can download and install it from the Installation page.
+
+
+🦾 Why is TASing so powerful?
+The most fundamental advantage is the complete absence of human inconsistency:
+Say you’re on a track with 3 turns, playing RTA (Real Time Attack, aka regular playing).
+Say you need 10 attempts to drive the first turn perfectly, 10 for the second, and 10 for the third
+It will take you 10 * 10 * 10 = 1000 attempts to drive the 3 turns perfectly in the same run.
+With TAS instead, it’s 10 + 10 + 10 = 30 attempts.
+You’ll drive the first turn perfectly after 10 attempts, save the inputs and let the tool replay them for you, then take the wheel after the first turn.
+You’ll have a perfect first turn on each of the 10 attempts you’ll need for the second one, repeat the process for the third, and in 30 total attempts you’ve got a run that would’ve taken you 1000 attempts RTA.
+Because of exponential growth, the difference between the numbers gets stupidly big when you consider bigger or/and harder tracks, quickly getting to the point where a TAS run cannot be replicated RTA in a million years of trying.
+
+
+On top of that, you have bruteforce, using your computer’s power to test random changes in your inputs and find improvements. Bruteforce can try input combinations even in the range of hundreds of attempts per second, millions in a few hours.
+
+
+Getting Started
+
+
+🛠️ Setting TMI up
+So you’ve got TMInterface installed and ready to launch on your computer (won’t explain how to install it, you can find everything you need here: Installation).
+Now what?
+
+
+The TMInterface folder is in C:\Users\%username%\Documents\TMInterface
+Inside it you can find:
+
+
+* Plugins folder
+Where you’ll install community-made bruteforcing plugins (this is more advanced, more on it later).
+* Scripts folder
+Where all the scripts (the files that store inputs in .txt extension, aka the TAS runs) you saved can be found, or manually added to the folder.
+* States folder
+Where all the save states files are found (files containing the location and properties of the car at a given time in a run)
+* builtin.txt
+A .txt file that stores all the TMI settings and Bruteforcing settings so that you can find them after closing and reopening TMI. You won’t ever need to edit this file manually.
+* config.txt
+A .txt file where you can configure your hotkeys and some permanent settings
+You can make your own by following these instructions.
+
+
+Now you can launch TMI and log in to your account, offline obviously. 
+It is a good idea to create a new offline Trackmania account to be used only for TASing, as by TASing on your main account could overwrite your RTA autosaved replays and lose them forever. 
+
+Time to get to know your new best friend, the console:
+
+
+  
+
+
+
+It’s the window you’ll use to control everything in TMI, you can hide and unhide it by pressing whatever key is under “esc” in your keyboard layout. For me (italian layout) it’s “\”.
+
+
+📝 Console Commands
+You can use commands by typing them in the console and pressing enter.
+
+
+The most useful ones are:
+
+
+“set speed <number>”.
+It changes the speed of the entire game, which means both the gameplay and the timer get sped up or slowed down, so it doesn’t influence the run, only the speed at which it’s displayed.
+The standard speed is 1.
+
+
+It’s a good idea to bind a few different speeds to function keys (f1, f2, f3..) in your config.txt file
+I personally have:
+
+
+bind f1 "set speed 10"      1000% speed     to fast forwards and skip parts of the replay im not interested in
+bind f2 "set speed 1"         100% speed      to go back to normal game speed
+bind f3 "set speed 0.1"       10% speed       to slow down and watch some parts in slowmotion
+bind f4 "set speed 0"           0% speed        to stop the game entirely, mostly to take coordinates of the car
+
+
+“finish”
+It instantly finishes the run, wherever the car is.
+Useful to save replays on Tracks without actually finishing them, to then use bruteforce.
+I have it bound to “f” in my config.
+
+
+“recover_inputs <filename>.txt”
+Saves the inputs of the current run into a txt file, with the name you wish, in the Scripts folder.
+
+
+“dump_inputs <filename>.txt”
+Saves the inputs of the last replay you Validated (we’ll see this later) to a txt file in the Script folder. Used to get the inputs out of a replay. Note that the game saves the inputs in the replay file only if the run finished (for real or with “finish” command).
+
+
+“load <filename>.txt”
+Loads the input file into TMI, now whenever you start a race, it’s the inputs it will play starting from 0.00.
+Obviously, for TMI to find the input file, it must be in the Scripts folder.
+
+
+“unload” 
+Unloads the current input file from TMI, now no inputs will be played.
+I have it bound to “u” in config
+
+
+“toggle_inputs”
+Hides or unhides the window that display the inputs
+
+
+“toggle_info”
+Hides or unhides the window that displays the properties of the car in that tick, and free camera coordinates if you’re in free camera.
+
+
+⚙️ Recommended TMI Settings
+Here’s the TMI settings (click on Settings on the top part of the console) that I recommend using:
+
+
+  
+  
+
+
+
+The most important ones are in the Misc section (right screenshot):
+
+
+* Disable Forced Camera: Gets rid of certain track’s annoying Mediatracker effects and Forced Cameras while using TMI
+* Enable Start Respawn: Lets you respawn at Start if you press enter without having collected any CheckPoint yet, which is what happens normally in rounds mode. Useful for some of the more advanced tricks to be explained later
+* Skip Map Load Screens: just a quality of life improvement, faster transition from menu to playing
+* Show Real Speed for in-game Speed Display: TrackMania’s speed-o-meter normally displays the speed as velocity relative to where the car's nose is pointing. This makes the displayed speed very inaccurate whenever the car’s nose is not pointing in the same direction the car is going (every time you’re flipping, nosediving, nosebugging, gs etc). 
+Enabling this setting fixes this problem, as it instead displays the real velocity of the car without taking into account where its nose is pointing.
+You can also find the real velocity in the info window (toggle_info command in the console to show it), but having it always show in the speed-o-meter makes it way more accessible, and gives good info to the viewers of your clips
+
+
+🤔 Choose a Track to TAS
+Now you’ve got everything ready to start your first TAS, but.. you need a Track!
+
+
+* If you’re new to the game I recommend starting from Lol / short tracks because they’re simple and short, ideal for learning the game while learning how to TAS
+A good track series to pick your choice from is lolsport, a huge series of short and simple tracks
+* If you’re a TrackMania player with some game experience you might as well pick a track of your favorite style! I’d still recommend not going for too long tracks as that can be a bit discouraging, but you do you
+
+
+In any case, it’s important that the track you’re choosing has at least one good Replay uploaded so that you can download it and race against it for comparing and realizing if what you’re doing is fast enough.
+
+
+📜 Your Input Script = Your TAS
+A TrackMania TAS is essentially a list of inputs with timings that give precise instructions to the car on how to drive a track. They are stored in a single .txt file. With TMI you can play those inputs on the track (if your .txt file is correctly located in C:\Users\%username%\Documents\TMInterface\Scripts) and save the Replay, so that you have the TAS in form of a TM Replay as well.
+
+
+To share TASes with the community, people record their screen while TMI is playing the inputs (with OBS, Medal or whatever recording software you like), upload and share the clip.
+To see what a script .txt containing inputs looks like, see Your first script and Script syntax 
+
+
+You have 3 fundamental types of input command that influence what the car does:
+
+
+* x.xx-y.yy press up (accelerate)
+* x.xx-y.yy press down (brake)
+* x.xx-y.yy steer <value from -65536 to 65536> (-65536 = full left, 0 = no steer, 65536 = full right. All values in between are possible and will often be used, and they’re steering partially to the left if negative and to the right if positive)
+You can also find steering inputs as x.xx-y.yy press left / x.xx-y.yy press right, those are Keyboard inputs and they don’t have intermediate steering values. You’ll very rarely see them in TASing.
+
+
+x.xx is the race time in which the input starts to be executed
+y.yy is the race time in which the input stops being executed
+If y.yy is not specified in the command (e.g. x.xx steer -18234) it will hold the input until a new input of the same kind (steer input in this case) is instructed. You’ll most likely find steer inputs in this format.
+
+
+Then you have two other possible commands: x.xx press enter (respawns at the last checkpoint) and x.xx press horn (beeeeeep)
+
+
+Any other commands listed in Script syntax do not influence the car in any way and thus are not part of the TAS, they’re instructions to TMI on how to display the game.
+You can use “x.xx set speed <number>” and “x.xx finish” in scripts as well, they will be used as commands by the console at x.xx time in the run.
+
+
+Example of an input script open in notepad (you can use whatever .txt editor you like)
+
+
+  
+
+
+
+In this case we can see the inputs for the first 0.34 seconds, and we can immediately tell that the car is going to accelerate and make a slight turn to the right (positive steering values and not very big numbers considering a full right steer is 65536)
+We can also see that at 10.31 the accelerating input is gonna stop being executed for whatever reason
+There’s obviously a LOT more lines of inputs scrolling down the file, up to the moment the car will finish the track (17.61)
+
+
+
+
+General Workflow of Making a TAS
+For the following examples I used the track lolsport V225, one of the simplest recent tracks I could find in the lolsport series, for ease of explaining stuff.
+If it looks too simple for you, and you’re worried that TASing it will be boring, you can absolutely pick another one from the same series, or from any lol series you like!
+Find the good middle ground between too simple (boring) and too complicated (discouraging) and go for it.
+Just make sure to apply the same steps properly to the track of your choice.
+
+
+Alright, you chose the Track, you know what a TrackMania TAS is, now it’s time to create it!
+
+
+👀 Step 1: Look at existing runs / TASes on the track
+You don’t wanna miss out on strategies or cuts already done by other RTA players or TASers, so it’s very important that you gather as much information as you can from other people’s gameplay
+You can find and download RTA replays from the TMX page of the track, offline records section
+
+
+  
+
+
+
+Click on the time to download the replay file, and put it in your TrackMania Replays folder (C:\Users\%username%\Documents\TrackMania\Tracks\Replays ; note that for some people it’s TMForever instead of TrackMania) to access it from inside the game.
+
+
+  
+
+  
+
+
+
+Note that you will need to refresh the replays list using the button in the top right with the circle arrows. After you accumulate a certain amount of replays, the game starts to take unusually long to refresh. In those cases, it is faster to restart the game. Keep this in mind when you add new replays in your file explorer.
+
+
+By Launching the replay you can:
+
+
+* View it
+* Extract inputs by clicking Validate and then clicking the “Load Validated Replay” button in the input editor.
+* Bruteforce it (not yet!!!!!)
+* Play against it to compare yourself or your TAS to it in real time
+
+
+Additionally you can search on youtube or discords for Clips or Videos of other RTA or TAS runs, or you can search the track in dedimania.com to see checkpoint times of replays that aren’t uploaded anywhere.
+
+
+🧠 Step 2: Try to come up with new optimization ideas
+Now that you gathered all info you could about the Track, it’s time to see if you can come up with new ideas.
+Get in race mode by playing against the replay by pressing Play on the above menu
+Side note: every number key mentioned below works both on the usual numbers row and on the numpad. Press “7” or “8” keys to enter Free Camera mode
+  
+
+Hold “8” to move forwards
+Hold “5” to move backwards
+Hold mouse right click and drag the cursor to move camera angle
+
+
+This way you can explore the track and look for potential shortcuts or other kinds of ideas.
+A few things to focus on while looking for optimization ideas:
+
+
+* Look for ways to make the driving line shorter, as long as that doesn’t sacrifice too much speed
+* Look for ways to reduce airtime as much as possible, time spent in the air = time spent not accelerating
+* Look for potential uber / noseboost setups (only after you’ve learned how to do them, in later sections of the tutorial) if you have the necessary speeds
+
+
+This example Track I picked is extremely simple, so it looks like there is nothing fancy to do :( (maybe you’ll become a pioneer and prove me wrong?)
+
+
+🪓 Step 3: Divide the track mentally into sections
+Now that you’ve got a solid plan, it’s time to get to work.
+The first thing to do is splitting the track into as many meaningful sections as possible, so that you can keep trying them separately on their own.
+
+
+A section should be as short as possible, while still meeting these criteria:
+
+
+* Have something to do such as a turn, a transition or whatever trick.. just a straight line without obstacles is not a section because there's nothing to optimize in it
+* Be as independent as possible from other sections: say you have 2 transitions in a row quickly, and the second one depends on how you do the first one, you can’t divide them into 2 sections
+
+
+This has to be treated as one section even if it’s 2 transitions, because they depend on each other:
+
+
+  
+
+
+
+These are also 2 transitions but they can be split in 2 sections because the outcome trajectory of the first transition doesn’t influence the second transition too much:
+
+
+  
+
+
+
+By following this logic, we can divide our example track into 4 sections:
+
+
+  
+
+
+
+Obviously this decision isn’t written in stone, you can modify sections it as you proceed with the TAS if later on you realize something that you hadn’t realized from the beginning
+
+
+Alright, you’ve got everything ready, now time to start actually TASing!
+
+
+🎮 Step 4a: TASing Without Bruteforce
+Approach if you’re not ready to use Bruteforce yet, and you want to make a TAS only by driving:
+
+
+1. Try driving the first section for a bit, and when you’ve got an attempt that you think is good enough (you can use triggers to measure how good each attempt is in real time, when you’ll learn how to set them up), don’t restart the race! 
+2. Save the inputs in a new .txt file by using the command “recover_inputs <filename>.txt” in the console
+Alternatively you can click on “Create new input file” in the Input Editor (top left) and then click on “Copy Inputs from Current Race”
+3. Load the input file you just saved, by using “load <filename>.txt” command
+Alternatively you can Click on the file name from the list of your scripts in the Input Editor, and then on Load. To see the list of scripts you need to unload any script you may have loaded.
+
+
+  
+  
+
+
+
+   4. Go to Input Editor (top left) in the console, delete manually any excess input that you may wanna get rid of, and enter in the “Replay from” box a race time that is 0.50-1.00 seconds before the moment you wish to take control for attempting the next section
+
+
+  
+
+
+
+Go back into race mode and play, now you’ll see the race starting from the point in time you specified, and can begin attempting the second section. The first few seconds aren’t gonna be shown in the race anymore, only to decrease the time to wait before every attempt at the second section.. If you want to watch first section again, just set the “Replay from” time back to 0.00
+
+
+Repeat the same 4 points for the second section, for the third, and so on, until you get to the last section and finish.
+
+
+Once you finished, recover_inputs one last time and the final .txt file is your finished TAS! You can also save the finished Replay to have the TAS in the form of Replay as well.
+
+
+Congratulations, you made your first TAS!
+
+
+🖥️ Step 4b: TASing With Bruteforce
+If you’ve already learned about Bruteforce and feel ready to use it, the workflow is gonna change slightly:
+
+
+   1. Try driving the first section for a bit, and when you’ve got an attempt that you think is good enough (you can use triggers to measure how good each attempt is in real time, when you’ll learn how to set them up), don’t restart the race! 
+   2. You might wanna save the inputs in a .txt file regardless (“recover_inputs <filename>.txt”), but the important thing now is that you use the “finish” command in the console and save the Replay.
+   3. Choose the appropriate Input Modification Settings and Optimization Targets for the current section of the track, select the Replay you just saved, click Launch and Bruteforce!
+
+
+  
+
+
+
+   4. Once you’re satisfied with the Bruteforcing session, go back to the track, again racing against the replay you downloaded from tmx, and load the result file by using “load result.txt”, or from the Input Editor. (by default it’s result.txt, if you changed it to some other name use that name)
+   5. Watch the result and judge:
+   1. Bruteforce did something completely wrong → go back to 3. and rework settings
+   2. Bruteforce did something good but it could do more → save the new replay and bruteforce that, maybe tweaking the settings. Sometimes it’s good to start from 3. regardless.
+   3. Bruteforce gave a satisfying result → move on to 6.
+   6. When you’re satisfied with what you got for the section, use “recover_inputs <filename>.txt” command, load the newly saved input file with “load <filename>.txt”, open Input Editor (top left) in the console, delete manually any excess input that you may wanna get rid of, and enter in the “Replay from” box a race time that is 0.50-1.00 seconds before the moment you wish to take control for attempting the next section
+
+
+  
+
+
+
+Go back into race mode and play, now you’ll see the race starting from the point in time you specified, and can begin attempting the second section. The first few seconds aren’t gonna be shown in the race anymore, only to decrease the time to wait before every attempt at the second section.. If you want to watch first section again, just set the “Replay from” time back to 0.00
+
+
+Repeat the same 6 points for the second section, for the third, and so on, until you get to the last section and finish.
+
+
+Once you finished the run, the last thing to do is Bruteforcing for Finish time
+Play the result of that last bruteforcing session, recover_inputs to your preferred file name and you have your finished TAS! You can also save the Replay to have the TAS in form of Replay as well.
+
+
+Congratulations, you made your first TAS!
+
+
+Note that this protocol of using bruteforce is the simplest possible one, more efficient ways of using it will be discussed in the more advanced parts of this tutorial later on.
+
+
+Bruteforce
+Let’s get to know this fantastic friend.
+To put it in simple words, Bruteforce is an extremely capable individual, but it’s blind and stupid.
+Much like a calculator is way better than you at dividing big numbers, but way worse than you at talking.
+Your job is to be its brain and his eyes, and direct its random search towards the correct goal as much as possible.
+
+
+🔢 What does Bruteforce do?
+What bruteforce is really good at is trying random input combinations very quickly, by using TM’s validation function to simulate them in the track.
+
+
+  
+
+
+
+In this clip you can see what’s actually going on, but note that since I had to tick the Show Simulation option in order to actually see the attempts, it’s going a lot slower than usual. About 3 attempts per second.
+
+
+Normally of course, you would never have this option on, and this is how fast the same bruteforce goes without showing the simulation:
+
+
+  
+
+
+
+This is about 100 attempts per second, in some cases it could even go up to 200 or 300.
+"Iteration" in the context of bruteforcing is just another word for "attempt".
+
+
+While it is impressively quick with it, that’s nothing compared to the number of possible input combinations in a track.
+
+
+For each tick (0.01s) you can: accelerate or not, brake or not, steer by one of 131073 possible values.
+This means that the possible different inputs at a given tick are 2 * 2 * 131073 = 524292
+The possible input combinations in 0.02s are 5242922 = 274882101264
+For 0.10s it’s 52429210 = 1569395164171357322430227287806818781975001185216258637824
+And for just 1.00 second, the number already takes several lines to write.. 
+
+
+Ok alright, I’ll write it with font size 6:
+
+
+90640668663993606010605547349448519981717398842828378421066629645929791157409325556324443349063954937540817875422495416041967751190696643188249007318199636674491995154062111194155871054337569972262199530995463691888751529583935510786220052835112680363018800316457160917049570360599393708380528597868553339916676879718860968845370869230545723367614601434458410357639394056872718077737380259366083996962296737099901891044489417116588615034752676195460638820908045572735743992981104882254892568526482852121493814398133546719830620933517437121988533234728275629760355422437376
+
+
+And (almost) no track in the game is around 1s long, the really short ones can be 3s, the longest ones up to a couple hours.
+
+
+If today’s entire computing power of the earth combined started checking input combinations at the Big Bang (13.82 billion years ago), right now it would have checked about 109029269150000000000000000000 of them, enough to cover all the possibilities in the first 0.05s of the race! To cover the first 0.06s though, it will need 2632717.91 billion years more.
+
+
+Clearly this wouldn’t work, so we have to make this number a lot smaller to become manageable.
+
+
+The first logical thing to do is making bruteforce search in reasonably small Time Frames, which is why we divide tracks into sections and not bruteforce a 15 second race all at once.
+We can’t use 0.02s sections though, because those can’t contain something to do.
+We need to find other ways of lowering the number:
+
+
+The number gets way smaller if we consider trying only the input combinations that make sense to try.
+It can’t figure that out by itself, because as I said earlier it can only try combinations at random, so we need to help it as much as possible:
+
+
+   1. Driving a base run and giving it to it, so it has a starting point that is as close as possible to the optimal solution.
+   2. Only allowing it to change a small percentage of the inputs of the base run, and leaving the rest untouched. The when and how of this is controllable in the Input Modification Settings.
+   3. Defining for it what is good and what isn’t, by giving it parameters and metrics so it can evaluate which input combination is better than another. This allows it to always use the best input combination found so far as the starting point for trying the new changes, and keep moving forwards towards the objective. You can do this by choosing the appropriate Optimization Target for every situation.
+
+
+By doing these 3 steps properly, believe it or not, even sections as long as 4 or 6 seconds become manageable. Of course we will never be sure to have found the absolute best combination, but a good enough one for sure.
+
+
+If any of these 3 things is done badly, Bruteforce will not do a good job. Remember bruteforce is stupid and blind, it doesn’t have reasoning and it will not fix your mistakes better than you can do yourself.
+
+
+Before diving into each one of these 3 steps, I want to talk about 3 general concepts that are important to understand for bruteforcing.
+
+
+🦋 Butterfly Effect
+The butterfly effect is the idea that small, seemingly trivial events may ultimately result in something with much larger consequences.
+In a deterministic world like TrackMania, this is very accurate.
+
+
+In our case, the small event is an input change, whose consequences will become greater and greater over time.
+
+
+In both the clips below, I added a really tiny brake input that lasts only 0.01s to the same original run, but at different times.
+The original run is the white car, the black cars are the runs with added input.
+I added a red flash to the clips in the moments the inputs are added, to visualize them better.
+
+
+  
+  
+
+                added 7.00-7.01 press down                                         added 5.00-5.01 press down
+
+
+In the left clip, I added the brake input at the 7 second mark, 2.30s before the original run finishes.
+The consequence is a slightly different line and the run finishing with the same time.
+In the right clip, I added it at the 5 second mark, 4.30s before the original run finishes.
+There is more time (4.30s > 2.30s) for the consequences to snowball and become bigger, and by the last turn it results in the car crashing in the corner and not even finishing.
+
+
+In bruteforce terms, this means:
+An input change done further from the Target has lower chances to lead to an improvement, because it has a way higher chance to cause a catastrophe before reaching the target and being evaluated.
+An input change done closer to the Target has higher chances to lead to an improvement, because it’s less likely that something that ruins the attempt has the time to happen before it reaches the target.
+
+
+  
+
+
+
+This means that the successful input changes that lead to improvement and thus get to stay in the continuously improving “current best” run are gonna be more or less distributed like this (green dots).
+
+
+In practical terms this means that bruteforce is better at improving or fixing things closer to the target, than the ones further from it, which is why:
+
+
+   * If you use really long Time Frames it’s most likely not going to change anything in the first few seconds, and it will be only wasted efficiency.
+   * Having a good setup in your Base Run is more important than having a good ending of whatever trick you’re doing, because it’s gonna have a way harder time to fix a bad setup, than to fix a bad ending.
+📶 Improvement Steps
+Imagine you have to get from the ground floor to the first floor of a building.
+You have 2 options:
+
+
+   1. Climb the wall from outside and get in from a window
+   2. Use the stairs
+
+
+What would you do? (no, using an uber bug is not possible in real life)
+Yes, you would use the stairs, because many little steps are easier to climb than one big step as tall as the entire floor.
+And you have intelligence and reasoning, while again, bruteforce is blind and stupid so the difference for it is even bigger.
+
+
+What does this mean in practice while bruteforcing?
+The difference between the current best inputs and the next better inputs that it detects, is the size of the step. 
+Bruteforce will have to find input changes that go from the base run to the next detectable improvement in one single iteration.
+That’s why you want the steps to be as small as possible so that it can keep climbing easily and rarely get stuck.
+
+
+Practical examples of avoiding bigger steps can be found in the Finish Time bruteforce paragraph, both when talking about CheckPoint bruteforce and when talking about the angle of the car while crossing the finish line.
+
+
+The biggest steps are whenever the bruteforce window says
+
+
+  
+
+
+
+This can be caused by many reasons such as:
+
+
+   * Finish Time bruteforce on a run that doesn't finish yet.
+   * Trigger bruteforce on a run that doesn't hit the trigger yet.
+   * Bruteforcing with a Condition Speed on a run that doesn’t reach the minimum speed yet.
+
+
+And more.
+
+
+These are All or Nothing type of bruteforces and the step in these cases is from the base run all the way to a run where it hits the target. It has to climb the entire step in one iteration.
+If possible, they should be avoided, and you should consider using different strategies. 
+
+
+There are still some rare cases where it will be the best play regardless, of course, namely whenever it’s necessary in order to prevent bruteforce from finding wrong trajectories.
+Some examples are when you’re gonna use General Condition Settings.
+Though if the base run is really close to hitting the target, it will not be that much of a problem.
+
+
+🎫 Lottery Tickets
+You can and should guide bruteforce as much as possible towards the right goal, but ultimately, even if properly directed, it’s still trying inputs at random.
+The better you guide it towards the goal, the least luck is gonna be a factor.
+But there's a limit to how well you can do that.
+In simple and intuitive cases, like a simple turn, the luck factor is gonna be really low.
+In more unpredictable tricks like ubers, noseboosts, bounces, the luck factor is gonna be higher.
+
+
+When the luck factor is high, you’re basically playing the lottery.
+And what’s the best way to increase your chances at winning the lottery?
+Yes! Buy as many tickets as possible!
+Good news, in this case, tickets are even free!
+Well, almost, you’re not gonna spend money on it (except for the electricity bill) but you’re gonna spend more time.
+
+
+Anyhow, this translates into practical terms by running the bruteforce multiple times.
+A more time-efficient way of doing this is opening multiple TMI instances at once (remember to set different result.txt names for each of them, or they’ll override each other!) and running all bruteforces at the same time.
+
+
+All of these can be useful:
+
+
+   * Multiple bruteforces on different Base Runs
+   * Multiple bruteforces with different Input Modification Settings
+   * Multiple bruteforces with different Optimization Targets
+   * Combinations of the above
+   * Even multiple bruteforces identical to each other
+
+
+Why would running multiple bruteforcing sessions with identical base run and parameters be better than one single longer session?
+Because it reduces the likelihood to get stuck in something called Local Minimum (plural Local Minima).
+
+
+  
+
+
+
+Each bruteforcing session quickly takes a “direction” in which it’s improving.
+Say you’re a terrible TASer and you give bruteforce a run that drives straight into the wall at the intersection (red line).
+You’re bruteforcing for Pure Speed (highest speed in the interval you’re evaluating), so avoiding crashing in the middle, and crashing a little later instead will already be detected as an improvement and be used as the new base run.
+
+
+  
+
+
+
+Clearly there’s a 50% chance that the first improvement bruteforce will find will be to the right (towards the booster), and a 50% that it will be to the left.
+
+
+It’s not your lucky day, and the first improvement found is to the left.
+Now the Improvement Step to revert the mistake and go into the right is way bigger than the Step needed to keep finding improvements in the left route, so it will most likely continue improving to the left.
+After gradually improving for a while, it finds a trajectory that completely avoids crashing, and at that point it cannot find improvements anymore and gets stuck with a result of 268 km/h.
+You can let it continue bruteforcing for 3 months straight, and it won’t be able to do better, it will maybe get 269 km/h and that’s it.
+
+
+Had the first improvement been to the right instead, the same would have happened but with a booster. After 5 minutes of bruteforcing you already have 312 km/h, and after 15 minutes it manages to completely avoid crashing and the result is 391 km/h.
+
+
+To make this very extreme example I added luck (by giving it a terrible base run) to a basic scenario that normally would have a very small luck factor.
+In this case you would be able to tell what’s wrong immediately, but in most real situations it's not the case.
+With unpredictable bounces, weird tricks and such you really can’t tell what the possibilities are, and what you may be missing out on.
+Plus most situations aren’t only left or right, there could be a lot of different Local Minima.
+
+
+If you’ve already TASed before, I’m sure you had episodes where bruteforce took 3 hours to find a 16.79 and on the next session from the same base run it found a 16.63 in 1 minute.
+Local Minima are the reason.
+
+
+That’s why you should buy as many lottery tickets as you can.
+Importance of Base Runs
+Base runs are by far the most important aspect of bruteforcing and TASing in general, even more than Input Modification Settings and Optimization Targets.
+
+
+And no, I’m not talking about using world record replay as base run and bruteforcing for finish time, that can barely be considered TASing.
+I’m talking about driving the sections of the track yourself, and polishing and using bruteforce results as base runs.
+
+
+Giving bruteforce a good Base Run is crucial because it’s the best instructions you can give it on how to drive the track.
+This is extremely important because it’s the factor that has the biggest impact on getting the huge number we talked about earlier smaller.
+
+
+In most cases:
+
+
+   * A good Base Run bruteforced with bad Settings is better than a bad Base Run bruteforced with good Settings
+   * A good Base Run bruteforced for 5 minutes is better than a bad Base Run for 10 hours
+   * Even a good Base Run with no bruteforce at all can be better than a bad Base Run bruteforced with good Settings for hours.
+
+
+Then of course, we always want a good Base Run with good Settings.
+
+
+The worst possible Base Run is obviously a run with no inputs, and bruteforce would have to “”figure out” everything about what to do on its own.
+The best possible Base Run drives the section perfectly already, but that’s close to impossible.
+
+
+You should try to get as close to perfection as you can, and then give the run to bruteforce.
+
+
+On the first section of a track, using a good player’s inputs might seem like the easy way out. And it will often be good enough, but once you’re done optimizing the first section, the rest of that player’s inputs will become completely unusable. Now you will be forced to drive something yourself in order to continue, which is why I recommend just doing it from the very start. This way, at the end of the process you’ll have something that you’re able to call fully yours.
+
+
+“Yeah but I downloaded the game yesterday, I’m not good at driving yet!”
+You can see the inputs and strategies good players use to get good times, you can compare against their replays in real time, you can even slow down the game if you wish, to overcome the problem of not being used to the commands yet.
+On top of that, you can edit the input file manually to add whatever input you wish at whatever timing you wish.
+You’re not too bad at the game for making your own Base Runs.
+
+
+🚗 Tips for Driving a good Base Run
+
+
+   * Look at RTA replay’s inputs
+Depending on your level, you might know how to drive some sections, on some of them the correct inputs (talking about human-replicable inputs here obviously) and timings are pretty straightforward, on others it might be more complicated.
+When in doubt, just press Validate on the RTA replay’s launch menu, and use “dump_inputs <filename>.txt”. Open the track and “load <filename>.txt” and watch it play the inputs, maybe in slowmo, to copy them.
+You can also learn from watching the inputs of a TAS, but usually they’re messy and it's not easy to understand what human inputs they correspond to, especially for steering inputs.
+If you want to try something different than what other replays do (e.g. a cut), you can try to think of another map where a replay would do something similar, and analyze these inputs.
+
+
+   * Drive against a replay
+It can be the RTA World record, a TAS run, a different attempt you drove earlier, whatever of those can give a meaningful comparison.
+It’s important in order to fix wrong lines and spot little mistakes in real time.
+If you want to compare to the RTA World Record in a later section of the track, but you’re already far in front, you can offset the inputs of your run so that it starts <by how much you’re in front> seconds later.
+There’s a TAS Discord Bot created by LinuxCat that can do that quickly: “TM TAS#0276”
+Open a chat with him, drop your input file and type the command “!inputs +<value in milliseconds>” to move the timings of all of your inputs forwards by the same amount. “!inputs -<value in milliseconds>” to move them back to 0 after you’re done with the part.
+If you’re offsetting the inputs by e.g. 0.10s, you also need to add “0.10 press enter” to the input file, so that it simulates effectively starting the race at 0.10. You need the “Enable Start Respawn” option ON, in Settings -> Misc for this to work.
+Note that the values need to be entered in milliseconds, so 0.01s corresponds to 10 milliseconds and 1.00s to 1000 milliseconds.
+If you don’t enter any value it will simply extract the inputs normally like you would do in the console, you might find this method more comfortable.
+
+
+   * Use triggers to measure of how good your attempt is
+Whenever you’re driving a section and you can relatively easily reach the end of it (the place where you want your target) from RTA attempts, it’s very useful to set up a Trigger before beginning your Base Run driving attempts.
+Often, but not always, you’re gonna be using that same trigger as the Optimization Target, so it won’t be extra work. Still, when you know you’re gonna use a different type of Target for bruteforcing, the extra work might be worth it.
+How to set a trigger up will be explained in the Trigger section.
+When you drive through a trigger, you’ll get a log in the console saying the Time and Speed you had when you crossed it.
+In this example, I drove 5 successful attempts that went through the trigger, and this is the 5 logs:
+
+
+  
+
+
+
+Now you have a measure to easily tell that, in this case, the 5th attempt was the best one, as it’s both the quickest and the one with the most speed.
+Sometimes you will want to prioritize lower time, sometimes higher speed (e.g. a very long straight is coming up) so ultimately it’s up to you to decide which attempt is the best.
+Remember though, that after you retire and go for another attempt, you can’t recover the inputs or save the replay anymore! So whenever you feel like you have something good, save the replay / inputs and then eventually keep trying to get an even better one.
+Whenever you can’t make it to the desired place RTA, and you want to use bruteforce to help you get there, placing triggers will be no use, and you just have to eyeball the attempt’s quality.
+
+
+   * Setup is more important than outcome
+Because of the Butterfly Effect, bruteforce is better at improving a run near the target than further away from it.
+This means that, especially when the section has an unpredictable trick, it’s more important that your base run has a good setup, rather than a good outcome.
+The outcome will be more easily fixed by bruteforce than the setup.
+
+
+   * Try different base runs
+Most of the time, even with a lot of game experience, you won’t be able to tell which base run has the most potential to give a good bruteforce result.
+You can have a pretty general idea of what might be good and what might be bad, but you can never be sure, especially if your section has unpredictable tricks.
+That’s because a base run might be even one single input change away from having a great setup, and still give a terrible outcome. Such a run will actually be a pretty good base run, but you won’t be able to tell before actually trying to bruteforce it.
+That’s why I strongly recommend trying multiple base runs, either in series (one at a time with only 1 TMI instance) or in parallel (all at the same time with multiple TMI instances).
+🖥️ Tips for Using a Bruteforce Result as a Base Run
+You will often be using a bruteforce result as a base run for another bruteforce, for example if you want to gradually get closer to the goal using different Optimization Targets or Input Modification Settings, or if you just want to manually add inputs to an already bruteforced run to then bruteforce it again.
+
+
+There’s a few important things to keep in mind for doing this:
+
+
+   * Clean the inputs up
+Bruteforce results will often have messy and jittery inputs, and those can be an obstacle to bruteforce’s efficiency.
+It’s important that you get rid of as much “confusion” as possible from the inputs of a bruteforce result, before saving the replay and giving the run back to bruteforce.
+An example of this is if the last part of a section is a straight, and you’ll most likely end up with jittery left \ right inputs that even out and make the car go straight overall.
+You should always get rid of those by manually deleting them in the input editor.
+Now bruteforce will have a better time at using this as a base run.
+
+
+   * Always remake air control inputs manually
+Inputs done when driving on the ground have a very immediate effect on the trajectory of the car.
+Inputs done in the air (air control inputs) instead, don’t influence the trajectory of the car at all (except for acceleration releases).
+They only influence the rotation of the car, so their effect on the car’s trajectory will happen only when the car hits or lands on something.
+With the exception of some custom Optimization Targets (plugins) that use the rotation of the car as a metric, bruteforce in general is only able to detect improvements based on the car’s trajectory.
+And even the effects of countersteer on rotation isn’t immediate, it’s instead a bit delayed in time.
+Airbrake input’s effect is immediate but it’s often very dependent on countersteers so it’s not good either.
+All of this means that bruteforce is terrible at detecting input changes in air control as improvements, so it will be terrible at improving it.
+It is then very important, both for keeping inputs clean and for guiding bruteforce towards good air control inputs, that you always remake countersteer and airbrake inputs yourself manually, before giving the run back to bruteforce.
+🌳 Trees
+Say that 27 people of equal Skills and Knowledge all decide to TAS the same track at the same time.
+Since they’re equally good at TASing, the differences in their final times will be only due to luck / unluck.
+
+
+The track has 3 sections, and for simplicity of example, the result of each section can be:
+🔴Bad, 🟡Average, or 🟢Good, with equal chances for each (33.33%).
+
+
+Each of the TASers only uses 1 base run and bruteforces only once for each section.
+They don’t talk to each other, so each of them has no idea if the result he got on each section is Bad, Average or Good, because they have nothing to compare to.
+
+
+So from each TASer’s point of view, the diagram of the process looks like this:
+
+
+  
+
+
+
+In reality we, the observers, know that the actual diagram including all the possibilities would be like this:
+
+
+  
+
+
+
+There’s 33 = 27 possible outcomes, so each of our 27 TASers will get one.
+The most unlucky guy will get the leftmost one, and end up with the worst TAS out of the 27.
+The luckiest guy will nail the 33% chance 3 times, and end up with the rightmost TAS, the best one.
+That was a 1 in 27 chance, or 3.7%.
+
+
+You, the 28th TASer, are smarter than all of them, and will make and bruteforce 3 base runs for the first section. You’ll easily be able to compare the results and tell which of the 3 is the 🟢Good one, and use it to continue your TAS. 3 base runs for the second section and 3 for the third section, and with a total of 9 base runs and 9 bruteforcing sessions (remember you can do them 3 at a time in this case with multiple instances!) you’ll be sure to have the best outcome out of the 27.
+You’re basically going down the diagram with your eyes open, rather than blindly like our 27 TASers.
+
+
+Of course this is a simplified version of both how probability really works, and how many possibilities there are for each section.
+In reality, you’ll never be sure to obtain the best outcome, but this approach with multiple base runs helps tremendously in landing as much to the right as possible in the diagram.
+
+
+The more luck is a factor in your section, the more useful it will be to make many base runs, and vice versa.
+It’s extremely useful to compare different approaches to a trick and quickly see which one is faster.
+It can also be really useful though, even when in simple stuff like a turn or drift you’re not really sure what trajectory might be the best.
+
+
+The same “tree” approach can also be used to test different Input Modification Settings and / or different Optimization Targets.
+e.g. you could make 2 base runs and bruteforce each of them with 2 slightly different settings, for a total of 4 bruteforces.
+
+
+My personal bruteforcing protocol goes more or less like this:
+
+
+Whatever the section, the first thing I’ll do is bruteforce one run for only 1 minute or less, to see if my settings and target are good. If not, I tweak them and repeat until I’m satisfied.
+
+
+Once I think my settings and target are alright, I drive a bunch of base runs and open the same number of TMI instances, depending on what’s in the section:
+
+
+1 base run for very simple and obvious stuff like easy turns.
+2-3 base runs when I’m undecided on the trajectory for turns / drifts / transitions
+3-6 base runs on all kinds of unpredictable tricks, whether it's with the same approach or different ones.
+
+
+I keep stopping the bruteforces that I think are doing bad and replacing them with the base runs that seem to be working best, either with the same settings or tweaking them a bit.
+
+
+I also often use an instance to watch the result of another instance that is still bruteforcing, to see if it’s doing what I wanted and if it’s good enough already.
+
+
+Once I’m satisfied with what I got for the section and I tried everything I wanted to try, I’ll move to the next one.
+
+
+When you’re opening multiple TMI instances, please never forget to set a different result file name for each instance!
+
+
+  
+
+
+
+I personally use “result1.txt”, “result2.txt”, “result3.txt”... but you can obviously use whatever names you like best.
+
+
+Input Modification Settings
+The following 5 settings are the ones that control how the input changes can be made.
+You’re telling bruteforce what makes sense and what doesn't make sense to try
+Metaphorically, you’re trying to give it some common sense
+⏱️ Time Frame
+Controls which inputs can be changed.
+
+
+  
+
+
+
+  
+
+
+
+If you enter 5.00 and 7.00, it will only consider inputs From 5.00 To 7.00 (201 possible choices) for the random selection of inputs to change.
+
+
+If you leave the second box at 0.00, it will extend the range until the moment the car reaches the target.
+
+
+General Guidelines:
+
+
+   * The From value should always be early enough so that you can change inputs that are meaningful to the setup, but not too early or you’ll allow it to change inputs that are not meaningful to the setup, decreasing the efficiency of bruteforce for no reason.
+
+
+  
+
+
+
+In this example base run my run reaches my target at 7.25 (I would use a trigger for this case)
+Let’s choose the From time value:
+❌ 5.90 is too late, it doesnt allow it to modify inputs that influence the entry of the turn
+✔️ 4.90 looks appropriate, it’s early enough to modify the entry of the turn
+❌ 3.80 is too early, changing any input from 3.80 to 4.90 doesn't really make a big difference in the turn we are trying to optimize. It will probably still give good results after a while, but it will waste a lot of efficiency for no reason
+
+
+As you can see from the example, having the From value at a point in time that still belongs to the previous section is completely fine. If it’s too far back in the previous section though, you’ll risk ruining what bruteforce previously found on it (sometimes you might have to, but you want it to happen as little as possible).
+
+
+Obviously 4.90 is just one example, +/- 0.20 to it is also okay.
+A good practice is to try a couple of different timings in a range that makes sense, and see which one works best.
+
+
+   * The To value should in most cases be set to 0.00 so that inputs can be changed until the moment the car reaches the target.
+However there are 2 main exceptions:
+   1. You’re bruteforcing for Distance to a Point that you can reach after a long air time
+In this case, changing inputs in the air time doesn’t make a difference (unless you have acceleration releases in air!) and it’s only wasted efficiency
+   2. You’re bruteforcing for a Trigger after a long straight
+Much similar to the previous case, changing inputs in the straight makes no sense (as long as the base run doesn’t steer in the straight!)
+
+
+The interval length is the difference between the To value and the From value
+e.g. with a 5.00 From and a 7.00 To, the interval is 2.00 seconds long
+
+
+  
+
+
+
+This is very important because the bigger the interval, the more combinations bruteforce can try ( = the less you’re guiding its search)
+A 2.00 seconds interval has 101143 possible input combinations
+A 8.00 seconds interval has 104575 possible input combinations, which is 103431 times larger than the above number
+Obviously thanks to all the other parameters both these numbers get way smaller, this example is just to highlight the huge difference between the two, and give an idea of how much a long interval kills efficiency compared to a short one.
+Also because of the Butterfly Effect, it is unlikely that the first few seconds of a 8.00s interval will get improved.
+
+
+You should primarily follow the above guidelines for deciding the From and To times, so the length of the interval will depend on that, but here’s a general overview of where you’re gonna use certain interval lengths and how well they work:
+
+
+   * 0.50-1.00 Way too short for most things, you can use this for getting a noseboost (if you already have the first nosebug) to 1000 or to change its direction, and for bug throughs when the base run is already glitching. Pair it with 15-20 Input Modify Count.
+   * 1.00-1.50 Too short for most things, you can use this for improving the speed or changing the direction of an uber, if your base run already ubers or has a really good setup
+   * 1.50-2.50 For any kind of turn or trick that has a quite short setup time, in these interval lengths bruteforce is very efficient
+   * 2.50-4.00 This is the interval length you’ll end up using the most, most turns and tricks will require this. Bruteforce is still fairly efficient at these interval lengths
+   * 4.00-6.00 For when you have a few tricks or turns chained together that depend on each other, efficiency is lower here but you’ll end up in this range a lot of times and it’s okay
+   * 6.00-8.00 For when you have multiple tricks chained together, e.g. many bounces in a row. Efficiency starts to get very low here, but sometimes you’ll be forced to be in this range. 
+   * Over 8.00 In very rare cases like multiple tricks chained together with huge airtime between them. The efficiency is terrible, consider breaking up the section in two even if they’re dependent on each other, focusing on making the first section set up the second one as best as you can with your intuition. Making multiple versions of the first section and trying the second section from all of them is a good strategy for these cases.
+
+
+For the longer intervals, keep in mind that having Fill Missing Steering Input off can help the efficiency by quite a bit and for these cases it’s mostly a good idea.
+
+
+🔢 Input Modify Count
+Controls how many inputs can be changed at most.
+
+
+  
+
+
+
+  
+
+
+
+If you enter 5, each iteration will take a random number from 1 to 5 and change the value of that many inputs. In the example above it changed 4.
+Obviously it will pick the inputs to change only from the Time Frame that you specified earlier.
+
+
+Basically, the more “random” a section is, the higher you want this value to be.
+This is because while the difference between a turn and a better turn can easily be in 1 single input change, the difference between a random bounce and a better random bounce will more likely be in modifying a higher number of inputs.
+Even higher number if we consider ubers and noseboosts.
+Note that “random” here refers to how random the trick is perceived from human player’s perspective, as in reality nothing in TM is actually random because it’s a deterministic game. Else TM TASing couldn’t be a thing at all.
+
+
+General Guidelines:
+
+
+   * 2-5 for very simple sections like turning slightly to avoid obstacles or simple turns
+   * 5-8 for more elaborate turns, drifts, transitions, jumps, bounces, all sorts of tricks except what’s listed next
+   * 8-15 for optimizing ubers (5-8 if you’re still trying to get the setup)
+   * 10-20 for noseboosts (5-8 if you’re still trying to get the nose position) and bug-throughs
+
+
+You should use the very high values (10-20) only when you’re able to set a quite short Time Frame interval (0.80-1.50s difference between To and From)
+
+
+🔄 Maximum Steering Difference
+Controls by how much each input’s value can be changed.
+
+
+  
+
+
+
+  
+
+
+
+If you select 20000, it will add or subtract a random number from 0 to 20000 from the value of each steering input that it decided to change.
+You should use the max value here (131072) in most cases, and use lower values only when you’re sure that the section can’t benefit from big changes in steering values
+
+
+General Guidelines:
+
+
+   * 5000-20000 for optimizing turns and drifts when you have Fill Missing Steering Input on
+   * 20000-40000 for nosliding on dirt and for sd
+   * 131072 (max) for everything else
+
+
+⏲️ Maximum Time Difference
+Controls by how much each input’s timing can be changed.
+
+
+  
+
+
+
+  
+
+
+
+If you select 0.20, it will add or subtract a random number from 0 to 0.20 from the timing of each steering input that it decided to change.
+On x.xx-y.yy type of inputs, it can change either the first or the second timestamp or both.
+This affects both steering and accel / brake inputs, but it doesn’t have a great impact on steering inputs.
+It’s way more crucial for accel / brake inputs, because since they don’t have a value (it’s either yes or no for both), changing their timing is the only way they can be modified.
+That makes this setting the primary way to control how bruteforce will influence them.
+
+
+General Guidelines:
+
+
+   * 0.10 to 0.40 in almost any case
+   * 0.00 only if you’re very sure that the brake and accel inputs are already optimal and you don’t want them to change.
+
+
+✏️ Fill Missing Steering Input
+When enabled, it will fill every missing timestamp in the selected Time Frame with the value it’s already holding from the previous input, before proceeding with the bruteforcing.
+
+
+  
+
+
+
+  
+  
+
+
+
+Remember that for all the missing timestamps, the input held will be the last one that was instructed.
+Meaning that at 5.03 and 5.04, the game will in any case use steer -18328, because it was instructed to do so at 5.02 and nothing told it to do something different yet.
+This means that the inputs on the left and the inputs on the right (after Fill Missing Steering Input is applied) produce the exact same result in the race.
+
+
+Then why is this important?
+Because with Fill Missing Steering Input ON a change to the 5.02 input will only affect the 5.02 timestamp, while with Fill Missing Steering Input OFF the same change will affect 5.02 5.03 and 5.04 at once.
+
+
+Fill Missing Steering Input ON:
+
+
+  
+
+
+
+Fill Missing Steering Input OFF:
+
+
+  
+
+
+
+Additionally, with Fill Missing Steering Input ON it can now make changes to 5.03 or 5.04 independently.
+
+
+In this basic example, the difference between affecting one input at a time or 3 inputs at once isn’t too big, but in real situations you’re gonna have chunks of 50 or 100 timestamps (0.50 or 1.00 seconds) with missing input.
+And you can quickly realize that the difference between changing one input at a time and 100 inputs at once can become huge.
+
+
+As a consequence of this,
+Fill Missing Steering Input ON will more likely create results with jittery inputs
+Fill Missing Steering Input OFF will more likely create results with cleaner looking inputs
+
+
+But that’s not the criteria to choose which one to use!
+Instead, it depends a lot on what you’re bruteforcing:
+
+
+General Guidelines:
+
+
+   * ON when you’re bruteforcing:
+
+
+   * Random-looking stuff like bounces and tricks with low or no air time
+   * Random-looking stuff like bounces and tricks with big air time and your Target is in the air (aka you’re not including the landing in the bruteforcing yet)
+   * Ubers and noseboosts when you dont care about the landing yet or the air time is really small
+   * Bug throughs
+   * Ramm bugs
+   * Spiderman bugs
+
+
+   * OFF when you’re bruteforcing:
+
+
+   * Anything where air control (countersteer inputs, releases) is crucial
+   * Random-looking stuff like bounces and tricks with big air time and your Target is after the landing of the trick (because now air control is crucial)
+   * Outcomes of ubers and noseboosts when the output rotation of the car is important (because again, now air control is crucial)
+   * Turns and Drifts
+   * Ramp flips and similar tricks
+
+
+You can see that the line between when to use which is very blurry in many cases. Very often the play is simply to try both and see what works best.
+
+
+In all cases included in Fill Missing Steering Input OFF, after the bruteforcing session, saving the replay and bruteforcing it again with Fill Missing Steering Input ON can very often improve the results further.
+
+
+For example with Drifts, the best way is bruteforcing once with Fill OFF to optimize the trajectory and the brake timings, saving the result in a replay, and bruteforcing it with Fill ON to finetune the trajectory further and look for potential ramm bugs that might be advantageous.
+Optimization Targets
+With the Optimization Targets you’re trying to tell bruteforce how to compare two sets of inputs (two iterations) and evaluate which of the two is the best.
+You’re basically trying to define what “best” means in the context of the bruteforcing session.
+Different Targets focus on different parameters, thus they have different kinds of situations where they come in handy.
+Metaphorically, you’re trying to give bruteforce a pair of eyes.
+
+
+🏁 Finish Time
+Bruteforce will consider a run Better if the finish time is lower than on the previous run.
+
+
+  
+
+  
+
+
+
+This is the simplest of all Targets
+
+
+When to use it:
+
+
+   * You’re at the end of your TAS and you’ve got a replay that finishes, use it to optimize the final time
+
+
+There is nothing to configure in the Target, once you’ve got your Input Modification Settings figured out you can directly run it!
+
+
+Thanks to a very clever mechanism implemented by Shweetz, TMI can detect the precise finish time up to a lot more decimal digits compared to TMNF’s usual 2.
+This means that TMI is able to detect very tiny improvements in the finish time, making the improvement steps way shorter and the bruteforcing way more efficient compared to if it had the standard x.xx precision.
+
+
+There is also a built in CheckPoint Time bruteforce but it sadly doesn’t have this extra precision mechanism implemented.
+That makes it incredibly inefficient compared to Finish Time bruteforce, because the Improvement Steps are way bigger.
+To the point where it's never worth using it, which is why I’m not including any paragraph about it.
+It is instead much better to set a Trigger up on the CheckPoint line and bruteforce for that.
+If you really need your Target to be the CP Time and a Trigger doesn’t do the job (e.g. bugCP), Kim’s custom plugin has the extra precision implemented for the CP Time as well, but that’s for the more advanced part of the Tutorial.
+
+
+A very important fact to take into account for Finish Time bruteforce:
+Car’s angle while crossing the Finish Line.
+Crossing the finish line slightly angled will result in a slightly lower finish time because of the shape of the car (Finish Time depends on the collision of the car's hitbox with the Finish Line hitbox).
+This can result in up to a 0.005s faster finish time with a well timed steer before the finish line.
+
+
+  
+  
+
+
+
+In this example it was enough to reach the lower hundredth (1.95 by steering vs 1.96 by going straight).
+You can see from the picture that the right wheel of the black car reaches a little further ahead.
+
+
+Why is this fact important?
+The first thing bruteforce will do is add the steering inputs to the current run to gain those extra 0.005s, because it’s really simple inputs for it to find.
+At this point, to find an improvement from a different line, the improvement will have to be at least 0,005s faster than the current best, unless it also already has the car angled optimally, which is really unlikely.
+This makes the step to take to find the improvement significantly bigger, which is not good.
+e.g if it finds a line that’s 0.003s faster but doesn’t angle the car at the end, bruteforce will not see this as an improvement because the finish time will be 0.002s slower.
+But that same line, with angled car, would actually be 0.003s faster.. It’s unlikely that bruteforce can “figure out” all of this in one single iteration, so it’s a loss on a valuable improvement.
+Even if we’re talking small numbers here, remember Bruteforce does a huge amount of iterations so this problem amplifies over time and can become a significant difference in its efficiency.
+
+
+How do we solve this?
+By bruteforcing for a Trigger placed short before the finish line (not too close or you’ll finish before activating the trigger), and then bruteforcing the result for Finish Time.
+This works because Trigger collision detection considers car’s center which is (almost) unaffected by the rotation, contrary to finish bf which depends on hitbox collisions.
+So Trigger bruteforce can remove this issue and bruteforce more efficiently, and then the Finish Bruteforce will optimize the car’s angle for the extra thousands.
+
+
+Another important fact to know is that the part of the car that reaches out the furthest from its center is the back of the car.
+
+
+This is the real hitbox of TM Car:
+  
+
+When the car is flipping in air, it flips around its center.
+Countersteer and airbrake inputs can influence the flipping motions, but they don’t change the trajectory.
+So the center point of the car will travel with exactly the same trajectory, but if you manage to cross the finish line with the back of the car, it will collide the finish hitbox slightly earlier than with other parts of the car.
+This is obviously only applicable if you’re crossing the finish line mid-air and not from driving.
+Try to make your countersteer / airbrake inputs manually to achieve that, and then give the run to Finish Time bruteforce.
+This also applies to bugfins.
+
+
+🟥 Trigger
+Bruteforce will consider a run Better if it reaches the trigger with a lower time if you set the slider to 0%, or with a higher speed if you set the slider to 100%
+
+
+  
+
+  
+
+
+
+This is the most versatile and useful Target
+
+
+When to use it:
+
+
+   * Your car already reaches the spot in the track that you desire, and now you want it to reach the same spot as early or with as much speed as possible.
+
+
+It is instead generally a bad idea to bruteforce for a trigger that your run is not reaching, in hope that bruteforce finds it on its own. Of course it can work, depending on how close it is to reaching it, but it’s not the optimal way as the step needed is really big. It’s clearly an All or Nothing situation.
+For these scenarios, Single Point Distance is way better.
+
+
+How to set up a Trigger:
+
+
+Go in race mode and in Free Camera, open the Trigger menu in the Console Settings.
+You can see the list of triggers, it will be empty if you’ve never added any.
+Click on the green Add Trigger button to add one.
+
+
+Each Trigger has 3 position values (x, y, z) referring to the vertex with lowest coordinates, and 3 size values (x, y, z). You’ll see all these values for each trigger in the list.
+
+
+Once you add a trigger, you will sometimes not see it right away in your Free Camera field of vision.
+You will immediately see it in the list of triggers though.
+Tick the Mouse Edit box of the trigger, to start moving and editing it with the mouse commands:
+
+
+CTRL + Q and move the cursor to move the position of the trigger in the map.
+CTRL + W and move the cursor up or down to move the trigger up or down (y coordinate)
+CTRL + E and move the cursor up or down to make the trigger bigger or smaller, in all 3 coordinates simultaneously.
+
+
+You can hold click on any of the 6 values on the Trigger list, and move the cursor to the left to make it smaller, or to the right to make it bigger.
+You can double click any value to manually type a number. 
+
+
+You can add as many triggers as you want and they will all appear in the list, numbered in chronological order of creation.
+
+
+You can click on the x on the top right of the trigger box in the list, to delete that single trigger.
+Lastly, you can click on the red Remove All button to delete all the triggers at once.
+
+
+  
+
+
+
+Trigger color code:
+
+
+🟥 Default (none of the below)
+🟦 Your cursor is hovering over the corresponding trigger box in the trigger list (useful to identify them)
+🟩 Your car is going through the trigger (activating it)
+🟪 Your car is going through the trigger AND your cursor is hovering over the trigger box in the list.
+
+
+Driving through a trigger will turn it green during the time you’re inside of it, and log information about the time and speed you had when you crossed it. Useful for having a measure of how good you’re doing while driving Base Runs.
+
+
+  
+
+  
+
+
+
+Some useful distances that can be helpful to know for placing triggers:
+
+
+  
+
+
+
+Don’t make your trigger too thin (< 0.5m) in the direction you’re crossing it, as the game might not detect your car passing through it.
+Also be careful about the height of your trigger and make sure it’s not starting even a little higher than the block you’re driving on (unless on purpose), or you may never cross it. 
+
+
+How to decide where to place your trigger:
+
+
+Well, obviously in the spot that you want to reach as fast as possible, but within that area there’s a couple options
+
+
+If it’s a turn, you generally want your trigger behind the corner but you can get different kind of results depending on how close to the corner you place it:
+
+
+  
+  
+
+
+
+This happens because obviously bruteforce won’t change any input after reaching the target, so if the trigger is very close to the corner the exit line will be a lot wider.
+There is no general right or wrong choice, it really depends on what exit trajectory you need for the next part.
+
+
+If it’s a jump or trick with airtime, placing it very close after the landing will optimize mostly the actual outcome of the trick, while placing it far will also take into account the speed kept after the landing. 
+The further it is, the more weight you’ll give to the speed factor.
+
+
+Forcing Turtle and forcing No Turtle:
+
+
+Because the location of the car is taken by a point of the hitbox that (almost) touches the ground, there’s a difference of almost 1 meter between car’s height when it’s on wheels and car’s height when it's turtled.
+
+
+  
+  
+
+
+
+y = 100.014 vs y = 100.988
+
+
+We can take advantage of this by setting our trigger’s height position and size carefully.
+
+
+In this example, platform’s height is y = 100.0
+
+
+   * By setting the trigger position 100.0 and height size 0.8, it’s gonna be activated when the car’s height is 
+100.0 < y < 100.8 , which is obtainable only on wheels (the extra 0.9m will take it too high to trigger it)
+We’re not setting the height size too thin because the car could gain some extra height also from sideways tilt or slight noseup / nosedown, that we still might want to accept.
+If we really want the car to be completely flat, we can set the height size to 0.1.
+
+
+  
+  
+  
+
+
+
+   * By setting the trigger position 100.8 and height size 2.0, it’s gonna be activated when the car’s height is 
+100.8 < y < 102.8 , which is obtainable only by turtling (you need the extra 0.9m from the turtle position)
+The height size 2.0 is arbitrary and can be as big as you want, but not too small (< 0.6) because the car actually gains more than 0.9 when it’s leaning on either side while wiggling.
+
+
+  
+  
+  
+
+
+
+There are surely other ways the car could get extra height, like wheelies, sliding on 2 side wheels and nose positions. If you give too much freedom to bruteforce with the setup, it might reach the trigger in one of these positions as well.
+This is bad news if you’re trying to force specifically a turtle, but good news in general because it means you can use the same trick to force these other types of positions as well.
+Just make sure that either your desired position is the fastest way (excluding driving on wheels of course), or you don’t give bruteforce enough freedom to completely change the setup, by setting the Time Frame appropriately.
+
+
+Obviously all of the numbers of the example above are relative to the height y = 100.0 of the platform, you need to adjust them to your situation’s height.
+
+
+You can use these strategies even when the ground isn’t flat (uphill, downhill or sideways tilt), but it will take more precision to set it up and give less freedom to bruteforce. Some more advanced methods like using Finetune Location will be more efficient for those cases.
+
+
+Alright now that our trigger is set, let’s see the bruteforcing options:
+
+
+  
+
+
+
+The Target Trigger option lets you choose which one of the Triggers you placed should be the Target.
+Distance / Speed Ratio Slider lets you choose whether it should prioritize the Distance or the Speed.
+In Trigger’s case, Distance represents a measure of how close you are to crossing the trigger 0.01 earlier.
+Speed, of course, is the speed of the car while it’s crossing it.
+
+
+0% means it will try to cross it quicker (earlier in time) even if it means sacrificing speed.
+100% means it will only accept attempts with a greater speed than the current best, as long as they are in the same hundredth or lower. It will not accept a greater speed by sacrificing a hundredth. It can, though, sacrifice distance within the same hundredth.
+
+
+Any value in between 0% and 100% will give weights to the two metrics, and decide what’s best depending on that.
+Lower values give higher weight to Distance, Higher values give higher weight to speed, and 50% gives them equal weight.
+
+
+  
+
+
+
+By hovering with your cursor over the “?”, you can see details about the weights:
+
+
+  
+
+
+
+I personally use almost only 0%, and in a few very rare cases 100%
+I do think using any value in between is an inefficient way of bruteforcing, because:
+
+
+   * It would take a lot of trial and error to find out the optimal weight for the situation, and you can never be sure to have found it.
+   * Even if you found it, the optimal weight would change as the session proceeds and the run improves.
+   * This means bruteforce will not be focusing in one direction, and it could end up going back and forth, with a bigger chance to get stuck.
+
+
+It’s way more controllable and efficient to instead use:
+
+
+   * Trigger on 0% + Condition Speed, or / and simply placing the trigger far enough so that it takes into account speed by consequence, as a substitute for lower % values
+   * Pure Speed + Blocking wrong outcomes (we’ll see how in the Pure Speed part) as a substitute for the higher % values, including 100%.
+
+
+100% speed isn’t very good either because it doesn’t allow bruteforce to sacrifice even a single hundredth to explore other lines or possibilities to find more speed.
+Plus, it will detect the max speed from all the frames in which you’re inside the trigger, and since you’re most likely gonna be accelerating, that’s the last possible frame.
+This creates a situation where you‘re gonna need an improvement step of over 0.01, because the speed of the second last frame you’re in the trigger will have to beat the speed of the last frame in order to get it out of the detection and keep improving.
+
+
+This second problem goes away in the scenarios where the car isn’t accelerating throughout the trigger, so when you’re either freewheeled or flying.
+I use Triggers on 100% speed a lot only on ubers and noseboosts, because the car is obviously flying (or not accelerating properly anyways) and because you really don’t need a big level of precision while bruteforcing for them, as they’re both very “random” tricks.
+You might just get a 1.50s improvement in one iteration with them, so all of the logic mentioned above becomes irrelevant.
+
+
+These are the only scenarios where using 100% speed on triggers is alright, though mostly a well set Pure Speed bruteforce is gonna be better.
+
+
+For the rest, I can only recommend ever using 0%.
+
+
+The diagonal problem:
+
+
+Triggers are cuboids (in simpler words stretched cubes) that cannot be rotated. This means each face can only be parallel to either of the x y z directions. If your trajectory coming into the trigger is diagonal, it’s gonna look like this:
+
+
+  
+
+
+
+The green line is entering the trigger on the best possible point, the corner.
+The yellow lines enter it in worse points, and the red ones even worse.
+
+
+The difference is pretty big, depending on your speed it could be several hundredths later compared to if the face of the trigger was perpendicular to the driving line.
+In other words, runs that enter the trigger where the green line does could be up to numbers like 0.10s faster than where the red line does
+
+
+Say bruteforce finds a run that’s 0.05s ahead but enters the trigger like the red line.
+0.05s is a great improvement for one single iteration, yet, it would go to waste because it wouldn't be detected as better.
+It’s instead gonna find improvements that enter from the green, and very rarely be able to detect improvements from elsewhere, only if the improvement is really big. 
+
+
+That’s why using triggers diagonally to your driving line isn’t very good.
+
+
+Some better alternatives are:
+
+
+   * Single Point Distance when you’re fairly sure about the optimal trajectory at least in a point.
+It has a bit of the same problem, but less accentuated.
+   * Pure Speed when going faster coincides with being further. This actually happens more often than you might think. Don’t use this on boosters though, as it will try to follow a parallel line to the booster direction to get the max speed out of it, and that obviously can’t be your diagonal line.
+   * Adding a custom finish with TMUnlimiter when you’re not really sure about what trajectory is the best. This is a quite long workaround, but it can often be the best option.
+
+
+  
+
+
+
+You can use TMUnlimiter functions to change the angle of blocks. I like to use the snow Finish block because its hitbox is a neat rectangle, but you can use stadium finish as well.
+It’s also a good idea to make the block Non-collidable from this menu, to make sure that the hitbox of the block doesn’t interfere with the run, since the block obviously won’t be there anymore in the final map.
+
+
+  
+
+
+
+By adding a finish like this, driving on this edited map and bruteforcing for finish time, you effectively emulate a diagonal trigger.
+You can also change the angle in the other 2 axes, move the finish by custom amounts, and change its sizes to make it smaller or bigger.
+Not even this method is perfect though, because it re-introduces the problem of the angled car like in every Finish Time bruteforce.
+
+
+🎯 Single Point Distance
+Bruteforce will consider a run Better if it has a moment with smaller distance from the point in the given Evaluation Time Frame.
+
+
+  
+
+  
+
+
+
+When to use it:
+
+
+   * Your car doesn’t reach the desired spot in the track yet, and you want to use bruteforce to reach it.
+   * Your car reaches the spot but the direction you need to go is diagonal, so triggers aren’t the best.
+   * You want to copy the line of a replay.
+
+
+This part will only talk about Single Point Target with Distance / Speed slider set to 0%.
+Single Point with the slider set to 100% is an entirely different way of bruteforcing and I included it in a different section: Pure Speed.
+
+
+For the same reasons explained in the Trigger section, I don’t believe in any intermediate value.
+
+
+A new setting introduced with this Optimization Target, that you will also find in many of the plugins, is the Evaluation Time Frame.
+
+
+Evaluation Time Frame:
+Bruteforce will only evaluate the run in the specified Time Frame, and consider the best result in that Time Frame to be the best result.
+
+
+Please don’t confuse this with the Input Modification Time Frame, that’s a completely different thing!
+
+
+Let’s see some examples to understand how it works:
+
+
+  
+  
+
+
+
+In these pictures the green line is the trajectory of the car.
+So if the overall best (lowest) distance of the run isn’t in the time frame, it’s gonna take the best one out of the time frame ones.
+
+
+In the first picture, the best overall distance is in the time frame. We use this when we want to reach a spot in the track and don’t care too much about optimizing the time yet. We can do that afterwards with a trigger.
+
+
+In the second picture, the best overall distance is after the time frame, so the best distance in the time frame will be the last possible moment, the To value. This is useful when we want to optimize getting to the point quickly, much similar to what triggers do, but useful in different scenarios.
+
+
+It’s obviously also possible to have the best overall distance before the time frame, and the best distance in the time frame will be at the From value, but this has no useful case, as the result will be slowing down the run.
+
+
+How to set up your point:
+
+
+A useful Plugin (how to install plugins is in the Plugins section) for placing your point is Point View by SaiMoen.
+
+
+  
+
+
+
+By Enabling point view it will automatically create a small trigger (you can change the size) in the coordinates where you set your point. As you move the point, the trigger will move accordingly.
+This trigger is not meant to be used with Trigger bruteforce, but only as a visual aid for setting up your point and for remembering where it is. 
+
+
+  
+
+
+
+The easiest ways to set a point are by using Copy from Camera Coordinates when in Free Camera, and Copy from Vehicles Coordinates when driving / replaying inputs.
+
+
+You can then adjust the coordinates to move it slightly in any direction, in the same way as with Triggers.
+Contrary to triggers though, you can only have one point at a time, so it may be useful to write down the coordinates of a useful point in case you want to re-use it later.
+
+
+Where to set your point:
+
+
+The main use case of point bruteforce is to reach a spot your base run doesn’t reach yet.
+An example could be a bounce that should go higher, or to reach a bugfinish.
+
+
+  
+
+
+
+In this example, the yellow line is the trajectory of the bounce your base run does, the green line is the one you need.
+
+
+In this case, you want to set the point more or less here, over the edge of the platform, a little higher:
+
+
+  
+
+
+
+You should estimate the race time in which a good successful run should go near your point (judge by looking at your best attempt, maybe in slowmo) and make sure it’s included in your Evaluation Time Frame.
+
+
+  
+
+  
+
+
+
+The From can be as early as you want, but setting it unnecessarily early will decrease performance for no reason. In the example I set 7.40 which is well before the time the run will in fact approach the point, to be sure that if something a lot faster is found, it will be detected.
+The To represents the maximum time you’re giving it to reach the point, so in this case it should be reachable but not too late, or it could find very slow ways to reach your point.
+In the example I set it to 8.20 which is a bit after the run will in fact approach the point, so I’m giving it quite a bit of allowance to accept even slower runs. 
+In general, you want it as early as possible while still allowing the run to get close to the point, but a good strategy for the hardest tricks is to just obtain any run that makes the trick, even slowly, and then using Triggers or still Single Point Distance but with an earlier Evaluation Time Frame to optimize it.
+Mess with the To value a bit to find the optimal one.
+
+
+Single Point Distance can be very useful to redirect ubers or noseboosts, which obviously falls into the same scenario category as the example above.
+For those though, you might wanna add a Condition Speed to make sure your run doesn’t lose too much speed in order to get close to your point. Especially useful when you’re still pretty far from the point in the base run, and eyeballing the correct Evaluation Time Frame can be pretty difficult.
+
+
+For bugfinishes, you should place the point below the bugfinish spot and follow the same logic.
+
+
+  
+
+
+
+Another use is as a substitute for triggers when they are inefficient e.g. to solve the diagonal trigger problem.
+For this to be a good substitute, you need to be fairly sure that it is optimal for the trajectory to go through the point.
+
+
+  
+
+
+
+It’s very important that you set your To Evaluation Time to a time in which your run cannot reach the point, but can get close to it.
+Else, once it reached it, it would stop improving towards the diagonal direction and it would instead try to get perfectly in line with the point without giving anything valuable to the run anymore.
+From 7.90 to 8.10 is an example of a good Evaluation Time Frame in this case, though if the To value is good, the From value doesn’t really matter and it can also just be From 8.10 to 8.10. 
+
+
+Another scenario where Single Point Distance can be very useful is to copy trajectories.
+Especially in the early parts of the track (but it can be done on later parts too, with some time adjusting), if you want to replicate a line taken by another RTA or TAS replay, but a little faster, you can:
+Extract and replay the inputs of the replay.
+Stop time on the frame where you wish to copy the location
+Add a point there with Copy from Vehicle Coordinates
+Set the To Evaluation Time 0.01s earlier than when the replay reaches it, if you don’t have a lead yet, even earlier accordingly if you already have a lead.
+If near the start, doing this only once for one point might be enough to replicate the trajectory, if further from the start you might need to repeat this for a few points.
+
+
+💨 Pure Speed
+Bruteforce will consider a run Better if it has a moment with greater speed in the given Evaluation Time Frame.
+
+
+  
+
+  
+
+
+
+When to use it:
+
+
+   * The top priority of the section is the outcome speed.
+   * Going faster coincides with being further ahead.
+
+
+This is the same Optimization Target as Single Point Distance but with the Distance / Speed slider to 100%
+Since the uses are so different and it doesn’t involve any point at all, I included it in a separate section.
+
+
+The logic of this is very simple: the faster, the better.
+The Evaluation Time Frame settings are the same as with Single Point Distance.
+
+
+Evaluation Time Frame:
+Bruteforce will only evaluate the run in the specified Time Frame, and consider the best result in that Time Frame to be the best result.
+
+
+Though here it doesn’t make much sense to have a range, because since in most of the scenarios you’re constantly accelerating, the moment with best speed will be the last one of the time frame.
+It makes more sense to choose one moment to evaluate your speed at, e.g. 7.00, and set the Evaluation Time Frame From 7.00 To 7.00.
+
+
+It only makes sense to have a range if you’re bruteforcing to increase the max speed of an uber or a noseboost, as that could be found in a range of moments rather than only one.
+
+
+Pure Speed bruteforce is way more efficient than Trigger with 100% slider (all the weight to Speed) because it has a lot more freedom to accept outcomes with different lines.
+
+
+It’s really good for all types of transitions, things like ramp flips, optimizing the landing of a stunt and any kind of little trick that gains speed or reduces air time.
+Also really good as a substitute for a Trigger with 0% slider whenever you have a booster, because having more speed at a given tick means it will reach the booster earlier and thus be able to use more of it.
+Keep in mind, in this case, that bruteforce will try to get the trajectory onto the booster to be as parallel as possible to it, because that’s the angle that boosts the car the most.
+It can still be a good substitute for a Trigger with 0% slider if the trick is such that more speed equals being further ahead, even if there is no booster.
+
+
+While there isn’t much science to where (in time) you should set the evaluation, any moment at least a bit after the landing is good, there is still a few things to take into account:
+
+
+If there is a ramp or an uphill ahead, keep in mind that while bruteforce improves your run, the position of the car at your evaluation time will likely move ahead, and if it’s set too close to the uphill, it could reach it.
+
+
+  
+
+
+
+The yellow line represents the base run, the green line represents the run improved by bruteforce.
+In the base run, at 7.90 the car was still on flat ground, but while being improved by bruteforce, the location at 7.90 got shifted ahead, in the uphill.
+This obviously will be bad because, depending on how steep the uphill is, the car will gain less speed or even lose it in that part, so it will never detect actual improvements as such after that threshold, and get stuck.
+In the example picture, 7.90 is a bad evaluation time because it’s too close to the uphill, while 7.60 is a good one because it’s far enough from it.
+In these situations, having an actual evaluation frame that includes more ticks, rather than one single tick, could be good.
+
+
+A completely different use of Pure Speed bruteforce is for ubers and noseboosts.
+
+
+If you’re trying to get an uber: 
+Set the evaluation time frame From short before the obstacle hit To short after it.q
+Set a Condition Speed to at least 50 km/h more than your setup has.
+Make sure your Input Modification Time Frame can properly change the setup.
+
+
+If you’re trying to improve (the speed of) an uber:
+Set the evaluation time frame with equal From and To values, after the uber happens.
+You can get rid of the Condition Speed.
+You can move the Input Modification Time Frame ahead a bit.
+
+
+If you’re trying to improve (the speed of) a noseboost:
+Make sure you already have at least one, possibly more, nosebug that increases your speed.
+Set the evaluation time frame From the first nosebug and the To time to a realistic value where it could get 1000. You’ll find the good time for your noseboost with a bit of trial and error.
+
+
+General Condition Settings
+There's 2 Target Related Settings that span across multiple types of Targets
+
+
+   1. ⏲️ Custom Stop Time
+Bruteforce will only accept results that reach the target before the specified time.
+
+
+  
+
+
+
+Useful to prevent unwanted, slower results.
+
+
+Say you have a run that hits the bugfinish at 7.89 but doesn’t actually finish.
+You don’t manage to make the run finish yourself, so you want to use bruteforce.
+You set up the Finish Time bruteforce and it quickly finds a 9.12 (landing on the finish block and driving into the finish line).
+It then keeps improving the time until 8.64, optimizing the direct finish (means finishing regularly under the finish arc) line, but completely losing track of the bugfinish line.
+It will most likely never find the bugfinish line again by itself.
+
+
+By setting the Custom Stop Time to 8.00, it will now ignore any run that finishes with a time of 8.01 or higher, and accept any run that finishes with a time of 8.00 or lower.
+Now it won’t be able to find a direct finish and lose track of the bugfinish line.
+It might take a lot longer to find an acceptable result, but you’ll then be sure it’s a correct one!
+
+
+Keep in mind that this creates an All or Nothing type of bruteforcing, which is not optimal in general, but for cases like this it’s the only way to go, as it’s surely better than deflecting the focus of bruteforce on unwanted things.
+
+
+   2. 🏎️ Condition Speed
+Bruteforce will only accept results that have at least the specified speed in km/h.
+
+
+  
+
+  
+
+
+
+This Setting doesn’t have an UI button yet, so you have to type it in the console and hit enter.
+In this example I set the minimum speed to accept a run to 400 km/h.
+
+
+Much like the Custom Stop Time setting, it’s used to prevent unwanted results.
+
+
+This is useful mainly in 2 scenarios:
+
+
+   1. You want to reach a location in the track quicker, but can’t afford to sacrifice too much speed by doing so (e.g there’s a jump with a speedcheck right in front). In this case, use a trigger + speed condition.
+Another example of this is if you’re trying to redirect a noseboost towards a point (with Single Point bruteforce) and you want to make sure it doesn’t lose the speed gained by noseboosting. You can set the Condition Speed to 800-900 km/h.
+   2. Looking for sudden speed increases aka trying to get an Uber.
+There’s a couple ways to try getting ubers, depending on the situation.. One of them is using Pure Speed bruteforce with Condition Speed.
+If you have a good looking uber setup and you want to use bruteforce to make it actually uber, pure speed is a good idea because it will only look for the best speed it can find
+The problem is that without a Condition Speed, bruteforce would gradually get rid of the setup and the GS and try to continue straight instead.
+It would then keep improving the run following that line, which is not what we want.
+To avoid this problem, you can set the Condition Speed to a value that can be reached only by ubering.
+e.g. your setup has 400 km/h at the jump and hits the wall with 360 km/h. A good Condition speed would be 420 km/h, so that even if it tries to lose the GS it can’t reach 420 km/h and thus give a valid result unless it ubers.
+        
+Only the second scenario here creates an All or Nothing type of bruteforcing, but in some types of ubers it might still be the best play.
+
+
+More Optimization Targets (Plugins)
+TMInterface supports Plugins, scripts written in AngelScript programming language. You can write your own Plugins, or download those made by other members of the community and install them.
+They can be used to implement new functions to TMI, such as different Optimization Targets, different bruteforcing algorithms, info displays, or functions to control the game state.
+In this section I listed the most useful Optimization Target plugins, as well as one different bruteforcing algorithm.
+
+To install a plugin, simply download the corresponding .zip file and extract it in the C:\Users\%username%\Documents\TMInterface\Plugins folder.
+Plugin .zip files will contain either an .as (AngelScript) file or folders containing .as files.
+If the Plugin is correctly located in the folder, it will appear in this list:
+
+
+  
+
+
+
+I recommend keeping the “Reload on external changes” option ticked, so that they will automatically be reloaded into TMI if you change something in the files or replace them.
+
+
+If something is wrong with the location of the Plugin, it will not appear in the list or give an error.
+
+
+The Plugins that introduce new Optimization Targets will appear in the Optimization Target list, below the built in ones.
+
+
+  
+
+
+
+The ones that introduce new Bruteforcing controllers will appear here.
+
+
+  
+
+
+
+⚠️⚠️⚠️
+The next sections aren’t properly elaborated yet, I’ve only included the links to download the plugins and what they are useful for, I’m hoping to add tutorials on how to use them in the future. 
+⚠️⚠️⚠️
+
+
+⚡ Nosepos+
+https://github.com/Shweetz/TMInterfaceAngelScript
+
+
+Bruteforces for the rotation variables of the car, its most common use is to get nose positions to nosebug or noseboost, but it can be used in many different ways such as to get bugslide rotation or other specific rotations.
+You can also add a trigger and set a condition to accept only positions inside of it, and antitriggers to not accept anything inside of them.
+You can set the gear you want it to accept runs with, and you can set a requirement for the numbers of wheels that need to be touching the ground at the evaluation point. Usually only 1 wheel requirement is enough when looking for nose positions.
+
+
+You can also use the many conditions that the plugin offers in other creative ways, by setting the angle of acceptance to 360.
+This way it will accept any rotation, so it will completely stop being a rotation bruteforce you can use the next eval target along with the other conditions.
+
+
+🛑 Finetune Location
+https://sai-moen.github.io/TMInterface-AS-SaiMoen/distributions/bruteforce/finetune_location.html
+
+
+You can bruteforce for one variable (any position coordinate, speed, or any rotation variable) to try to get it as close as possible to the desired value.
+On top of that, you can put boundaries on any of the other variables, even many of them together, to make bruteforce only accept runs that meet these conditions.
+E.g. you can bruteforce for speed while making sure that the car doesn’t go over x = 500 and under y = 100.
+You can put boundaries on the rotation values to prevent turtle, prevent landing backwards, prevent landing with tilt, and much more.
+It takes a bit of practice to get used to working with it, but once you’re familiar with it you can basically make your own custom bruteforcing as adequate as possible to your scenario.
+🧭 Velocity Bruteforce
+https://discord.com/channels/847108820479770686/1139506819413331968
+
+
+It works like Pure Speed bruteforce, but instead of bruteforcing for speed altogether, it bruteforces only for speed along the axis (x y z going up or down) you select.
+Useful to avoid unwanted results from regular Pure Speed bruteforcing.
+
+
+🧮 Kim’s Bruteforce Controller
+https://github.com/koyaanis/tminterface-plugins/releases
+
+
+Kim’s bruteforce controller is very similar to Built In bruteforce, except you can control the settings of steering, accelerating and braking separately, and you have the option to Fill Brake and Accelerate Inputs as well, while in the built in you can only Fill Steering inputs
+Additionally, it has precise time both on Finish bruteforce and CheckPoint bruteforce, while Built in bruteforce only has it for Finish.
+This makes it by far the best way to bruteforce for CheckPoint Time.
+📐 Skycrafter’s Targets
+https://github.com/PainDeMie64/TMI-AngelScript/blob/main/SkycrafterBf.as
+
+
+This plugin bruteforces for the shortest distance between the car’s hitbox and Finish or CheckPoint hitbox, automatically detecting them from the track.
+The main use is to achieve hard bugfinishes or bugcps.
+
+
+📈 Saimoen’s Incremental Module
+https://sai-moen.github.io/TMInterface-AS-SaiMoen/distributions/controller/incremental.html
+
+
+This is a completely different bruteforcing algorithm, it is explained pretty well in the page linked above.
+Main uses are to optimize speed drifts, wallhug turns, and to simplify inputs to give any other kind of bruteforce an easier task.

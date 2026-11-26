@@ -1,0 +1,128 @@
+posted,author,file,said,inputs_to_s,cps,last_cp,vs_final_at_last_cp_s,same_path_as_final_until_s,final_cps_shared,end_kmh
+2025-03-07 17:50,mufasa,mufasa_2025-03-07_17-50-59.txt,here i did something,100.42,0,none,different order,0.12,0,0
+2025-03-07 19:53,mufasa,mufasa_2025-03-07_19-53-37.txt,"next ring, goofy ahh setup",100.91,0,none,different order,0.12,0,0
+2025-03-07 19:54,mufasa,mufasa_2025-03-07_19-54-38.txt,or a tiny nosebug,100.81,0,none,different order,0.12,0,0
+2025-04-08 21:24,Mike from stranger dings,Mike from stranger dings_2025-04-08_21-24-24.txt,,40.79,15,L2 end ring 2 40.93s @924,+0.00,39.28,13,831
+2025-04-08 21:32,Skycrafter,Skycrafter_2025-04-08_21-32-48.txt,look this,40.74,15,L2 end ring 2 40.92s @794,-0.01,39.28,13,861
+2025-04-08 22:32,Skycrafter,Skycrafter_2025-04-08_22-32-56_1.txt,,40.95,16,L2 multilap 42.76s @549,+0.58,39.28,13,764
+2025-04-08 22:32,Skycrafter,Skycrafter_2025-04-08_22-32-56_2.txt,,41.08,15,L2 end ring 2 40.99s @921,+0.06,39.72,14,873
+2025-04-10 19:53,mufasa,mufasa_2025-04-10_19-53-04.txt,hmm,40.81,15,L2 end ring 2 41.01s @466,+0.08,39.72,14,941
+2025-04-10 19:57,mufasa,mufasa_2025-04-10_19-57-26.txt,hmm2,40.9,15,L2 end ring 2 40.99s @938,+0.06,39.72,14,944
+2025-04-10 20:06,Skycrafter,Skycrafter_2025-04-10_20-06-12.txt,,42.28,16,L2 multilap 42.35s @702,+0.17,39.72,14,753
+2025-04-10 20:07,Skycrafter,Skycrafter_2025-04-10_20-07-34.txt,this one is a shit ton better for nosepos though,40.9,16,L2 multilap 42.44s @656,+0.26,39.70,14,941
+2025-04-10 20:21,mufasa,mufasa_2025-04-10_20-21-37.txt,hol up,41.0,15,L2 end ring 2 40.99s @936,+0.06,39.70,14,698
+2025-04-10 20:43,Skycrafter,Skycrafter_2025-04-10_20-43-52.txt,,40.93,16,L2 multilap 42.32s @588,+0.14,40.58,14,940
+2025-04-10 22:27,Mike from stranger dings,Mike from stranger dings_2025-04-10_22-27-11.txt,this is mine (already gets into multilap but late nosepos),42.2,16,L2 multilap 42.18s @956,+0.00,41.88,15,755
+2025-04-10 22:27,Mike from stranger dings,Mike from stranger dings_2025-04-10_22-27-51.txt,this is mufats (low bounce with potential of early nosepos),41.05,15,L2 end ring 2 40.93s @940,+0.00,40.58,14,704
+2025-04-10 22:52,Mike from stranger dings,Mike from stranger dings_2025-04-10_22-52-30_1.txt,these are my impups,42.96,16,L2 multilap 42.18s @963,+0.00,41.84,15,786
+2025-04-10 23:06,vogtek,vogtek_2025-04-10_23-06-58.txt,"aight, haven't done this part yet before, so quick question, this a good setup to continue",42.85,16,L2 multilap 42.18s @946,+0.00,42.18,16,999
+2025-04-10 23:12,vogtek,vogtek_2025-04-10_23-12-19.txt,"sorry for input spam, but then something like this should be fine for next section or does",42.67,16,L2 multilap 42.18s @950,+0.00,42.30,16,980
+2025-04-10 23:24,Skycrafter,Skycrafter_2025-04-10_23-24-32_2.txt,,42.68,16,L2 multilap 42.18s @950,+0.00,42.24,16,982
+2025-04-10 23:27,Skycrafter,Skycrafter_2025-04-10_23-27-20_2.txt,,43.34,16,L2 multilap 42.18s @950,+0.00,42.24,16,728
+2025-04-10 23:40,vogtek,vogtek_2025-04-10_23-40-23.txt,"this might have some potential then, I really have to go sleep now though",43.6,16,L2 multilap 42.18s @950,+0.00,42.52,16,763
+2025-04-11 00:47,igntuL,igntuL_2025-04-11_00-47-40.txt,i got this but its not there yet,45.18,16,L2 multilap 42.18s @950,+0.00,42.52,16,803
+2025-04-11 00:58,mufasa,mufasa_2025-04-11_00-58-28.txt,,43.21,16,L2 multilap 42.18s @950,+0.00,42.52,16,944
+2025-04-11 01:02,igntuL,igntuL_2025-04-11_01-02-49.txt,i fixed mine,44.84,16,L2 multilap 42.18s @950,+0.00,42.54,16,823
+2025-04-11 01:42,mufasa,mufasa_2025-04-11_01-42-37.txt,ok bedge,43.3,16,L2 multilap 42.18s @950,+0.00,42.66,16,873
+2025-04-11 04:56,charlie,charlie_2025-04-11_04-56-37.txt,anyway heres a nosebug,46.8,16,L2 multilap 42.18s @950,+0.00,42.66,16,103
+2025-04-11 09:29,mufasa,mufasa_2025-04-11_09-29-28.txt,keeps 885 at biunc,45.93,16,L2 multilap 42.18s @950,+0.00,43.32,16,210
+2025-04-11 10:08,vogtek,vogtek_2025-04-11_10-08-13.txt,its not that ideal thoug,45.31,16,L2 multilap 42.18s @950,+0.00,45.06,16,967
+2025-04-11 10:09,charlie,charlie_2025-04-11_10-09-59.txt,,45.39,16,L2 multilap 42.18s @950,+0.00,45.28,16,998
+2025-04-11 10:12,charlie,charlie_2025-04-11_10-12-33.txt,,45.29,17,L3 platform CP 45.39s @805,-0.02,45.28,16,843
+2025-04-11 10:14,vogtek,vogtek_2025-04-11_10-14-40.txt,keeps (I think) nosepos through cp,45.8,17,L3 platform CP 45.39s @964,-0.02,45.28,16,860
+2025-04-11 10:19,charlie,charlie_2025-04-11_10-19-19.txt,,46.65,20,L3 ring C (x464) 46.72s @909,-0.04,45.28,16,912
+2025-04-11 10:25,mufasa,mufasa_2025-04-11_10-25-12.txt,a useless gs,46.5,20,L3 ring C (x464) 46.72s @858,-0.04,45.28,16,942
+2025-04-11 10:55,mufasa,mufasa_2025-04-11_10-55-31.txt,touch,47.8,20,L3 ring C (x464) 46.72s @931,-0.04,45.28,16,905
+2025-04-11 11:49,charlie,charlie_2025-04-11_11-49-56.txt,got a nosebug the wrong way xd,46.73,20,L3 ring C (x464) 46.72s @1000,-0.04,45.28,16,936
+2025-04-11 12:02,charlie,charlie_2025-04-11_12-02-47.txt,"`this gets two nosebugs, one left and then one slightly right",46.72,20,L3 ring C (x464) 46.72s @989,-0.04,45.28,16,999
+2025-04-11 12:05,charlie,charlie_2025-04-11_12-05-26.txt,,46.73,20,L3 ring C (x464) 46.72s @994,-0.04,45.28,16,1251
+2025-04-11 12:06,Skycrafter,Skycrafter_2025-04-11_12-06-29.txt,check this out,45.57,20,L3 ring C (x464) 46.72s @609,-0.04,45.28,16,999
+2025-04-11 13:08,mufasa,mufasa_2025-04-11_13-08-51.txt,nosespin could work,45.77,20,L3 ring C (x464) 46.74s @931,-0.02,45.30,16,967
+2025-04-11 21:06,charlie,charlie_2025-04-11_21-06-19.txt,,46.74,20,L3 ring C (x464) 46.72s @994,-0.04,45.28,16,1251
+2025-04-11 21:25,Skycrafter,Skycrafter_2025-04-11_21-25-08.txt,,46.14,20,L3 ring C (x464) 46.74s @926,-0.02,45.40,16,944
+2025-04-11 21:27,mufasa,mufasa_2025-04-11_21-27-31.txt,,46.66,20,L3 ring C (x464) 46.74s @689,-0.02,45.40,16,933
+2025-04-11 21:31,Mike from stranger dings,Mike from stranger dings_2025-04-11_21-31-24.txt,,46.8,20,L3 ring C (x464) 46.74s @997,-0.02,45.40,16,980
+2025-04-11 21:31,charlie,charlie_2025-04-11_21-31-40.txt,,46.62,20,L3 ring C (x464) 46.75s @994,-0.01,45.40,16,873
+2025-04-11 21:40,mufasa,mufasa_2025-04-11_21-40-00.txt,,48.03,20,L3 ring C (x464) 46.74s @997,-0.02,45.40,16,968
+2025-04-11 21:44,charlie,charlie_2025-04-11_21-44-38.txt,can someone compare to what you have rn so i can confirm this is slower,49.37,20,L3 ring C (x464) 46.75s @994,-0.01,45.40,16,982
+2025-04-11 21:47,Mike from stranger dings,Mike from stranger dings_2025-04-11_21-47-10.txt,,46.8,20,L3 ring C (x464) 46.74s @999,-0.02,45.40,16,622
+2025-04-11 21:47,mufasa,mufasa_2025-04-11_21-47-02.txt,here,49.13,20,L3 ring C (x464) 46.74s @997,-0.02,45.40,16,998
+2025-04-11 21:50,charlie,charlie_2025-04-11_21-50-28.txt,,49.13,20,L3 ring C (x464) 46.74s @993,-0.02,45.40,16,971
+2025-04-11 22:00,Skycrafter,Skycrafter_2025-04-11_22-00-16.txt,too much right,46.76,20,L3 ring C (x464) 46.74s @998,-0.02,45.40,16,924
+2025-04-11 22:33,charlie,charlie_2025-04-11_22-33-27.txt,"gtg now, but this is the closest i could get to the bugfin, 0.48m away",48.87,20,L3 ring C (x464) 46.74s @993,-0.02,45.40,16,967
+2025-04-11 22:43,mufasa,mufasa_2025-04-11_22-43-22.txt,,46.82,20,L3 ring C (x464) 46.74s @924,-0.02,45.40,16,923
+2025-04-11 22:50,Skycrafter,Skycrafter_2025-04-11_22-50-07.txt,,46.77,20,L3 ring C (x464) 46.74s @1198,-0.02,45.44,17,927
+2025-04-11 23:13,Skycrafter,Skycrafter_2025-04-11_23-13-53.txt,eh,46.75,20,L3 ring C (x464) 46.74s @999,-0.02,45.44,17,927
+2025-04-12 00:16,Skycrafter,Skycrafter_2025-04-12_00-16-52.txt,,46.76,20,L3 ring C (x464) 46.74s @1200,-0.02,45.44,17,927
+2025-04-12 00:17,Skycrafter,Skycrafter_2025-04-12_00-17-50.txt,GS to cp,46.78,20,L3 ring C (x464) 46.76s @1000,+0.00,45.56,17,919
+2025-04-12 06:32,charlie,charlie_2025-04-12_06-32-36.txt,,46.76,20,L3 ring C (x464) 46.74s @996,-0.02,45.44,17,927
+2025-04-12 10:41,Skycrafter,Skycrafter_2025-04-12_10-41-14_2.txt,,46.84,20,L3 ring C (x464) 46.75s @1000,-0.01,45.48,17,999
+2025-04-12 10:47,igntuL,igntuL_2025-04-12_10-47-41.txt,,51.7,21,L3 road CP 48.72s @139,+0.02,45.56,17,30
+2025-04-12 11:19,Skycrafter,Skycrafter_2025-04-12_11-19-59.txt,look at this,48.66,20,L3 ring C (x464) 46.76s @1000,+0.00,45.56,17,970
+2025-04-12 11:19,igntuL,igntuL_2025-04-12_11-19-29.txt,better angle,50.92,20,L3 ring C (x464) 46.76s @1000,+0.00,45.56,17,79
+2025-04-12 12:32,igntuL,igntuL_2025-04-12_12-32-52_1.txt,both of them reach 1000 at 48.82,49.09,21,L3 road CP 48.70s @636,+0.00,48.68,20,800
+2025-04-12 12:32,igntuL,igntuL_2025-04-12_12-32-52_2.txt,both of them reach 1000 at 48.82,49.09,21,L3 road CP 48.70s @636,+0.00,48.70,21,55
+2025-04-12 13:46,mufasa,mufasa_2025-04-12_13-46-18.txt,,48.92,21,L3 road CP 48.70s @635,+0.00,48.68,20,990
+2025-04-12 13:50,mufasa,mufasa_2025-04-12_13-50-31.txt,this is better i think,48.98,21,L3 road CP 48.70s @635,+0.00,48.68,20,989
+2025-04-12 13:51,igntuL,igntuL_2025-04-12_13-51-17.txt,giga low,48.92,21,L3 road CP 48.70s @635,+0.00,48.68,20,990
+2025-04-12 13:55,vogtek,vogtek_2025-04-12_13-55-21.txt,actual nosepos but it is slower than igntuls by quite a bit,51.72,21,L3 road CP 48.70s @636,+0.00,48.68,20,808
+2025-04-12 13:58,mufasa,mufasa_2025-04-12_13-58-48.txt,slightly different setup (edited),48.96,21,L3 road CP 48.70s @635,+0.00,48.68,20,991
+2025-04-12 14:00,igntuL,igntuL_2025-04-12_14-00-28.txt,ok i kept more speed and still touch grass at 50 mid,48.92,21,L3 road CP 48.70s @635,+0.00,48.68,20,997
+2025-04-12 14:05,Mike from stranger dings,Mike from stranger dings_2025-04-12_14-05-57.txt,,49.11,21,L3 road CP 48.70s @635,+0.00,48.68,20,897
+2025-04-12 14:10,Mike from stranger dings,Mike from stranger dings_2025-04-12_14-10-32.txt,,53.56,21,L3 road CP 48.70s @635,+0.00,48.68,20,319
+2025-04-12 14:13,vogtek,vogtek_2025-04-12_14-13-15.txt,heres a nosepos with the bounce,50.32,21,L3 road CP 48.70s @635,+0.00,48.68,20,950
+2025-04-12 14:15,Mike from stranger dings,Mike from stranger dings_2025-04-12_14-15-57.txt,just dumping this (no turbine bounce),49.11,21,L3 road CP 48.70s @635,+0.00,48.68,20,888
+2025-04-12 14:26,igntuL,igntuL_2025-04-12_14-26-50.txt,50.31 nosepos no bounce,54.73,21,L3 road CP 48.70s @635,+0.00,48.68,20,115
+2025-04-12 14:30,vogtek,vogtek_2025-04-12_14-30-50.txt,I feel its safe to say this is faster,52.13,21,L3 road CP 48.70s @635,+0.00,48.68,20,949
+2025-04-12 15:34,vogtek,vogtek_2025-04-12_15-34-50.txt,"not really a lot of progress here then but, I gtg do some stuff for school now",51.7,21,L3 road CP 48.70s @635,+0.00,48.68,20,929
+2025-04-12 23:42,mufasa,mufasa_2025-04-12_23-42-41.txt,idk,51.86,21,L3 road CP 48.70s @635,+0.00,48.68,20,907
+2025-04-13 00:44,charlie,charlie_2025-04-13_00-44-46.txt,@Mike from stranger dings it did it again,53.3,21,L3 road CP 48.70s @635,+0.00,48.68,20,970
+2025-04-13 01:10,Skycrafter,Skycrafter_2025-04-13_01-10-39.txt,I believe this has insane potential,49.16,21,L3 road CP 48.70s @629,+0.00,48.82,21,915
+2025-04-13 09:01,Skycrafter,Skycrafter_2025-04-13_09-01-23.txt,LMAO,49.16,21,L3 road CP 48.70s @635,+0.00,48.68,20,963
+2025-04-13 09:33,Skycrafter,Skycrafter_2025-04-13_09-33-49.txt,,51.66,21,L3 road CP 48.70s @635,+0.00,48.68,20,834
+2025-04-13 09:58,Skycrafter,Skycrafter_2025-04-13_09-58-51.txt,here are inputs that go into cp btw,51.67,21,L3 road CP 48.70s @635,+0.00,48.68,20,834
+2025-04-13 10:55,Skycrafter,Skycrafter_2025-04-13_10-55-21.txt,this could also be worth a shot,50.62,21,L3 road CP 48.70s @630,+0.00,48.82,21,956
+2025-04-13 11:30,mufasa,mufasa_2025-04-13_11-30-26.txt,,51.81,21,L3 road CP 48.70s @630,+0.00,48.82,21,982
+2025-04-13 16:40,Mike from stranger dings,Mike from stranger dings_2025-04-13_16-40-42.txt,,51.7,22,L3 end ring 1 52.81s @695,-0.03,48.68,20,966
+2025-04-13 16:46,Mike from stranger dings,Mike from stranger dings_2025-04-13_16-46-14.txt,idk random rta stuff,52.68,21,L3 road CP 48.70s @635,+0.00,48.68,20,999
+2025-04-13 17:54,Skycrafter,Skycrafter_2025-04-13_17-54-07_1.txt,why the fuck do these inputs give different results?? the only difference is the air brake,51.57,21,L3 road CP 48.70s @635,+0.00,48.68,20,831
+2025-04-13 17:54,Skycrafter,Skycrafter_2025-04-13_17-54-07_2.txt,why the fuck do these inputs give different results?? the only difference is the air brake,51.57,21,L3 road CP 48.70s @635,+0.00,48.68,20,841
+2025-04-13 18:14,Skycrafter,Skycrafter_2025-04-13_18-14-06.txt,way earlier nosepos:,50.97,21,L3 road CP 48.70s @635,+0.00,48.68,20,842
+2025-04-13 20:40,Mike from stranger dings,Mike from stranger dings_2025-04-13_20-40-57.txt,^last impops from me,53.1,21,L3 road CP 48.70s @635,+0.00,48.68,20,111
+2025-04-13 20:41,Mike from stranger dings,Mike from stranger dings_2025-04-13_20-41-27.txt,,53.1,21,L3 road CP 48.70s @635,+0.00,48.68,20,757
+2025-04-13 23:20,Skycrafter,Skycrafter_2025-04-13_23-20-33.txt,different tomfoolery,52.07,21,L3 road CP 48.70s @635,+0.00,48.68,20,953
+2025-04-14 00:30,Skycrafter,Skycrafter_2025-04-14_00-30-28_2.txt,"Hmm""",49.01,21,L3 road CP 48.70s @635,+0.00,48.68,20,998
+2025-04-14 00:35,Skycrafter,Skycrafter_2025-04-14_00-35-02_2.txt,real map this time,52.66,21,L3 road CP 48.70s @635,+0.00,48.68,20,828
+2025-04-14 02:20,Skycrafter,Skycrafter_2025-04-14_02-20-10_1.txt,?,51.81,21,L3 road CP 48.70s @630,+0.00,48.82,21,898
+2025-04-15 02:15,Skycrafter,Skycrafter_2025-04-15_02-15-51.txt,fucking good result from jsap inputs and my noseboost,50.64,21,L3 road CP 48.70s @630,+0.00,50.38,21,992
+2025-04-15 11:02,Mike from stranger dings,Mike from stranger dings_2025-04-15_11-02-09.txt,,52.75,21,L3 road CP 48.70s @630,+0.00,50.38,21,956
+2025-04-15 11:24,Skycrafter,Skycrafter_2025-04-15_11-24-51.txt,slowo gs if we get desperate,52.46,21,L3 road CP 48.70s @630,+0.00,51.62,21,953
+2025-04-15 13:20,mufasa,mufasa_2025-04-15_13-20-59.txt,decent nosepos,53.21,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,775
+2025-04-15 13:40,Mike from stranger dings,Mike from stranger dings_2025-04-15_13-40-50.txt,,54.68,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,733
+2025-04-15 13:43,Mike from stranger dings,Mike from stranger dings_2025-04-15_13-43-24.txt,,54.87,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,872
+2025-04-15 13:53,Mike from stranger dings,Mike from stranger dings_2025-04-15_13-53-40.txt,,54.87,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,912
+2025-04-15 14:11,Mike from stranger dings,Mike from stranger dings_2025-04-15_14-11-18.txt,,54.68,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,249
+2025-04-15 14:12,Mike from stranger dings,Mike from stranger dings_2025-04-15_14-12-58.txt,,54.7,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,941
+2025-04-15 14:13,mufasa,mufasa_2025-04-15_14-13-13.txt,idk compare with yours,53.98,22,L3 end ring 1 52.83s @779,-0.01,52.14,21,947
+2025-04-15 14:17,mufasa,mufasa_2025-04-15_14-17-48.txt,right,53.91,23,L3 end ring 2 54.23s @906,-0.02,52.14,21,981
+2025-04-15 15:03,Mike from stranger dings,Mike from stranger dings_2025-04-15_15-03-53.txt,,67.7,28,L4 platform CP 68.69s @509,different order,52.14,21,528
+2025-04-15 15:09,mufasa,mufasa_2025-04-15_15-09-01.txt,nosepos maybe,55.08,24,L3 multilap 57.28s @24,+1.81,52.14,21,586
+2025-04-15 15:13,Mike from stranger dings,Mike from stranger dings_2025-04-15_15-13-19.txt,,55.9,23,L3 end ring 2 54.26s @658,+0.01,52.14,21,322
+2025-04-15 15:32,mufasa,mufasa_2025-04-15_15-32-59.txt,pretty fast if nosepos,54.48,24,L3 multilap 56.06s @425,+0.59,52.14,21,698
+2025-04-15 16:15,mufasa,mufasa_2025-04-15_16-15-55.txt,710 speed but idk how nosepos,54.55,24,L3 multilap 55.72s @693,+0.25,52.14,21,716
+2025-04-15 16:31,Skycrafter,Skycrafter_2025-04-15_16-31-03.txt,55.6 with 1k at 55.06 (edited),55.05,24,L3 multilap 55.86s @8,+0.39,52.14,21,596
+2025-04-15 18:07,Mike from stranger dings,Mike from stranger dings_2025-04-15_18-07-01.txt,,55.71,24,L3 multilap 55.61s @970,+0.14,52.14,21,967
+2025-04-15 19:45,mufasa,mufasa_2025-04-15_19-45-23.txt,"good bounce, no nosepos (again, again)",54.68,23,L3 end ring 2 54.25s @768,+0.00,54.24,22,728
+2025-04-15 20:59,Skycrafter,Skycrafter_2025-04-15_20-59-48.txt,48 multilap with easy nb pos,54.96,24,L3 multilap 55.48s @949,+0.01,54.76,23,995
+2025-04-15 21:37,mufasa,mufasa_2025-04-15_21-37-45.txt,.47,55.41,24,L3 multilap 55.47s @980,+0.00,55.00,23,982
+2025-04-15 21:47,mufasa,mufasa_2025-04-15_21-47-14.txt,a slightly better .47,55.47,24,L3 multilap 55.47s @980,+0.00,identical,24,982
+2025-04-15 22:29,charlie,charlie_2025-04-15_22-29-55.txt,,57.7,24,L3 multilap 55.48s @852,+0.01,54.80,23,141
+2025-04-15 23:44,Skycrafter,Skycrafter_2025-04-15_23-44-33.txt,,55.56,24,L3 multilap 55.49s @812,+0.02,54.76,23,812
+2025-04-16 00:06,mufasa,mufasa_2025-04-16_00-06-58.txt,,55.9,24,L3 multilap 55.48s @852,+0.01,54.80,23,989
+2025-04-16 11:08,Skycrafter,Skycrafter_2025-04-16_11-08-40.txt,i think we should be able to get this to do what we want,55.74,24,L3 multilap 55.49s @866,+0.02,54.76,23,246
+2025-04-16 11:26,Skycrafter,Skycrafter_2025-04-16_11-26-06.txt,tsak nosebug on wall,55.63,24,L3 multilap 55.49s @866,+0.02,54.76,23,972
+2025-05-15 17:22,mufasa,mufasa_2025-05-15_17-22-07.txt,right facing nosepos after multilap which could be nice because all the other laps start w,55.93,25,L4 end ring 2 57.38s @789,different order,54.78,23,973
+2025-05-15 19:00,mufasa,mufasa_2025-05-15_19-00-02.txt,noseplug,55.91,24,L3 multilap 55.48s @884,+0.01,54.78,23,998
+2025-05-16 09:00,mufasa,mufasa_2025-05-16_09-00-20.txt,good noseplug,58.73,24,L3 multilap 55.48s @857,+0.01,54.78,23,872
+2025-05-16 09:19,mufasa,mufasa_2025-05-16_09-19-59.txt,"grinBusiness""",56.44,24,L3 multilap 55.48s @857,+0.01,54.78,23,953
+2025-05-16 12:18,Mike from stranger dings,Mike from stranger dings_2025-05-16_12-18-37_2.txt,tweaked the nosebug a bit to be more right. Could be better for the bounce but idk,56.52,24,L3 multilap 55.48s @857,+0.01,54.78,23,239

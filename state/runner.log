@@ -1,0 +1,2839 @@
+=== runner started 2026-11-11 00:28 with: --until 05:30
+[00:28] librarian L1111-002806 (15 min)
+  ok, 5-hour usage 0.04 -> 0.07
+  sessions so far: {'e05-lap2': 0}
+[00:29] worker W1111-002937 (45 min)
+  ok, 5-hour usage 0.07 -> 0.23
+[01:02] judge J1111-010212 (10 min)
+  ok, 5-hour usage 0.23 -> 0.24
+  sessions so far: {'e05-lap2': 1}
+[01:03] worker W1111-010307 (45 min)
+  ok, 5-hour usage 0.25 -> 0.32
+  sessions so far: {'e05-lap2': 2}
+[01:35] worker W1111-013517 (45 min)
+  ok, 5-hour usage 0.32 -> 0.47
+  sessions so far: {'e05-lap2': 3}
+[02:08] worker W1111-020815 (45 min)
+  ok, 5-hour usage 0.47 -> 0.58
+  sessions so far: {'e05-lap2': 4}
+[02:38] worker W1111-023859 (45 min)
+  ok, 5-hour usage 0.58 -> 0.63
+  sessions so far: {'e05-lap2': 5}
+[03:12] worker W1111-031228 (45 min)
+  ok, 5-hour usage 0.64 -> 0.70
+  sessions so far: {'e05-lap2': 6}
+[03:39] worker W1111-033936 (45 min)
+  ok, 5-hour usage 0.71 -> 0.05
+  sessions so far: {'e05-lap2': 7}
+[04:05] worker W1111-040542 (45 min)
+  ok, 5-hour usage 0.06 -> 0.12
+  sessions so far: {'e05-lap2': 8}
+[04:31] worker W1111-043113 (45 min)
+  ok, 5-hour usage 0.12 -> 0.19
+[05:05] judge J1111-050516 (10 min)
+  ok, 5-hour usage 0.19 -> 0.21
+
+=== runner started 2026-11-11 15:57 with: --until 20:00
+Committed uncommitted work left by an interrupted run.
+[15:57] librarian L1111-155722 (15 min)
+  ok, 5-hour usage 0.00 -> 0.04
+  sessions so far: {'e05-lap2': 9}
+[15:58] worker W1111-155850 (45 min)
+  error: You've hit your 5-hour limit · resets 8:50pm (Europe/London), 5-hour usage 0.04 -> 1.00
+[16:36] judge J1111-163630 (10 min)
+  error: You've hit your 5-hour limit · resets 8:50pm (Europe/London), 5-hour usage 1.00 -> 1.00
+  5-hour usage is 1.00; the next worker + judge needs about 0.16.
+Not enough 5-hour usage for another session; it resets at 20:50, too late for --until. Stopping.
+
+=== runner started 2026-11-11 23:51 with: --until 05:30
+Committed uncommitted work left by an interrupted run.
+  sessions so far: {'e05-lap2': 9}
+[23:51] worker W1111-235140 (45 min)
+  ok, 5-hour usage 0.15 -> 0.22
+[00:27] judge J1112-002711 (10 min)
+  ok, 5-hour usage 0.22 -> 0.23
+  sessions so far: {'e05-lap2': 10}
+[00:28] worker W1112-002825 (45 min)
+  ok, 5-hour usage 0.24 -> 0.29
+[01:03] judge J1112-010359 (10 min)
+  ok, 5-hour usage 0.29 -> 0.31
+  sessions so far: {'e05-lap2': 11}
+[01:05] worker W1112-010529 (45 min)
+  ok, 5-hour usage 0.31 -> 0.37
+[01:40] judge J1112-014038 (10 min)
+  ok, 5-hour usage 0.37 -> 0.39
+  sessions so far: {'e05-lap2': 12}
+[01:42] worker W1112-014202 (45 min)
+  ok, 5-hour usage 0.39 -> 0.02
+[02:18] judge J1112-021812 (10 min)
+  ok, 5-hour usage 0.02 -> 0.03
+  sessions so far: {'e05-lap2': 13}
+[02:19] worker W1112-021911 (45 min)
+  ok, 5-hour usage 0.03 -> 0.10
+[02:55] judge J1112-025528 (10 min)
+  ok, 5-hour usage 0.10 -> 0.12
+  sessions so far: {'e05-lap2': 14}
+[02:56] worker W1112-025641 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.20
+[03:33] judge J1112-033329 (10 min)
+  ok, 5-hour usage 0.20 -> 0.21
+  sessions so far: {'e05-lap2': 15}
+[03:34] worker W1112-033433 (45 min)
+  ok, 5-hour usage 0.22 -> 0.27
+[04:11] judge J1112-041135 (10 min)
+  ok, 5-hour usage 0.28 -> 0.29
+  sessions so far: {'e05-lap2': 16}
+[04:12] worker W1112-041248 (45 min)
+  ok, 5-hour usage 0.29 -> 0.36
+[04:48] judge J1112-044847 (10 min)
+  ok, 5-hour usage 0.36 -> 0.38
+
+=== runner started 2026-11-12 09:37 with: --until 17:30
+Committed uncommitted work left by an interrupted run.
+[09:37] librarian L1112-093746 (15 min)
+  ok, 5-hour usage 0.08 -> 0.12
+  sessions so far: {'e05-lap2': 17}
+[09:39] worker W1112-093917 (45 min)
+  ok, 5-hour usage 0.12 -> 0.19
+[10:14] judge J1112-101437 (10 min)
+  ok, 5-hour usage 0.19 -> 0.21
+  sessions so far: {'e05-lap2': 18}
+[10:15] worker W1112-101549 (45 min)
+  ok, 5-hour usage 0.21 -> 0.28
+[10:51] judge J1112-105143 (10 min)
+  ok, 5-hour usage 0.28 -> 0.29
+  sessions so far: {'e05-lap2': 19}
+[10:52] worker W1112-105236 (45 min)
+  ok, 5-hour usage 0.29 -> 0.35
+[11:28] judge J1112-112801 (10 min)
+  ok, 5-hour usage 0.36 -> 0.37
+  sessions so far: {'e05-lap2': 20}
+[11:29] worker W1112-112908 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.43
+[12:05] judge J1112-120513 (10 min)
+  ok, 5-hour usage 0.43 -> 0.45
+  sessions so far: {'e05-lap2': 21}
+[12:06] worker W1112-120605 (45 min)
+  ok, 5-hour usage 0.45 -> 0.50
+[12:41] judge J1112-124136 (10 min)
+  ok, 5-hour usage 0.51 -> 0.52
+  sessions so far: {'e05-lap2': 22}
+[12:42] worker W1112-124224 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.52 -> 0.59
+[13:18] judge J1112-131809 (10 min)
+  ok, 5-hour usage 0.59 -> 0.61
+  sessions so far: {'e05-lap2': 23}
+[13:19] worker W1112-131901 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.61 -> 0.03
+[13:55] judge J1112-135527 (10 min)
+  ok, 5-hour usage 0.03 -> 0.05
+  sessions so far: {'e05-lap2': 24}
+[13:56] worker W1112-135642 (45 min)
+  ok, 5-hour usage 0.06 -> 0.17
+[14:33] judge J1112-143312 (10 min)
+  ok, 5-hour usage 0.17 -> 0.20
+[14:34] librarian L1112-143402 (15 min)
+  ok, 5-hour usage 0.20 -> 0.23
+  sessions so far: {'e05-lap2': 25}
+[14:35] worker W1112-143516 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.23 -> 0.31
+[15:12] judge J1112-151234 (10 min)
+  ok, 5-hour usage 0.31 -> 0.34
+  sessions so far: {'e05-lap2': 26}
+[15:13] worker W1112-151345 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.34 -> 0.43
+[15:50] judge J1112-155042 (10 min)
+  ok, 5-hour usage 0.43 -> 0.45
+  sessions so far: {'e05-lap2': 27}
+[15:51] worker W1112-155132 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.45 -> 0.54
+[16:27] judge J1112-162756 (10 min)
+  ok, 5-hour usage 0.54 -> 0.57
+  sessions so far: {'e05-lap2': 28}
+[16:28] worker W1112-162857 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.57 -> 0.66
+[17:05] judge J1112-170513 (10 min)
+  ok, 5-hour usage 0.66 -> 0.68
+
+=== runner started 2026-11-12 23:33 with: --until 09:30
+Committed uncommitted work left by an interrupted run.
+  sessions so far: {'e05-lap2': 29}
+[23:33] worker W1112-233307 (45 min)
+  ok, 5-hour usage 0.00 -> 0.08
+[00:09] judge J1113-000911 (10 min)
+  ok, 5-hour usage 0.08 -> 0.09
+  sessions so far: {'e05-lap2': 30}
+[00:10] worker W1113-001013 (45 min)
+  ok, 5-hour usage 0.10 -> 0.16
+[00:46] judge J1113-004624 (10 min)
+  ok, 5-hour usage 0.16 -> 0.18
+  sessions so far: {'e05-lap2': 31}
+[00:47] worker W1113-004719 (45 min)
+  ok, 5-hour usage 0.18 -> 0.25
+[01:22] judge J1113-012245 (10 min)
+  ok, 5-hour usage 0.25 -> 0.26
+  sessions so far: {'e05-lap2': 32}
+[01:23] worker W1113-012332 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.27 -> 0.33
+[02:00] judge J1113-020059 (10 min)
+  ok, 5-hour usage 0.34 -> 0.35
+[02:01] librarian L1113-020154 (15 min)
+  ok, 5-hour usage 0.35 -> 0.39
+  sessions so far: {'e05-lap2': 33}
+[02:04] worker W1113-020431 (45 min)
+  ok, 5-hour usage 0.39 -> 0.47
+[02:40] judge J1113-024019 (10 min)
+  ok, 5-hour usage 0.47 -> 0.48
+  sessions so far: {'e05-lap2': 34}
+[02:41] worker W1113-024115 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.48 -> 0.54
+[03:17] judge J1113-031729 (10 min)
+  ok, 5-hour usage 0.54 -> 0.55
+  sessions so far: {'e05-lap2': 35}
+[03:18] worker W1113-031822 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.55 -> 0.64
+[03:55] judge J1113-035518 (10 min)
+  ok, 5-hour usage 0.64 -> 0.66
+  sessions so far: {'e05-lap2': 36}
+[03:56] worker W1113-035612 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.66 -> 0.01
+[04:33] judge J1113-043327 (10 min)
+  ok, 5-hour usage 0.01 -> 0.03
+  sessions so far: {'e05-lap2': 37}
+[04:34] worker W1113-043440 (45 min)
+  ok, 5-hour usage 0.03 -> 0.13
+[05:10] judge J1113-051044 (10 min)
+  ok, 5-hour usage 0.13 -> 0.14
+  sessions so far: {'e05-lap2': 38}
+[05:17] worker W1113-051737 (45 min)
+  ok, 5-hour usage 0.15 -> 0.22
+[05:53] judge J1113-055333 (10 min)
+  ok, 5-hour usage 0.22 -> 0.24
+  sessions so far: {'e05-lap2': 39}
+[05:55] worker W1113-055524 (45 min)
+  ok, 5-hour usage 0.24 -> 0.30
+[06:31] judge J1113-063137 (10 min)
+  ok, 5-hour usage 0.30 -> 0.32
+  sessions so far: {'e05-lap2': 40}
+[06:32] worker W1113-063236 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.32 -> 0.40
+[07:08] judge J1113-070848 (10 min)
+  ok, 5-hour usage 0.40 -> 0.41
+[07:09] librarian L1113-070934 (15 min)
+  ok, 5-hour usage 0.41 -> 0.44
+  sessions so far: {'e05-lap2': 41}
+[07:11] worker W1113-071104 (45 min)
+  ok, 5-hour usage 0.45 -> 0.54
+[07:47] judge J1113-074736 (10 min)
+  ok, 5-hour usage 0.54 -> 0.55
+  sessions so far: {'e05-lap2': 42}
+[07:48] worker W1113-074834 (45 min)
+  stopped with 14 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.56 -> 0.62
+[08:25] judge J1113-082535 (10 min)
+  ok, 5-hour usage 0.62 -> 0.63
+  sessions so far: {'e05-lap2': 43}
+[08:26] worker W1113-082620 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.63 -> 0.71
+[09:01] judge J1113-090147 (10 min)
+  ok, 5-hour usage 0.71 -> 0.73
+
+=== runner started 2026-11-13 14:49 with: --hours 70
+  starting no session that would end after 2026-11-16 12:49
+Committed uncommitted work left by an interrupted run.
+  sessions so far: {'e05-lap2': 44}
+[14:49] worker W1113-144907 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.11
+[15:25] judge J1113-152502 (10 min)
+  ok, 5-hour usage 0.11 -> 0.13
+  sessions so far: {'e05-lap2': 45}
+[15:25] worker W1113-152544 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.14 -> 0.23
+[16:01] judge J1113-160142 (10 min)
+  ok, 5-hour usage 0.23 -> 0.25
+  sessions so far: {'e05-lap2': 46}
+[16:02] worker W1113-160224 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.25 -> 0.34
+[16:38] judge J1113-163803 (10 min)
+  ok, 5-hour usage 0.35 -> 0.37
+  sessions so far: {'e05-lap2': 47}
+[16:38] worker W1113-163851 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.47
+[17:13] judge J1113-171359 (10 min)
+  ok, 5-hour usage 0.48 -> 0.49
+  sessions so far: {'e05-lap2': 48}
+[17:14] worker W1113-171448 (45 min)
+  stopped with 15 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.50 -> 0.61
+[17:51] judge J1113-175128 (10 min)
+  ok, 5-hour usage 0.61 -> 0.63
+[17:52] librarian L1113-175238 (15 min)
+  ok, 5-hour usage 0.63 -> 0.70
+  sessions so far: {'e05-lap2': 49}
+[17:54] worker W1113-175446 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.70 -> 0.82
+[18:30] judge J1113-183045 (10 min)
+  ok, 5-hour usage 0.83 -> 0.85
+  5-hour usage is 0.85; the next worker + judge needs about 0.17.
+Not enough 5-hour usage for another session; waiting for the reset until 19:42.
+  sessions so far: {'e05-lap2': 50}
+[19:42] worker W1113-194200 (45 min)
+  ok, 5-hour usage 0.00 -> 0.08
+[20:17] judge J1113-201708 (10 min)
+  ok, 5-hour usage 0.08 -> 0.09
+  sessions so far: {'e05-lap2': 51}
+[20:18] worker W1113-201805 (45 min)
+  ok, 5-hour usage 0.10 -> 0.16
+[20:53] judge J1113-205311 (10 min)
+  ok, 5-hour usage 0.17 -> 0.18
+  sessions so far: {'e05-lap2': 52}
+[20:54] worker W1113-205401 (45 min)
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.18 -> 0.25
+[21:30] judge J1113-213024 (10 min)
+  ok, 5-hour usage 0.25 -> 0.27
+  sessions so far: {'e05-lap2': 53}
+[21:31] worker W1113-213104 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.27 -> 0.34
+[22:06] judge J1113-220642 (10 min)
+  ok, 5-hour usage 0.34 -> 0.36
+  sessions so far: {'e05-lap2': 54}
+[22:07] worker W1113-220720 (45 min)
+  ok, 5-hour usage 0.36 -> 0.43
+[22:44] judge J1113-224404 (10 min)
+  ok, 5-hour usage 0.43 -> 0.45
+  sessions so far: {'e05-lap2': 55}
+[22:45] worker W1113-224509 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.45 -> 0.51
+[23:21] judge J1113-232150 (10 min)
+  ok, 5-hour usage 0.51 -> 0.53
+  sessions so far: {'e05-lap2': 56}
+[23:22] worker W1113-232247 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.53 -> 0.60
+[23:59] judge J1113-235916 (10 min)
+  ok, 5-hour usage 0.60 -> 0.62
+[00:00] librarian L1114-000016 (15 min)
+  ok, 5-hour usage 0.62 -> 0.66
+  sessions so far: {'e05-lap2': 57}
+[00:02] worker W1114-000216 (45 min)
+  ok, 5-hour usage 0.66 -> 0.75
+[00:38] judge J1114-003801 (10 min)
+  ok, 5-hour usage 0.75 -> 0.77
+  sessions so far: {'e05-lap2': 58}
+[00:39] worker W1114-003906 (45 min)
+  ok, 5-hour usage 0.77 -> 0.05
+[01:14] judge J1114-011439 (10 min)
+  ok, 5-hour usage 0.05 -> 0.07
+  sessions so far: {'e05-lap2': 59}
+[01:15] worker W1114-011533 (45 min)
+  ok, 5-hour usage 0.07 -> 0.16
+[01:51] judge J1114-015137 (10 min)
+  ok, 5-hour usage 0.16 -> 0.18
+  sessions so far: {'e05-lap2': 60}
+[01:52] worker W1114-015246 (45 min)
+  ok, 5-hour usage 0.18 -> 0.23
+[02:28] judge J1114-022824 (10 min)
+  ok, 5-hour usage 0.23 -> 0.24
+  sessions so far: {'e05-lap2': 61}
+[02:29] worker W1114-022921 (45 min)
+  ok, 5-hour usage 0.24 -> 0.33
+[03:04] judge J1114-030427 (10 min)
+  ok, 5-hour usage 0.34 -> 0.35
+  sessions so far: {'e05-lap2': 62}
+[03:05] worker W1114-030525 (45 min)
+  ok, 5-hour usage 0.35 -> 0.42
+[03:40] judge J1114-034050 (10 min)
+  ok, 5-hour usage 0.42 -> 0.43
+  sessions so far: {'e05-lap2': 63}
+[03:42] worker W1114-034203 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.43 -> 0.51
+[04:19] judge J1114-041901 (10 min)
+  ok, 5-hour usage 0.51 -> 0.53
+  sessions so far: {'e05-lap2': 64}
+[04:20] worker W1114-042026 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.53 -> 0.59
+[04:57] judge J1114-045726 (10 min)
+  ok, 5-hour usage 0.59 -> 0.61
+[04:58] librarian L1114-045827 (15 min)
+  ok, 5-hour usage 0.61 -> 0.65
+  sessions so far: {'e05-lap2': 65}
+[05:01] worker W1114-050112 (45 min)
+  ok, 5-hour usage 0.65 -> 0.71
+[05:37] judge J1114-053702 (10 min)
+  ok, 5-hour usage 0.71 -> 0.72
+  sessions so far: {'e05-lap2': 66}
+[05:37] worker W1114-053758 (45 min)
+  ok, 5-hour usage 0.72 -> 0.04
+[06:13] judge J1114-061303 (10 min)
+  ok, 5-hour usage 0.04 -> 0.06
+  sessions so far: {'e05-lap2': 67}
+[06:14] worker W1114-061419 (45 min)
+  ok, 5-hour usage 0.06 -> 0.12
+[06:49] judge J1114-064934 (10 min)
+  ok, 5-hour usage 0.13 -> 0.14
+  sessions so far: {'e05-lap2': 68}
+[06:50] worker W1114-065046 (45 min)
+  ok, 5-hour usage 0.14 -> 0.22
+[07:26] judge J1114-072607 (10 min)
+  ok, 5-hour usage 0.22 -> 0.24
+  sessions so far: {'e05-lap2': 69}
+[07:27] worker W1114-072735 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.24 -> 0.30
+[08:03] judge J1114-080310 (10 min)
+  ok, 5-hour usage 0.30 -> 0.31
+  sessions so far: {'e05-lap2': 70}
+[08:04] worker W1114-080401 (45 min)
+  ok, 5-hour usage 0.31 -> 0.37
+[08:39] judge J1114-083910 (10 min)
+  ok, 5-hour usage 0.37 -> 0.39
+  sessions so far: {'e05-lap2': 71}
+[08:40] worker W1114-084017 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.39 -> 0.45
+[09:15] judge J1114-091530 (10 min)
+  ok, 5-hour usage 0.45 -> 0.46
+  sessions so far: {'e05-lap2': 72}
+[09:16] worker W1114-091634 (45 min)
+  stopped with 16 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.46 -> 0.53
+[09:53] judge J1114-095327 (10 min)
+  ok, 5-hour usage 0.53 -> 0.55
+[09:54] librarian L1114-095442 (15 min)
+  ok, 5-hour usage 0.55 -> 0.58
+  sessions so far: {'e05-lap2': 73}
+[09:56] worker W1114-095625 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.58 -> 0.66
+[10:32] judge J1114-103223 (10 min)
+  ok, 5-hour usage 0.66 -> 0.67
+  sessions so far: {'e05-lap2': 74}
+[10:33] worker W1114-103313 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.67 -> 0.04
+[11:10] judge J1114-111004 (10 min)
+  ok, 5-hour usage 0.04 -> 0.05
+  sessions so far: {'e05-lap2': 75}
+[11:10] worker W1114-111059 (45 min)
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.05 -> 0.12
+[11:46] judge J1114-114603 (10 min)
+  ok, 5-hour usage 0.13 -> 0.14
+  sessions so far: {'e05-lap2': 76}
+[11:47] worker W1114-114711 (45 min)
+  ok, 5-hour usage 0.14 -> 0.20
+[12:22] judge J1114-122234 (10 min)
+  ok, 5-hour usage 0.21 -> 0.22
+  sessions so far: {'e05-lap2': 77}
+[12:23] worker W1114-122313 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.31
+[12:59] judge J1114-125916 (10 min)
+  ok, 5-hour usage 0.31 -> 0.33
+  sessions so far: {'e05-lap2': 78}
+[13:00] worker W1114-130014 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.33 -> 0.41
+[13:37] judge J1114-133708 (10 min)
+  ok, 5-hour usage 0.41 -> 0.42
+  sessions so far: {'e05-lap2': 79}
+[13:37] worker W1114-133754 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.42 -> 0.51
+[14:14] judge J1114-141402 (10 min)
+  ok, 5-hour usage 0.51 -> 0.52
+  sessions so far: {'e05-lap2': 80}
+[14:14] worker W1114-141450 (45 min)
+  stopped with 16 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.52 -> 0.59
+[14:51] judge J1114-145132 (10 min)
+  ok, 5-hour usage 0.59 -> 0.60
+[14:52] librarian L1114-145205 (15 min)
+  ok, 5-hour usage 0.60 -> 0.65
+  sessions so far: {'e05-lap2': 81}
+[14:54] worker W1114-145440 (45 min)
+  ok, 5-hour usage 0.65 -> 0.72
+[15:30] judge J1114-153024 (10 min)
+  ok, 5-hour usage 0.72 -> 0.74
+  sessions so far: {'e05-lap2': 82}
+[15:31] worker W1114-153132 (45 min)
+  ok, 5-hour usage 0.74 -> 0.03
+[16:08] judge J1114-160841 (10 min)
+  ok, 5-hour usage 0.03 -> 0.05
+  sessions so far: {'e05-lap2': 83}
+[16:09] worker W1114-160953 (45 min)
+  ok, 5-hour usage 0.05 -> 0.10
+[16:45] judge J1114-164558 (10 min)
+  ok, 5-hour usage 0.10 -> 0.12
+  sessions so far: {'e05-lap2': 84}
+[16:47] worker W1114-164705 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.18
+[17:22] judge J1114-172248 (10 min)
+  ok, 5-hour usage 0.18 -> 0.20
+  sessions so far: {'e05-lap2': 85}
+[17:24] worker W1114-172401 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.20 -> 0.27
+[17:59] judge J1114-175951 (10 min)
+  ok, 5-hour usage 0.27 -> 0.28
+  sessions so far: {'e05-lap2': 86}
+[18:00] worker W1114-180044 (45 min)
+  ok, 5-hour usage 0.28 -> 0.36
+[18:36] judge J1114-183618 (10 min)
+  ok, 5-hour usage 0.36 -> 0.37
+  sessions so far: {'e05-lap2': 87}
+[18:36] worker W1114-183659 (45 min)
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.45
+[19:13] judge J1114-191355 (10 min)
+  ok, 5-hour usage 0.45 -> 0.46
+  sessions so far: {'e05-lap2': 88}
+[19:14] worker W1114-191451 (45 min)
+  stopped with 15 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.46 -> 0.53
+[19:51] judge J1114-195122 (10 min)
+  ok, 5-hour usage 0.53 -> 0.55
+[19:52] librarian L1114-195221 (15 min)
+  ok, 5-hour usage 0.55 -> 0.58
+  sessions so far: {'e05-lap2': 89}
+[19:54] worker W1114-195412 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.58 -> 0.65
+[20:31] judge J1114-203124 (10 min)
+  ok, 5-hour usage 0.65 -> 0.66
+  sessions so far: {'e05-lap2': 90}
+[20:32] worker W1114-203220 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.66 -> 0.03
+[21:07] judge J1114-210755 (10 min)
+  ok, 5-hour usage 0.03 -> 0.04
+  sessions so far: {'e05-lap2': 91}
+[21:08] worker W1114-210842 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.04 -> 0.11
+[21:44] judge J1114-214426 (10 min)
+  ok, 5-hour usage 0.11 -> 0.13
+  sessions so far: {'e05-lap2': 92}
+[21:45] worker W1114-214518 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.13 -> 0.21
+[22:21] judge J1114-222127 (10 min)
+  ok, 5-hour usage 0.21 -> 0.23
+  sessions so far: {'e05-lap2': 93}
+[22:22] worker W1114-222220 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.23 -> 0.30
+[22:57] judge J1114-225732 (10 min)
+  ok, 5-hour usage 0.30 -> 0.31
+  sessions so far: {'e05-lap2': 94}
+[22:58] worker W1114-225813 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.31 -> 0.40
+[23:34] judge J1114-233457 (10 min)
+  ok, 5-hour usage 0.40 -> 0.41
+  sessions so far: {'e05-lap2': 95}
+[23:35] worker W1114-233549 (45 min)
+  ok, 5-hour usage 0.41 -> 0.48
+[00:11] judge J1115-001142 (10 min)
+  ok, 5-hour usage 0.48 -> 0.49
+  sessions so far: {'e05-lap2': 96}
+[00:12] worker W1115-001232 (45 min)
+  ok, 5-hour usage 0.49 -> 0.58
+[00:49] judge J1115-004904 (10 min)
+  ok, 5-hour usage 0.58 -> 0.59
+[00:50] librarian L1115-005006 (15 min)
+  ok, 5-hour usage 0.60 -> 0.64
+  sessions so far: {'e05-lap2': 97}
+[00:52] worker W1115-005219 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.64 -> 0.71
+[01:28] judge J1115-012838 (10 min)
+  ok, 5-hour usage 0.71 -> 0.72
+  sessions so far: {'e05-lap2': 98}
+[01:29] worker W1115-012950 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.72 -> 0.03
+[02:07] judge J1115-020721 (10 min)
+  ok, 5-hour usage 0.03 -> 0.04
+  sessions so far: {'e05-lap2': 99}
+[02:08] worker W1115-020813 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.05 -> 0.12
+[02:44] judge J1115-024407 (10 min)
+  ok, 5-hour usage 0.12 -> 0.14
+  sessions so far: {'e05-lap2': 100}
+[02:44] worker W1115-024450 (45 min)
+  ok, 5-hour usage 0.14 -> 0.20
+[03:20] judge J1115-032028 (10 min)
+  ok, 5-hour usage 0.21 -> 0.22
+  sessions so far: {'e05-lap2': 101}
+[03:21] worker W1115-032121 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.29
+[03:57] judge J1115-035742 (10 min)
+  ok, 5-hour usage 0.30 -> 0.31
+  sessions so far: {'e05-lap2': 102}
+[03:58] worker W1115-035831 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.31 -> 0.37
+[04:35] judge J1115-043543 (10 min)
+  ok, 5-hour usage 0.38 -> 0.39
+  sessions so far: {'e05-lap2': 103}
+[04:36] worker W1115-043647 (45 min)
+  ok, 5-hour usage 0.39 -> 0.46
+[05:12] judge J1115-051208 (10 min)
+  ok, 5-hour usage 0.46 -> 0.47
+  sessions so far: {'e05-lap2': 104}
+[05:12] worker W1115-051258 (45 min)
+  ok, 5-hour usage 0.47 -> 0.53
+[05:48] judge J1115-054821 (10 min)
+  ok, 5-hour usage 0.53 -> 0.55
+[05:49] librarian L1115-054912 (15 min)
+  ok, 5-hour usage 0.55 -> 0.59
+  sessions so far: {'e05-lap2': 105}
+[05:51] worker W1115-055137 (45 min)
+  ok, 5-hour usage 0.59 -> 0.67
+[06:26] judge J1115-062642 (10 min)
+  ok, 5-hour usage 0.67 -> 0.68
+  sessions so far: {'e05-lap2': 106}
+[06:27] worker W1115-062739 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.68 -> 0.03
+[07:04] judge J1115-070444 (10 min)
+  ok, 5-hour usage 0.03 -> 0.04
+  sessions so far: {'e05-lap2': 107}
+[07:05] worker W1115-070533 (45 min)
+  ok, 5-hour usage 0.04 -> 0.11
+[07:41] judge J1115-074157 (10 min)
+  ok, 5-hour usage 0.12 -> 0.13
+  sessions so far: {'e05-lap2': 108}
+[07:42] worker W1115-074248 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.13 -> 0.20
+[08:18] judge J1115-081850 (10 min)
+  ok, 5-hour usage 0.20 -> 0.21
+  sessions so far: {'e05-lap2': 109}
+[08:19] worker W1115-081937 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.21 -> 0.30
+[08:56] judge J1115-085657 (10 min)
+  ok, 5-hour usage 0.30 -> 0.31
+  sessions so far: {'e05-lap2': 110}
+[08:57] worker W1115-085750 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.31 -> 0.40
+[09:33] judge J1115-093344 (10 min)
+  ok, 5-hour usage 0.40 -> 0.41
+  sessions so far: {'e05-lap2': 111}
+[09:34] worker W1115-093445 (45 min)
+  ok, 5-hour usage 0.41 -> 0.49
+[10:11] judge J1115-101107 (10 min)
+  ok, 5-hour usage 0.49 -> 0.50
+  sessions so far: {'e05-lap2': 112}
+[10:12] worker W1115-101210 (45 min)
+  ok, 5-hour usage 0.51 -> 0.57
+[10:48] judge J1115-104808 (10 min)
+  ok, 5-hour usage 0.57 -> 0.58
+[10:49] librarian L1115-104907 (15 min)
+  ok, 5-hour usage 0.58 -> 0.62
+  sessions so far: {'e05-lap2': 113}
+[10:51] worker W1115-105119 (45 min)
+  ok, 5-hour usage 0.62 -> 0.67
+[11:27] judge J1115-112717 (10 min)
+  ok, 5-hour usage 0.67 -> 0.69
+  sessions so far: {'e05-lap2': 114}
+[11:28] worker W1115-112822 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.69 -> 0.03
+[12:05] judge J1115-120507 (10 min)
+  ok, 5-hour usage 0.03 -> 0.04
+  sessions so far: {'e05-lap2': 115}
+[12:06] worker W1115-120604 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.04 -> 0.10
+[12:42] judge J1115-124204 (10 min)
+  ok, 5-hour usage 0.10 -> 0.11
+  sessions so far: {'e05-lap2': 116}
+[12:43] worker W1115-124308 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.18
+[13:19] judge J1115-131938 (10 min)
+  ok, 5-hour usage 0.18 -> 0.20
+  sessions so far: {'e05-lap2': 117}
+[13:20] worker W1115-132035 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.20 -> 0.32
+[13:56] judge J1115-135625 (10 min)
+  ok, 5-hour usage 0.32 -> 0.33
+  sessions so far: {'e05-lap2': 118}
+[13:57] worker W1115-135714 (45 min)
+  ok, 5-hour usage 0.33 -> 0.40
+[14:32] judge J1115-143259 (10 min)
+  ok, 5-hour usage 0.40 -> 0.41
+  sessions so far: {'e05-lap2': 119}
+[14:33] worker W1115-143344 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.41 -> 0.46
+[15:10] judge J1115-151032 (10 min)
+  ok, 5-hour usage 0.47 -> 0.48
+  sessions so far: {'e05-lap2': 120}
+[15:11] worker W1115-151133 (45 min)
+  ok, 5-hour usage 0.48 -> 0.55
+[15:47] judge J1115-154711 (10 min)
+  ok, 5-hour usage 0.55 -> 0.56
+[15:48] librarian L1115-154811 (15 min)
+  ok, 5-hour usage 0.56 -> 0.60
+  sessions so far: {'e05-lap2': 121}
+[15:50] worker W1115-155043 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.60 -> 0.67
+[16:27] judge J1115-162738 (10 min)
+  ok, 5-hour usage 0.67 -> 0.68
+  sessions so far: {'e05-lap2': 122}
+[16:28] worker W1115-162832 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.69 -> 0.03
+[17:04] judge J1115-170457 (10 min)
+  ok, 5-hour usage 0.03 -> 0.04
+  sessions so far: {'e05-lap2': 123}
+[17:05] worker W1115-170546 (45 min)
+  stopped with 15 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.04 -> 0.10
+[17:42] judge J1115-174219 (10 min)
+  ok, 5-hour usage 0.10 -> 0.11
+  sessions so far: {'e05-lap2': 124}
+[17:43] worker W1115-174303 (45 min)
+  ok, 5-hour usage 0.12 -> 0.16
+[18:20] judge J1115-182002 (10 min)
+  ok, 5-hour usage 0.17 -> 0.18
+  sessions so far: {'e05-lap2': 125}
+[18:20] worker W1115-182057 (45 min)
+  ok, 5-hour usage 0.18 -> 0.25
+[18:57] judge J1115-185724 (10 min)
+  ok, 5-hour usage 0.25 -> 0.26
+  sessions so far: {'e05-lap2': 126}
+[18:58] worker W1115-185826 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.26 -> 0.33
+[19:35] judge J1115-193508 (10 min)
+  ok, 5-hour usage 0.33 -> 0.34
+  sessions so far: {'e05-lap2': 127}
+[19:36] worker W1115-193603 (45 min)
+  stopped with 16 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.34 -> 0.44
+[20:12] judge J1115-201258 (10 min)
+  ok, 5-hour usage 0.44 -> 0.45
+  sessions so far: {'e05-lap2': 128}
+[20:13] worker W1115-201347 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.45 -> 0.52
+[20:50] judge J1115-205036 (10 min)
+  ok, 5-hour usage 0.53 -> 0.54
+[20:51] librarian L1115-205141 (15 min)
+  ok, 5-hour usage 0.54 -> 0.60
+  sessions so far: {'e05-lap2': 129}
+[20:55] worker W1115-205521 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.60 -> 0.66
+[21:31] judge J1115-213134 (10 min)
+  ok, 5-hour usage 0.66 -> 0.67
+  sessions so far: {'e05-lap2': 130}
+[21:32] worker W1115-213255 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.67 -> 0.03
+[22:09] judge J1115-220942 (10 min)
+  ok, 5-hour usage 0.03 -> 0.05
+  sessions so far: {'e05-lap2': 131}
+[22:10] worker W1115-221050 (45 min)
+  ok, 5-hour usage 0.05 -> 0.11
+[22:46] judge J1115-224613 (10 min)
+  ok, 5-hour usage 0.11 -> 0.13
+  sessions so far: {'e05-lap2': 132}
+[22:47] worker W1115-224705 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.13 -> 0.23
+[23:24] judge J1115-232410 (10 min)
+  ok, 5-hour usage 0.23 -> 0.24
+  sessions so far: {'e05-lap2': 133}
+[23:25] worker W1115-232501 (45 min)
+  ok, 5-hour usage 0.24 -> 0.30
+[00:00] judge J1116-000057 (10 min)
+  ok, 5-hour usage 0.30 -> 0.32
+  sessions so far: {'e05-lap2': 134}
+[00:02] worker W1116-000210 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.32 -> 0.39
+[00:38] judge J1116-003855 (10 min)
+  ok, 5-hour usage 0.39 -> 0.40
+  sessions so far: {'e05-lap2': 135}
+[00:39] worker W1116-003953 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.40 -> 0.50
+[01:17] judge J1116-011716 (10 min)
+  ok, 5-hour usage 0.50 -> 0.51
+  sessions so far: {'e05-lap2': 136}
+[01:18] worker W1116-011801 (45 min)
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.51 -> 0.58
+[01:54] judge J1116-015459 (10 min)
+  ok, 5-hour usage 0.58 -> 0.60
+[01:55] librarian L1116-015546 (15 min)
+  ok, 5-hour usage 0.60 -> 0.65
+  sessions so far: {'e05-lap2': 137}
+[01:58] worker W1116-015854 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.65 -> 0.72
+[02:34] judge J1116-023423 (10 min)
+  ok, 5-hour usage 0.72 -> 0.74
+  sessions so far: {'e05-lap2': 138}
+[02:35] worker W1116-023512 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.74 -> 0.04
+[03:11] judge J1116-031154 (10 min)
+  ok, 5-hour usage 0.04 -> 0.05
+  sessions so far: {'e05-lap2': 139}
+[03:12] worker W1116-031259 (45 min)
+  ok, 5-hour usage 0.06 -> 0.11
+[03:48] judge J1116-034805 (10 min)
+  ok, 5-hour usage 0.11 -> 0.12
+  sessions so far: {'e05-lap2': 140}
+[03:48] worker W1116-034856 (45 min)
+  stopped with 16 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.18
+[04:25] judge J1116-042534 (10 min)
+  ok, 5-hour usage 0.18 -> 0.19
+  sessions so far: {'e05-lap2': 141}
+[04:26] worker W1116-042621 (45 min)
+  ok, 5-hour usage 0.19 -> 0.26
+[05:02] judge J1116-050222 (10 min)
+  ok, 5-hour usage 0.26 -> 0.28
+  sessions so far: {'e05-lap2': 142}
+[05:03] worker W1116-050326 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.28 -> 0.36
+[05:38] judge J1116-053838 (10 min)
+  ok, 5-hour usage 0.36 -> 0.37
+  sessions so far: {'e05-lap2': 143}
+[05:39] worker W1116-053950 (45 min)
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.46
+[06:15] judge J1116-061545 (10 min)
+  ok, 5-hour usage 0.46 -> 0.47
+  sessions so far: {'e05-lap2': 144}
+[06:16] worker W1116-061647 (45 min)
+  ok, 5-hour usage 0.47 -> 0.52
+[06:52] judge J1116-065234 (10 min)
+  ok, 5-hour usage 0.52 -> 0.53
+[06:53] librarian L1116-065325 (15 min)
+  ok, 5-hour usage 0.53 -> 0.57
+  sessions so far: {'e05-lap2': 145}
+[06:55] worker W1116-065526 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.57 -> 0.64
+[07:32] judge J1116-073209 (10 min)
+  ok, 5-hour usage 0.64 -> 0.66
+  sessions so far: {'e05-lap2': 146}
+[07:33] worker W1116-073310 (45 min)
+  ok, 5-hour usage 0.66 -> 0.03
+[08:09] judge J1116-080948 (10 min)
+  ok, 5-hour usage 0.04 -> 0.05
+  sessions so far: {'e05-lap2': 147}
+[08:10] worker W1116-081043 (45 min)
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.05 -> 0.14
+[08:46] judge J1116-084659 (10 min)
+  ok, 5-hour usage 0.14 -> 0.16
+  sessions so far: {'e05-lap2': 148}
+[08:47] worker W1116-084756 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.16 -> 0.23
+[09:24] judge J1116-092449 (10 min)
+  ok, 5-hour usage 0.23 -> 0.24
+  sessions so far: {'e05-lap2': 149}
+[09:25] worker W1116-092537 (45 min)
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.24 -> 0.32
+[10:03] judge J1116-100328 (10 min)
+  ok, 5-hour usage 0.33 -> 0.34
+  sessions so far: {'e05-lap2': 150}
+[10:04] worker W1116-100413 (45 min)
+  ok, 5-hour usage 0.34 -> 0.40
+[10:40] judge J1116-104047 (10 min)
+  ok, 5-hour usage 0.40 -> 0.42
+  sessions so far: {'e05-lap2': 151}
+[10:41] worker W1116-104158 (45 min)
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.42 -> 0.47
+[11:18] judge J1116-111818 (10 min)
+  ok, 5-hour usage 0.48 -> 0.49
+  sessions so far: {'e05-lap2': 152}
+[11:19] worker W1116-111914 (45 min)
+  ok, 5-hour usage 0.49 -> 0.56
+[11:55] judge J1116-115504 (10 min)
+  ok, 5-hour usage 0.56 -> 0.58
+
+=== runner started 2026-11-16 22:33 with: --sessions 1 --worker-minutes 15
+Committed uncommitted work left by an interrupted run.
+[22:33] librarian L1116-223302 (15 min)
+  remote: room WQFVNWBB, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.92 -> 0.96
+  5-hour usage is 0.96; the next worker + judge needs about 0.15.
+Not enough 5-hour usage for another session; waiting for the reset until 01:12.
+
+=== runner started 2026-11-17 09:51 with: --sessions 1 --worker-minutes 15
+Committed uncommitted work left by an interrupted run.
+  kaggle: room 8EDHUC7E has Tesla T4
+  sessions so far: {'e05-lap2': 153}
+[09:51] worker W1117-095157 (15 min)
+  remote: room 8EDHUC7E, 2 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.06 -> 0.08
+[09:59] judge J1117-095907 (10 min)
+  remote: room 8EDHUC7E, 2 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.08 -> 0.09
+  kaggle: room closed (the Kaggle run ends with it)
+
+=== runner started 2026-11-17 10:34 with: --hours 7
+  starting no session that would end after 2026-11-17 17:34
+Committed uncommitted work left by an interrupted run.
+  kaggle: pushed a worker for room R3EKWU5X: Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room R3EKWU5X has Tesla T4
+  sessions so far: {'e05-lap2': 154}
+[10:35] worker W1117-103523 (45 min)
+  remote: room R3EKWU5X, 2 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+
+=== runner started 2026-11-17 10:48 with: --hours 7
+  starting no session that would end after 2026-11-17 17:48
+Committed uncommitted work left by an interrupted run.
+  kaggle: pushed a worker for room H59HVBHS: Kernel version 5 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room H59HVBHS has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 154}
+[10:48] worker W1117-104852 (45 min)
+  remote: room H59HVBHS, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.18 -> 0.25
+[11:24] judge J1117-112425 (10 min)
+  remote: room H59HVBHS, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.25 -> 0.26
+  kaggle: room H59HVBHS has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 155}
+[11:25] worker W1117-112511 (45 min)
+  remote: room H59HVBHS, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  stopped with 14 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.26 -> 0.36
+[12:01] judge J1117-120151 (10 min)
+  remote: room H59HVBHS, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.36 -> 0.38
+  kaggle: room H59HVBHS has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 156}
+[12:03] worker W1117-120305 (45 min)
+  remote: room H59HVBHS, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.38 -> 0.45
+[12:40] judge J1117-124010 (10 min)
+  remote: no room open
+  ok, 5-hour usage 0.45 -> 0.47
+  kaggle: pushed a worker for room 5H2QX436: Kernel version 6 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 5H2QX436 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 157}
+[12:41] worker W1117-124156 (45 min)
+  remote: room 5H2QX436, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.47 -> 0.56
+[13:16] judge J1117-131658 (10 min)
+  remote: room 5H2QX436, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.56 -> 0.58
+  kaggle: room 5H2QX436 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 158}
+[13:17] worker W1117-131751 (45 min)
+  remote: room 5H2QX436, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.58 -> 0.71
+[13:54] judge J1117-135451 (10 min)
+  remote: room 5H2QX436, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  ok, 5-hour usage 0.71 -> 0.74
+  kaggle: room 5H2QX436 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 159}
+[13:56] worker W1117-135604 (45 min)
+  remote: room 5H2QX436, 3 machine(s) Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz, Tesla T4
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.74 -> 0.85
+[14:31] judge J1117-143120 (10 min)
+  remote: no room open
+  ok, 5-hour usage 0.85 -> 0.87
+  5-hour usage is 0.87; the next worker + judge needs about 0.16.
+  kaggle: room closed (the Kaggle run ends with it)
+Not enough 5-hour usage for another session; waiting for the reset until 14:42.
+  kaggle: pushed a worker for room PBF688GP: Kernel version 7 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room PBF688GP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 160}
+[14:42] worker W1117-144237 (45 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.00 -> 0.14
+[15:18] judge J1117-151840 (10 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.14 -> 0.16
+[15:20] librarian L1117-152038 (15 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.17 -> 0.21
+  kaggle: room PBF688GP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 161}
+[15:23] worker W1117-152329 (45 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.39
+[15:59] judge J1117-155919 (10 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.39 -> 0.41
+  kaggle: room PBF688GP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 162}
+[16:01] worker W1117-160114 (45 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.41 -> 0.54
+[16:37] judge J1117-163720 (10 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  ok, 5-hour usage 0.54 -> 0.56
+  kaggle: room PBF688GP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 163}
+[16:38] worker W1117-163856 (45 min)
+  remote: room PBF688GP, 3 machine(s) Tesla T4, Tesla T4, Intel(R) Xeon(R) CPU @ 2.00GHz
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.56 -> 0.66
+[17:15] judge J1117-171546 (10 min)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.68
+  kaggle: room closed (the Kaggle run ends with it)
+
+=== runner started 2026-11-17 23:40 with: --hours 10
+  starting no session that would end after 2026-11-18 09:40
+Committed uncommitted work left by an interrupted run.
+  kaggle: pushed a worker for room(s) WD3QCE3A: Kernel version 18 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room WD3QCE3A has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 164}
+[23:41] worker W1117-234142 (45 min, claude-sonnet-5-5)
+  remote: room WD3QCE3A, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 18 min left: resumed
+  ok, 5-hour usage 0.06 -> 0.10
+[00:18] judge J1118-001812 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.10 -> 0.12
+  kaggle: pushed a worker for room(s) TQ54F92C: Kernel version 21 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room TQ54F92C has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 165}
+[00:20] worker W1118-002014 (45 min, claude-sonnet-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 24 min left: resumed
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.13 -> 0.01
+[00:56] judge J1118-005650 (10 min, claude-opus-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.01 -> 0.02
+  kaggle: room TQ54F92C has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 166}
+[00:57] worker W1118-005741 (45 min, claude-sonnet-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.02 -> 0.06
+[01:36] judge J1118-013621 (10 min, claude-opus-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.06 -> 0.07
+  kaggle: room TQ54F92C has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 167}
+[01:37] worker W1118-013719 (45 min, claude-sonnet-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 22 min left: resumed
+  stopped with 16 min left: resumed
+  ok, 5-hour usage 0.07 -> 0.10
+[02:16] judge J1118-021633 (10 min, claude-opus-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.10 -> 0.11
+  kaggle: room TQ54F92C has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 168}
+[02:17] worker W1118-021747 (45 min, claude-sonnet-5-5)
+  remote: room TQ54F92C, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 23 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.13
+[02:53] judge J1118-025313 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.13 -> 0.15
+[02:53] librarian L1118-025353 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.15 -> 0.20
+  kaggle: pushed a worker for room(s) TQV26EMP: Kernel version 22 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room TQV26EMP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 169}
+[02:57] worker W1118-025729 (45 min, claude-sonnet-5-5)
+  remote: room TQV26EMP, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 19 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.20 -> 0.24
+[03:33] judge J1118-033358 (10 min, claude-opus-5-5)
+  remote: room TQV26EMP, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.25 -> 0.25
+  kaggle: room TQV26EMP has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 170}
+[03:34] worker W1118-033437 (45 min, claude-sonnet-5-5)
+  remote: room TQV26EMP, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.25 -> 0.29
+[04:11] judge J1118-041129 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.29 -> 0.30
+  kaggle: pushed a worker for room(s) Z5GHXNZ7: Kernel version 23 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room Z5GHXNZ7 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 171}
+[04:13] worker W1118-041309 (45 min, claude-sonnet-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.31 -> 0.33
+[04:50] judge J1118-045009 (10 min, claude-opus-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.34 -> 0.35
+  kaggle: room Z5GHXNZ7 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 172}
+[04:51] worker W1118-045120 (45 min, claude-sonnet-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 23 min left: resumed
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.35 -> 0.38
+[05:28] judge J1118-052820 (10 min, claude-opus-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.38 -> 0.40
+  kaggle: room Z5GHXNZ7 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 173}
+[05:29] worker W1118-052918 (45 min, claude-sonnet-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 25 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.40 -> 0.01
+[06:06] judge J1118-060619 (10 min, claude-opus-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.01 -> 0.02
+  kaggle: room Z5GHXNZ7 has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 174}
+[06:07] worker W1118-060736 (45 min, claude-sonnet-5-5)
+  remote: room Z5GHXNZ7, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 22 min left: resumed
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.03 -> 0.06
+[06:42] judge J1118-064228 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.06 -> 0.07
+  kaggle: pushed a worker for room(s) K24SZVWD: Kernel version 24 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room K24SZVWD has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 175}
+[06:44] worker W1118-064425 (45 min, claude-sonnet-5-5)
+  remote: room K24SZVWD, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 17 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.07 -> 0.12
+[07:21] judge J1118-072118 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.12 -> 0.13
+  kaggle: pushed a worker for room(s) B57PC96F: Kernel version 25 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room B57PC96F has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 176}
+[07:22] worker W1118-072249 (45 min, claude-sonnet-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 21 min left: resumed
+  ok, 5-hour usage 0.14 -> 0.17
+[07:59] judge J1118-075928 (10 min, claude-opus-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.17 -> 0.19
+[08:00] librarian L1118-080030 (15 min, claude-opus-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.19 -> 0.21
+  kaggle: room B57PC96F has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 177}
+[08:01] worker W1118-080135 (45 min, claude-sonnet-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.21 -> 0.24
+[08:37] judge J1118-083714 (10 min, claude-opus-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.24 -> 0.25
+  kaggle: room B57PC96F has Tesla T4, Tesla T4
+  sessions so far: {'e05-lap2': 178}
+[08:37] worker W1118-083748 (45 min, claude-sonnet-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  stopped with 17 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.25 -> 0.30
+[09:14] judge J1118-091443 (10 min, claude-opus-5-5)
+  remote: room B57PC96F, 2 machine(s) Tesla T4, Tesla T4
+  ok, 5-hour usage 0.30 -> 0.32
+  kaggle: room(s) closed (the Kaggle run ends with them)
+
+=== runner started 2026-11-18 13:37 with: --hours 5
+  starting no session that would end after 2026-11-18 18:37
+Committed uncommitted work left by an interrupted run.
+  kaggle: pushed a worker for room(s) WEQFUPA2, MY4PX8ZP: Kernel version 28 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room WEQFUPA2 has Tesla T4; room MY4PX8ZP has Tesla T4
+  sessions so far: {'e05-lap2': 179}
+[13:37] worker W1118-133757 (45 min, claude-opus-5-5, effort medium)
+  remote: room WEQFUPA2, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.21 -> 0.31
+[14:14] judge J1118-141443 (10 min, claude-opus-5-5)
+  remote: room D3PAKCVY, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.31 -> 0.34
+  kaggle: room D3PAKCVY has Tesla T4; room PHKM8B55 has Tesla T4
+  sessions so far: {'e05-lap2': 180}
+[14:15] worker W1118-141540 (45 min, claude-opus-5-5, effort medium)
+  remote: room D3PAKCVY, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.35 -> 0.50
+[14:52] judge J1118-145200 (10 min, claude-opus-5-5)
+  remote: room D3PAKCVY, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.50 -> 0.52
+  kaggle: pushed a worker for room(s) 6D74SFDV, 2G5CCZ7V: Kernel version 30 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 6D74SFDV has Tesla T4; room 2G5CCZ7V has Tesla T4
+  sessions so far: {'e05-lap2': 181}
+[14:53] worker W1118-145342 (45 min, claude-opus-5-5, effort medium)
+  remote: room 6D74SFDV, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.52 -> 0.66
+[15:29] judge J1118-152908 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.66 -> 0.68
+  kaggle: pushed a worker for room(s) GE33PJVY, VFDGRPBV: Kernel version 33 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room GE33PJVY has Tesla T4; room VFDGRPBV has Tesla T4
+  sessions so far: {'e05-lap2': 182}
+[15:30] worker W1118-153041 (45 min, claude-opus-5-5, effort medium)
+  remote: room GE33PJVY, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.69 -> 0.06
+[16:07] judge J1118-160712 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.07 -> 0.09
+  kaggle: pushed a worker for room(s) H7BAS4T7, P3ENF7BZ: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: not every room got a GPU within 8 min: room H7BAS4T7 has no GPU; room P3ENF7BZ has Tesla T4 (deleteclub/forevertas-worker has status "KernelWorkerStatus.COMPLETE")
+  sessions so far: {'e05-lap2': 183}
+[16:16] worker W1118-161619 (45 min, claude-opus-5-5, effort medium)
+  remote: room H7BAS4T7, 0 machine(s) 
+  ok, 5-hour usage 0.09 -> 0.18
+[16:52] judge J1118-165210 (10 min, claude-opus-5-5)
+  remote: room 9Q6AQYFP, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.18 -> 0.20
+  kaggle: room 9Q6AQYFP has Tesla T4; room GT3XQSCE has Tesla T4
+  sessions so far: {'e05-lap2': 184}
+[16:52] worker W1118-165256 (45 min, claude-opus-5-5, effort medium)
+  remote: room 9Q6AQYFP, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.20 -> 0.35
+[17:30] judge J1118-173003 (10 min, claude-opus-5-5)
+  remote: room RWKU9GVS, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.35 -> 0.37
+  kaggle: pushed a worker for room(s) PD834HDD, HNBGCPAC: Kernel version 38 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: not every room got a GPU within 8 min: room PD834HDD has Tesla T4; room HNBGCPAC has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.QUEUED")
+  sessions so far: {'e05-lap2': 185}
+[17:39] worker W1118-173909 (45 min, claude-opus-5-5, effort medium)
+  remote: room PD834HDD, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  usage-limit, 5-hour usage 0.37 -> 0.52
+  kaggle: room(s) closed (the Kaggle run ends with them)
+Not enough 5-hour usage for another session; it resets at 20:40, too late for --until. Stopping.
+  kaggle: room(s) closed (the Kaggle run ends with them)
+
+=== runner started 2026-11-18 21:38 with: --hours 10
+  starting no session that would end after 2026-11-19 07:38
+Committed uncommitted work left by an interrupted run.
+[21:38] librarian L1118-213819 (15 min, claude-opus-5-5)
+  remote: no room open; group E24Y4BEW: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 0
+  ok, 5-hour usage 0.19 -> 0.22
+  group E24Y4BEW: ForeverTAS-Claude: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 0
+  sessions so far: {'e05-lap2': 185}
+[21:40] worker W1118-214018 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open; group E24Y4BEW: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 0
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.33
+[22:32] judge J1118-223209 (10 min, claude-opus-5-5)
+  remote: no room open; group E24Y4BEW: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 1
+  ok, 5-hour usage 0.33 -> 0.34
+  group E24Y4BEW: ForeverTAS-Claude: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 1
+  sessions so far: {'e05-lap2': 186}
+[22:33] worker W1118-223300 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open; group E24Y4BEW: searching with it: yes, lending: no, connected: yes, machines: 1, searches: 1
+
+=== runner started 2026-11-18 22:41 with: --hours 10
+  starting no session that would end after 2026-11-19 08:41
+  kaggle: pushed a worker for room(s) 6UV4T37V, UX8C6JB2: Kernel version 39 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 6UV4T37V has Tesla T4; room UX8C6JB2 has Tesla T4
+  sessions so far: {'e05-lap2': 186}
+[22:42] worker W1118-224239 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6UV4T37V, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.44 -> 0.52
+[23:33] judge J1118-233325 (10 min, claude-opus-5-5)
+  remote: room BD45JZ9B, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.52 -> 0.54
+  kaggle: room BD45JZ9B has Tesla T4; room PZH5RAEQ has Tesla T4
+  sessions so far: {'e05-lap2': 187}
+[23:34] worker W1118-233421 (60 min, claude-opus-5-5, effort medium)
+  remote: room BD45JZ9B, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.54 -> 0.61
+[00:25] judge J1119-002558 (10 min, claude-opus-5-5)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.62 -> 0.63
+  kaggle: room S9W82GTF has Tesla T4; room 75HXM8H2 has Tesla T4
+  sessions so far: {'e05-lap2': 188}
+[00:26] worker W1119-002657 (60 min, claude-opus-5-5, effort medium)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.63 -> 0.72
+[01:18] judge J1119-011809 (10 min, claude-opus-5-5)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.72 -> 0.73
+  kaggle: room S9W82GTF has Tesla T4; room 75HXM8H2 has Tesla T4
+  sessions so far: {'e05-lap2': 189}
+[01:19] worker W1119-011904 (60 min, claude-opus-5-5, effort medium)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.73 -> 0.03
+[02:10] judge J1119-021050 (10 min, claude-opus-5-5)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.03 -> 0.05
+  kaggle: room S9W82GTF has Tesla T4; room 75HXM8H2 has Tesla T4
+  sessions so far: {'e05-lap2': 190}
+[02:12] worker W1119-021222 (60 min, claude-opus-5-5, effort medium)
+  remote: room S9W82GTF, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.06 -> 0.14
+[03:02] judge J1119-030242 (10 min, claude-opus-5-5)
+  remote: room AGESUSY7, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.14 -> 0.15
+  kaggle: room AGESUSY7 has Tesla T4; room 7UA94CCY has Tesla T4
+  sessions so far: {'e05-lap2': 191}
+[03:04] worker W1119-030410 (60 min, claude-opus-5-5, effort medium)
+  remote: room AGESUSY7, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.16 -> 0.24
+[03:55] judge J1119-035540 (10 min, claude-opus-5-5)
+  remote: room JSMR9246, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.25 -> 0.26
+  kaggle: room JSMR9246 has Tesla T4; room E3FNP73C has Tesla T4
+  sessions so far: {'e05-lap2': 192}
+[03:57] worker W1119-035710 (60 min, claude-opus-5-5, effort medium)
+  remote: room JSMR9246, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.26 -> 0.44
+[04:48] judge J1119-044846 (10 min, claude-opus-5-5)
+  remote: room JSMR9246, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.44 -> 0.46
+  kaggle: room(s) closed (the Kaggle run ends with them)
+[04:50] librarian L1119-045020 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.51
+  kaggle: pushed a worker for room(s) 9579A3F3, VSH7TFS3: Kernel version 48 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 9579A3F3 has Tesla T4; room VSH7TFS3 has Tesla T4
+  sessions so far: {'e05-lap2': 193}
+[04:56] worker W1119-045657 (60 min, claude-opus-5-5, effort medium)
+  remote: room 9579A3F3, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.51 -> 0.60
+[05:47] judge J1119-054734 (10 min, claude-opus-5-5)
+  remote: room 9579A3F3, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.60 -> 0.61
+  kaggle: room 9579A3F3 has Tesla T4; room VSH7TFS3 has Tesla T4
+  sessions so far: {'e05-lap2': 194}
+[05:48] worker W1119-054850 (60 min, claude-opus-5-5, effort medium)
+  remote: room 9579A3F3, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.62 -> 0.71
+[06:40] judge J1119-064019 (10 min, claude-opus-5-5)
+  remote: room Q9MTZA5Q, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.71 -> 0.73
+  kaggle: room Q9MTZA5Q has Tesla T4; room 4JY696AU has Tesla T4
+  sessions so far: {'e05-lap2': 195}
+[06:41] worker W1119-064117 (60 min, claude-opus-5-5, effort medium)
+  remote: room Q9MTZA5Q, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.73 -> 0.09
+[07:32] judge J1119-073245 (10 min, claude-opus-5-5)
+  remote: room D3Q3X3QE, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.09 -> 0.11
+  kaggle: room(s) closed (the Kaggle run ends with them)
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-18-2241.md
+
+=== runner started 2026-11-19 10:20 with: --hours 8
+  starting no session that would end after 2026-11-19 18:20
+Committed uncommitted work left by an interrupted run.
+  kaggle: pushed a worker for room(s) W5MNQGTJ, 866YSRYH: Kernel push error: Maximum weekly GPU quota of 30.00 hours reached.
+
+=== runner started 2026-11-19 10:52 with: --hours 8
+  starting no session that would end after 2026-11-19 18:52
+  sessions so far: {'e05-lap2': 196}
+[10:52] worker W1119-105219 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+
+=== runner started 2026-11-19 11:38 with: --hours 7
+  starting no session that would end after 2026-11-19 18:38
+  Claude account: account-2@example.com (pro) (config ~\.claude-runner)
+Committed uncommitted work left by an interrupted run.
+  sessions so far: {'e05-lap2': 196}
+[11:38] worker W1119-113843 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.15 -> 0.24
+[12:30] judge J1119-123038 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.25 -> 0.27
+  sessions so far: {'e05-lap2': 197}
+[12:32] worker W1119-123210 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.27 -> 0.37
+[13:24] judge J1119-132406 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.37 -> 0.39
+  sessions so far: {'e05-lap2': 198}
+[13:25] worker W1119-132501 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.40 -> 0.52
+[14:16] judge J1119-141633 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.52 -> 0.54
+  sessions so far: {'e05-lap2': 199}
+[14:17] worker W1119-141728 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.55 -> 0.67
+[15:08] judge J1119-150845 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.69
+  sessions so far: {'e05-lap2': 200}
+[15:09] worker W1119-150936 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.69 -> 0.09
+[15:59] judge J1119-155947 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.09 -> 0.11
+[16:00] librarian L1119-160046 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.12 -> 0.17
+  sessions so far: {'e05-lap2': 201}
+[16:02] worker W1119-160246 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.17 -> 0.29
+[16:54] judge J1119-165401 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.30 -> 0.31
+  sessions so far: {'e05-lap2': 202}
+[16:54] worker W1119-165454 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.32 -> 0.46
+[17:46] judge J1119-174614 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.47
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-19-1138.md
+
+=== runner started 2026-11-19 23:48 with: --hours 10
+  starting no session that would end after 2026-11-20 09:48
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+Committed uncommitted work left by an interrupted run.
+  sessions so far: {'e05-lap2': 203}
+[23:48] worker W1119-234845 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.62 -> 0.71
+[00:40] judge J1120-003959 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.72 -> 0.73
+  sessions so far: {'e05-lap2': 204}
+[00:41] worker W1120-004106 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.73 -> 0.81
+[01:31] judge J1120-013146 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.81 -> 0.83
+  5-hour usage is 0.83; the next worker + judge needs about 0.19.
+Not enough 5-hour usage for another session; waiting for the reset until 01:52.
+  sessions so far: {'e05-lap2': 205}
+[01:52] worker W1120-015200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.06
+[02:43] judge J1120-024304 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.06 -> 0.08
+  sessions so far: {'e05-lap2': 206}
+[02:43] worker W1120-024358 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.08 -> 0.15
+[03:34] judge J1120-033438 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.15 -> 0.16
+  sessions so far: {'e05-lap2': 207}
+[03:35] worker W1120-033542 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.17 -> 0.25
+[04:26] judge J1120-042618 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.25 -> 0.26
+  sessions so far: {'e05-lap2': 208}
+[04:27] worker W1120-042709 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.26 -> 0.34
+[05:19] judge J1120-051900 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.35 -> 0.37
+[05:20] librarian L1120-052027 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.37 -> 0.40
+  sessions so far: {'e05-lap2': 209}
+[05:22] worker W1120-052213 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.40 -> 0.48
+[06:14] judge J1120-061437 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.48 -> 0.50
+  sessions so far: {'e05-lap2': 210}
+[06:15] worker W1120-061532 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.50 -> 0.03
+[07:06] judge J1120-070659 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.03 -> 0.04
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `ringC` (the focus was set, 2026-11-19T19:31:48Z); the limit is 8. Best legal: ringC 32.20, road none. (ATTENTION.md)
+  sessions so far: {'e05-lap2': 211}
+[07:07] worker W1120-070756 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.04 -> 0.12
+[07:59] judge J1120-075938 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.12 -> 0.14
+  ATTENTION: STALLED. e05-lap2: 9 worker session(s) since the last legal gain at the focus `ringC` (the focus was set, 2026-11-19T19:31:48Z); the limit is 8. Best legal: ringC 32.20, road none. (ATTENTION.md)
+  sessions so far: {'e05-lap2': 212}
+[08:00] worker W1120-080030 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.14 -> 0.19
+[08:51] judge J1120-085140 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.19 -> 0.21
+  ATTENTION: STALLED. e05-lap2: 10 worker session(s) since the last legal gain at the focus `ringC` (the focus was set, 2026-11-19T19:31:48Z); the limit is 8. Best legal: ringC 32.20, road none. (ATTENTION.md)
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-19-2348.md
+
+=== runner started 2026-11-20 09:53 with: --hours 9
+  starting no session that would end after 2026-11-20 18:53
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  sessions so far: {'e05-lap2': 213}
+[09:53] worker W1120-095348 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.35 -> 0.41
+[10:45] judge J1120-104529 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.41 -> 0.43
+  priorities: 7 older line(s) moved to history/
+  sessions so far: {'e05-lap2': 214}
+[10:46] worker W1120-104627 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.43 -> 0.50
+[11:37] judge J1120-113734 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.50 -> 0.52
+  sessions so far: {'e05-lap2': 215}
+[11:38] worker W1120-113854 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.52 -> 0.05
+[12:29] judge J1120-122949 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.05 -> 0.06
+  sessions so far: {'e05-lap2': 216}
+[12:30] worker W1120-123053 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.06 -> 0.16
+[13:22] judge J1120-132230 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.16 -> 0.18
+[13:23] librarian L1120-132319 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.18 -> 0.23
+  sessions so far: {'e05-lap2': 217}
+[13:24] worker W1120-132455 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.23 -> 0.33
+[14:16] judge J1120-141608 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.33 -> 0.36
+  sessions so far: {'e05-lap2': 218}
+[14:17] worker W1120-141724 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.36 -> 0.44
+[15:08] judge J1120-150825 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.45 -> 0.47
+  sessions so far: {'e05-lap2': 219}
+[15:09] worker W1120-150927 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.47 -> 0.56
+[16:01] judge J1120-160104 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.56 -> 0.58
+  sessions so far: {'e05-lap2': 220}
+[16:02] worker W1120-160211 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.58 -> 0.00
+[16:52] judge J1120-165257 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.01 -> 0.03
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `ringC` (the focus was set, 2026-11-20T09:19:59Z); the limit is 8. Best legal: ringC 32.20, road none, ringCexit GOOD none (interim carry target: GOOD by 32.45). (ATTENTION.md)
+  sessions so far: {'e05-lap2': 221}
+[16:53] worker W1120-165354 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.03 -> 0.14
+[17:45] judge J1120-174539 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.14 -> 0.16
+  ATTENTION: STALLED. e05-lap2: 9 worker session(s) since the last legal gain at the focus `ringC` (the focus was set, 2026-11-20T09:19:59Z); the limit is 8. Best legal: ringC 32.20, road none, ringCexit GOOD none (interim carry target: GOOD by 32.45). (ATTENTION.md)
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-20-0953.md
+
+=== runner started 2026-11-20 23:18 with: --until 08:10
+  starting no session that would end after 2026-11-21 08:10
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: pushed a worker for room(s) DM5UHCPF, NYYBXXR4: Kernel push error: Maximum weekly GPU quota of 30.00 hours reached.
+  kaggle: not every room got a GPU within 8 min: room DM5UHCPF has no GPU; room NYYBXXR4 has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.COMPLETE")
+  sessions so far: {'e05-lap2': 222}
+[23:27] worker W1120-232743 (60 min, claude-opus-5-5, effort medium)
+  remote: room DM5UHCPF, 0 machine(s) 
+  ok, 5-hour usage 0.01 -> 0.10
+[00:19] judge J1121-001900 (10 min, claude-opus-5-5)
+  remote: room MTBCMJDC, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.10 -> 0.12
+  kaggle: room MTBCMJDC has Tesla T4; room X4CTCUZ9 has Tesla T4
+  sessions so far: {'e05-lap2': 223}
+[00:19] worker W1121-001940 (60 min, claude-opus-5-5, effort medium)
+  remote: room MTBCMJDC, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.12 -> 0.19
+[01:09] judge J1121-010945 (10 min, claude-opus-5-5)
+  remote: room MTBCMJDC, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.20 -> 0.22
+  kaggle: room MTBCMJDC has Tesla T4; room X4CTCUZ9 has Tesla T4
+  sessions so far: {'e05-lap2': 224}
+[01:11] worker W1121-011100 (60 min, claude-opus-5-5, effort medium)
+  remote: room MTBCMJDC, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.22 -> 0.31
+[02:01] judge J1121-020122 (10 min, claude-opus-5-5)
+  remote: room 5XZR2AAX, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.31 -> 0.33
+  kaggle: room(s) closed and the Kaggle run has ended
+[02:02] librarian L1121-020211 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.33 -> 0.35
+  kaggle: pushed a worker for room(s) 6F9SMN4D, S5N59PMG: Kernel version 53 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 225}
+[02:04] worker W1121-020442 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.36 -> 0.01
+[02:55] judge J1121-025541 (10 min, claude-opus-5-5)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.01 -> 0.03
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 226}
+[02:56] worker W1121-025656 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.04 -> 0.10
+[03:48] judge J1121-034823 (10 min, claude-opus-5-5)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.10 -> 0.12
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 227}
+[03:49] worker W1121-034923 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.12 -> 0.20
+[04:41] judge J1121-044150 (10 min, claude-opus-5-5)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.20 -> 0.22
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 228}
+[04:42] worker W1121-044246 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.31
+[05:34] judge J1121-053455 (10 min, claude-opus-5-5)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.31 -> 0.33
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 229}
+[05:35] worker W1121-053547 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.33 -> 0.42
+[06:26] judge J1121-062649 (10 min, claude-opus-5-5)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.42 -> 0.44
+  kaggle: room 6F9SMN4D has Tesla T4; room S5N59PMG has Tesla T4
+  sessions so far: {'e05-lap2': 230}
+[06:27] worker W1121-062735 (60 min, claude-opus-5-5, effort medium)
+  remote: room 6F9SMN4D, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.44 -> 0.54
+[07:18] judge J1121-071827 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.54 -> 0.55
+  kaggle: room(s) closed, but WARNING: the Kaggle run is still going and uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-20-2318.md
+
+=== runner started 2026-11-21 07:43 with: --until 11:00
+  starting no session that would end after 2026-11-21 11:00
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+Committed uncommitted work left by an interrupted run.
+  kaggle: WARNING: the previous Kaggle run is still going 3 min after its rooms closed; it uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+  kaggle: pushed a worker for room(s) NZWA7JFU, EQ782AUJ: Kernel version 55 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: not every room got a GPU within 8 min: room NZWA7JFU has no GPU; room EQ782AUJ has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.QUEUED")
+  sessions so far: {'e05-lap2': 231}
+[07:55] worker W1121-075519 (60 min, claude-opus-5-5, effort medium)
+  remote: room NZWA7JFU, 0 machine(s) 
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.07
+[08:54] judge J1121-085450 (10 min, claude-opus-5-5)
+  remote: room XCR6GYMS, 0 machine(s) 
+  ok, 5-hour usage 0.07 -> 0.08
+  kaggle: WARNING: the previous Kaggle run is still going 3 min after its rooms closed; it uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) 99J86ZFZ, YJEHPQPJ: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 232}
+[09:04] worker W1121-090414 (60 min, claude-opus-5-5, effort medium)
+  remote: room 99J86ZFZ, 0 machine(s) 
+  ok, 5-hour usage 0.08 -> 0.18
+[09:54] judge J1121-095420 (10 min, claude-opus-5-5)
+  remote: room CRNWFVWZ, 0 machine(s) 
+  ok, 5-hour usage 0.19 -> 0.20
+  kaggle: room(s) closed, but WARNING: the Kaggle run is still going and uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-21-0743.md
+
+=== runner started 2026-11-21 12:12 with: --until 18:00
+  starting no session that would end after 2026-11-21 18:00
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: room(s) closed; the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+[12:12] librarian L1121-121248 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.38 -> 0.42
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: pushed a worker for room(s) 39PW4KQB, 6XFRC5RJ: Kernel version 58 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: not every room got a GPU within 8 min: room 39PW4KQB has no GPU; room 6XFRC5RJ has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.QUEUED")
+  sessions so far: {'e05-lap2': 233}
+[12:23] worker W1121-122319 (60 min, claude-opus-5-5, effort medium)
+  remote: room 39PW4KQB, 0 machine(s) 
+  ok, 5-hour usage 0.43 -> 0.03
+[13:14] judge J1121-131425 (10 min, claude-opus-5-5)
+  remote: room 8CS2Y7GT, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.03 -> 0.05
+  priorities: 7 older line(s) moved to history/
+  kaggle: room 8CS2Y7GT has Tesla T4; room XK2V3P5W has Tesla T4
+  sessions so far: {'e05-lap2': 234}
+[13:15] worker W1121-131519 (60 min, claude-opus-5-5, effort medium)
+  remote: room 8CS2Y7GT, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.05 -> 0.14
+[14:06] judge J1121-140653 (10 min, claude-opus-5-5)
+  remote: room 8CS2Y7GT, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.14 -> 0.15
+  kaggle: room 8CS2Y7GT has Tesla T4; room XK2V3P5W has Tesla T4
+  sessions so far: {'e05-lap2': 235}
+[14:07] worker W1121-140754 (60 min, claude-opus-5-5, effort medium)
+  remote: room 8CS2Y7GT, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.15 -> 0.32
+[15:00] judge J1121-150011 (10 min, claude-opus-5-5)
+  remote: room UXXN8M2Y, 0 machine(s) 
+  ok, 5-hour usage 0.33 -> 0.34
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) FS3TEHHG, DDDYNEBG: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 236}
+[15:06] worker W1121-150645 (60 min, claude-opus-5-5, effort medium)
+  remote: room FS3TEHHG, 0 machine(s) 
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.35 -> 0.46
+[15:58] judge J1121-155835 (10 min, claude-opus-5-5)
+  remote: room 3THG5CWZ, 0 machine(s) 
+  ok, 5-hour usage 0.46 -> 0.48
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) 7MVNXE56, XNVKF8D2: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 237}
+[16:05] worker W1121-160506 (60 min, claude-opus-5-5, effort medium)
+  remote: room 7MVNXE56, 0 machine(s) 
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.48 -> 0.57
+[16:56] judge J1121-165657 (10 min, claude-opus-5-5)
+  remote: room CUH6GBQ6, 0 machine(s) 
+  ok, 5-hour usage 0.57 -> 0.59
+  kaggle: room(s) closed; the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-21-1212.md
+
+=== runner started 2026-11-21 23:16 with: --until 11:00
+  starting no session that would end after 2026-11-22 11:00
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: pushed a worker for room(s) C6XB3MKW, 2HTQXWE5: Kernel version 61 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room C6XB3MKW has Tesla T4; room 2HTQXWE5 has Tesla T4
+  sessions so far: {'e05-lap2': 238}
+[23:17] worker W1121-231712 (60 min, claude-opus-5-5, effort medium)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.20 -> 0.36
+[00:08] judge J1122-000831 (10 min, claude-opus-5-5)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.36 -> 0.37
+  priorities: 6 older line(s) moved to history/
+  kaggle: room C6XB3MKW has Tesla T4; room 2HTQXWE5 has Tesla T4
+  sessions so far: {'e05-lap2': 239}
+[00:09] worker W1122-000917 (60 min, claude-opus-5-5, effort medium)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.38 -> 0.51
+[00:59] judge J1122-005949 (10 min, claude-opus-5-5)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.52 -> 0.53
+  priorities: 7 older line(s) moved to history/
+  kaggle: room C6XB3MKW has Tesla T4; room 2HTQXWE5 has Tesla T4
+  sessions so far: {'e05-lap2': 240}
+[01:00] worker W1122-010041 (60 min, claude-opus-5-5, effort medium)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.53 -> 0.01
+[01:52] judge J1122-015226 (10 min, claude-opus-5-5)
+  remote: room C6XB3MKW, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.02 -> 0.03
+  kaggle: room(s) closed and the Kaggle run has ended
+[01:53] librarian L1122-015310 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.03 -> 0.08
+  kaggle: pushed a worker for room(s) YE2JA5UG, E8Y9CDQS: Kernel version 62 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room YE2JA5UG has Tesla T4; room E8Y9CDQS has Tesla T4
+  sessions so far: {'e05-lap2': 241}
+[01:56] worker W1122-015650 (60 min, claude-opus-5-5, effort medium)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.08 -> 0.25
+[02:46] judge J1122-024652 (10 min, claude-opus-5-5)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.25 -> 0.27
+  kaggle: room YE2JA5UG has Tesla T4; room E8Y9CDQS has Tesla T4
+  sessions so far: {'e05-lap2': 242}
+[02:48] worker W1122-024809 (60 min, claude-opus-5-5, effort medium)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.27 -> 0.39
+[03:39] judge J1122-033913 (10 min, claude-opus-5-5)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.40 -> 0.41
+  kaggle: room YE2JA5UG has Tesla T4; room E8Y9CDQS has Tesla T4
+  sessions so far: {'e05-lap2': 243}
+[03:39] worker W1122-033956 (60 min, claude-opus-5-5, effort medium)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.41 -> 0.57
+[04:31] judge J1122-043107 (10 min, claude-opus-5-5)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.57 -> 0.58
+  kaggle: room YE2JA5UG has Tesla T4; room E8Y9CDQS has Tesla T4
+  sessions so far: {'e05-lap2': 244}
+[04:31] worker W1122-043159 (60 min, claude-opus-5-5, effort medium)
+  remote: room YE2JA5UG, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.58 -> 0.75
+[05:23] judge J1122-052323 (10 min, claude-opus-5-5)
+  remote: room CAQ8MDEW, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.76 -> 0.78
+  5-hour usage is 0.78; the next worker + judge needs about 0.23.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 06:52.
+  kaggle: pushed a worker for room(s) CMN9MY3Y, MDN9JWEJ: Kernel version 64 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room CMN9MY3Y has Tesla T4; room MDN9JWEJ has Tesla T4
+  sessions so far: {'e05-lap2': 245}
+[06:52] worker W1122-065239 (60 min, claude-opus-5-5, effort medium)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.00 -> 0.15
+[07:43] judge J1122-074318 (10 min, claude-opus-5-5)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.15 -> 0.17
+  kaggle: room CMN9MY3Y has Tesla T4; room MDN9JWEJ has Tesla T4
+  sessions so far: {'e05-lap2': 246}
+[07:44] worker W1122-074426 (60 min, claude-opus-5-5, effort medium)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.17 -> 0.34
+[08:35] judge J1122-083502 (10 min, claude-opus-5-5)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.34 -> 0.35
+  kaggle: room CMN9MY3Y has Tesla T4; room MDN9JWEJ has Tesla T4
+  sessions so far: {'e05-lap2': 247}
+[08:36] worker W1122-083600 (60 min, claude-opus-5-5, effort medium)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.36 -> 0.55
+[09:26] judge J1122-092650 (10 min, claude-opus-5-5)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.55 -> 0.57
+  kaggle: room CMN9MY3Y has Tesla T4; room MDN9JWEJ has Tesla T4
+  sessions so far: {'e05-lap2': 248}
+[09:27] worker W1122-092739 (60 min, claude-opus-5-5, effort medium)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.57 -> 0.71
+[10:18] judge J1122-101841 (10 min, claude-opus-5-5)
+  remote: room CMN9MY3Y, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.72 -> 0.74
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-21-2316.md
+
+=== runner started 2026-11-22 13:06 with: --until 18:00
+  starting no session that would end after 2026-11-22 18:00
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: room(s) closed and the Kaggle run has ended
+[13:06] librarian L1122-130609 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.02
+  kaggle: pushed a worker for room(s) EWHDXVBE, X3DBWQXQ: Kernel version 65 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: not every room got a GPU within 8 min: room EWHDXVBE has no GPU; room X3DBWQXQ has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.QUEUED")
+  sessions so far: {'e05-lap2': 249}
+[13:15] worker W1122-131540 (60 min, claude-opus-5-5, effort medium)
+  remote: room EWHDXVBE, 0 machine(s) 
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.03 -> 0.25
+[14:07] judge J1122-140657 (10 min, claude-opus-5-5)
+  remote: room EWHDXVBE, 0 machine(s) 
+  ok, 5-hour usage 0.26 -> 0.28
+  kaggle: the Kaggle run pushed for room(s) EWHDXVBE, X3DBWQXQ is still queued at Kaggle; keeping the rooms open for it (searches use the CPU until its GPUs join)
+  sessions so far: {'e05-lap2': 250}
+[14:08] worker W1122-140821 (60 min, claude-opus-5-5, effort medium)
+  remote: room EWHDXVBE, 0 machine(s) 
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.28 -> 0.45
+[14:58] judge J1122-145835 (10 min, claude-opus-5-5)
+  remote: room EWHDXVBE, 0 machine(s) 
+  ok, 5-hour usage 0.45 -> 0.46
+  kaggle: the Kaggle run pushed for room(s) EWHDXVBE, X3DBWQXQ is still queued at Kaggle; keeping the rooms open for it (searches use the CPU until its GPUs join)
+  sessions so far: {'e05-lap2': 251}
+[14:59] worker W1122-145919 (60 min, claude-opus-5-5, effort medium)
+  remote: room EWHDXVBE, 0 machine(s) 
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.46 -> 0.63
+[15:49] judge J1122-154947 (10 min, claude-opus-5-5)
+  remote: room FDMDBSD3, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.63 -> 0.65
+  kaggle: room FDMDBSD3 has Tesla T4; room 22QA33QH has Tesla T4
+  sessions so far: {'e05-lap2': 252}
+[15:50] worker W1122-155036 (60 min, claude-opus-5-5, effort medium)
+  remote: room FDMDBSD3, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.65 -> 0.80
+[16:41] judge J1122-164102 (10 min, claude-opus-5-5)
+  remote: room DSPQ2H9G, 0 machine(s) 
+  ok, 5-hour usage 0.80 -> 0.82
+  5-hour usage is 0.82; the next worker + judge needs about 0.24.
+  kaggle: room(s) closed; the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+Not enough 5-hour usage for another session; it resets at 18:00, too late for --until. Stopping.
+  kaggle: room(s) closed; the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-22-1306.md
+
+=== runner started 2026-11-22 18:26 with: --until 23:30
+  starting no session that would end after 2026-11-22 23:30
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) W2EVU5AR, FA7JXE3F: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 253}
+[18:32] worker W1122-183216 (60 min, claude-opus-5-5, effort medium)
+  remote: room W2EVU5AR, 0 machine(s) 
+  stopped with 14 min left: resumed
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.15
+[19:22] judge J1122-192208 (10 min, claude-opus-5-5)
+  remote: room C9U9MXGB, 0 machine(s) 
+  ok, 5-hour usage 0.15 -> 0.17
+  priorities: 6 older line(s) moved to history/
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: pushed a worker for room(s) NZR73SPP, UWUHJNBW: Kernel version 68 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: not every room got a GPU within 8 min: room  has no GPU; room UWUHJNBW has no GPU (deleteclub/forevertas-worker has status "KernelWorkerStatus.QUEUED")
+  sessions so far: {'e05-lap2': 254}
+[19:31] worker W1122-193137 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.17 -> 0.34
+[20:22] judge J1122-202213 (10 min, claude-opus-5-5)
+  remote: room CNZZDNS4, 0 machine(s) 
+  ok, 5-hour usage 0.34 -> 0.36
+  priorities: 5 older line(s) moved to history/
+  kaggle: note: the latest Kaggle run is still queued at Kaggle (not started, so no GPU time yet); when it starts it finds no room and exits in about 30 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) 2GX869B2, JNBD357V: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 255}
+[20:28] worker W1122-202830 (60 min, claude-opus-5-5, effort medium)
+  remote: room 2GX869B2, 0 machine(s) 
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.36 -> 0.51
+[21:18] judge J1122-211845 (10 min, claude-opus-5-5)
+  remote: room 29RNN8XC, 0 machine(s) 
+  ok, 5-hour usage 0.51 -> 0.52
+  priorities: 5 older line(s) moved to history/
+  kaggle: the Kaggle run pushed for room(s) 29RNN8XC, 2CD2GCTA is still queued at Kaggle; keeping the rooms open for it (searches use the CPU until its GPUs join)
+  sessions so far: {'e05-lap2': 256}
+[21:19] worker W1122-211937 (60 min, claude-opus-5-5, effort medium)
+  remote: room 29RNN8XC, 0 machine(s) 
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.52 -> 0.73
+[22:11] judge J1122-221106 (10 min, claude-opus-5-5)
+  remote: room 3P3RJPZ4, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.73 -> 0.74
+  priorities: 8 older line(s) moved to history/
+  kaggle: room 3P3RJPZ4 has Tesla T4; room TAXNXVTH has Tesla T4
+  sessions so far: {'e05-lap2': 257}
+[22:11] worker W1122-221159 (60 min, claude-opus-5-5, effort medium)
+  remote: room 3P3RJPZ4, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.75 -> 0.89
+[23:02] judge J1122-230229 (10 min, claude-opus-5-5)
+  remote: room MGFB8WUA, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.89 -> 0.91
+  priorities: 7 older line(s) moved to history/
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-22-1826.md
+
+=== runner started 2026-11-22 23:59 with: --until 09:40
+  starting no session that would end after 2026-11-23 09:40
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  kaggle: room(s) closed and the Kaggle run has ended
+[23:59] librarian L1122-235904 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.05
+  kaggle: pushed a worker for room(s) 3QF22C69, Q3MGMXQK: Kernel version 74 successfully pushed.  Please check progress at https://www.kaggle.com/code/deleteclub/forevertas-worker
+  kaggle: room 3QF22C69 has Tesla T4; room Q3MGMXQK has Tesla T4
+  sessions so far: {'e05-lap2': 258}
+[00:01] worker W1123-000153 (60 min, claude-opus-5-5, effort medium)
+  remote: room 3QF22C69, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.05 -> 0.20
+[00:52] judge J1123-005255 (10 min, claude-opus-5-5)
+  remote: room DVDZWXUU, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.20 -> 0.22
+  kaggle: room DVDZWXUU has Tesla T4; room AYKTSA6A has Tesla T4
+  sessions so far: {'e05-lap2': 259}
+[00:54] worker W1123-005412 (60 min, claude-opus-5-5, effort medium)
+  remote: room DVDZWXUU, 1 machine(s) Tesla T4
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.22 -> 0.39
+[01:45] judge J1123-014520 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.39 -> 0.41
+  kaggle: WARNING: the previous Kaggle run is still running 3 min after its rooms closed; it uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) FGWBKNVF, SP76TR2Y: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 260}
+[01:54] worker W1123-015439 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 13 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.41 -> 0.55
+[02:45] judge J1123-024541 (10 min, claude-opus-5-5)
+  remote: room GBNKCXG5, 0 machine(s) 
+  ok, 5-hour usage 0.55 -> 0.57
+  kaggle: WARNING: the previous Kaggle run is still running 3 min after its rooms closed; it uses GPU quota until it ends (check the kernel's versions on kaggle.com)
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: Kaggle is still ending an earlier GPU run (2-run limit); retrying in 60 s
+  kaggle: pushed a worker for room(s) E9GBRQ7Y, TSH7SAJD: Kernel push error: Maximum batch GPU session count of 2 reached.
+  kaggle: push failed (Kernel push error: Maximum batch GPU session count of 2 reached.)
+  sessions so far: {'e05-lap2': 261}
+[02:54] worker W1123-025459 (60 min, claude-opus-5-5, effort medium)
+  remote: room E9GBRQ7Y, 0 machine(s) 
+  ok, 5-hour usage 0.57 -> 0.73
+[03:45] judge J1123-034502 (10 min, claude-opus-5-5)
+  remote: room KGSB7MAU, 1 machine(s) Tesla T4
+  ok, 5-hour usage 0.73 -> 0.74
+  kaggle: room KGSB7MAU has Tesla T4; room 37CCTWJD has Tesla T4
+  sessions so far: {'e05-lap2': 262}
+[03:46] worker W1123-034600 (60 min, claude-opus-5-5, effort medium)
+  remote: room KGSB7MAU, 1 machine(s) Tesla T4
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.75 -> 0.93
+[04:36] judge J1123-043640 (10 min, claude-opus-5-5)
+  remote: room KGSB7MAU, 0 machine(s) 
+  ok, 5-hour usage 0.93 -> 0.95
+  5-hour usage is 0.95; the next worker + judge needs about 0.24.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 04:52.
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 263}
+[04:52] worker W1123-045200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.17
+[05:42] judge J1123-054237 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.18 -> 0.19
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 264}
+[05:43] worker W1123-054331 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.19 -> 0.35
+[06:33] judge J1123-063347 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.35 -> 0.36
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 265}
+[06:34] worker W1123-063442 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.54
+[07:26] judge J1123-072610 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.54 -> 0.55
+  kaggle: room(s) closed and the Kaggle run has ended
+[07:26] librarian L1123-072654 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.55 -> 0.58
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 266}
+[07:28] worker W1123-072829 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.58 -> 0.72
+[08:19] judge J1123-081909 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.72 -> 0.74
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 267}
+[08:20] worker W1123-082011 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.74 -> 0.89
+[09:10] judge J1123-091023 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.90 -> 0.91
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-22-2359.md
+
+=== runner started 2026-11-23 10:07 with: --until 22:10
+  starting no session that would end after 2026-11-23 22:10
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  memory: 30.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 268}
+[10:07] worker W1123-100755 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.03 -> 0.19
+[10:58] judge J1123-105810 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.19 -> 0.20
+  memory: 21.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 269}
+[10:59] worker W1123-105902 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.20 -> 0.34
+[11:50] judge J1123-115024 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.34 -> 0.36
+  memory: 17.9 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 270}
+[11:51] worker W1123-115116 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.36 -> 0.51
+[12:41] judge J1123-124139 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.51 -> 0.53
+  memory: only 6.8 GB commit free (limit 8); restarting the ForeverTAS windows
+  memory: restarted ForeverTAS (2 window(s) closed); 33.8 GB commit free now
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 271}
+[12:43] worker W1123-124302 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.53 -> 0.70
+[13:34] judge J1123-133432 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.71 -> 0.73
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `road` (cpexit near-miss 3.23 -> 2.64 in e05-lap2:1123055824-e64ff417b4, 2026-11-23T05:58:24Z); the limit is 8. Best legal: road 34.19, endring1 39.58, cpexit GOOD none, nearest 2.64 in e05-lap2:1123055824-e64ff417b4 (GOOD <= 1.00) (interim carry target: GOOD by 34.59, arrival by 34.29). (ATTENTION.md)
+  memory: 16.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 272}
+[13:35] worker W1123-133542 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.73 -> 0.94
+[14:32] judge J1123-143209 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.94 -> 0.97
+  ATTENTION: STALLED. e05-lap2: 9 worker session(s) since the last legal gain at the focus `road` (cpexit near-miss 3.23 -> 2.64 in e05-lap2:1123055824-e64ff417b4, 2026-11-23T05:58:24Z); the limit is 8. Best legal: road 34.19, endring1 39.58, cpexit GOOD none, nearest 2.64 in e05-lap2:1123055824-e64ff417b4 (GOOD <= 1.00) (interim carry target: GOOD by 34.59, arrival by 34.29). (ATTENTION.md)
+  5-hour usage is 0.97; the next worker + judge needs about 0.24.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 14:52.
+  memory: 15.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 273}
+[14:52] worker W1123-145200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.20
+[15:42] judge J1123-154249 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.21 -> 0.23
+  kaggle: room(s) closed and the Kaggle run has ended
+[15:43] librarian L1123-154337 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.23 -> 0.27
+  memory: 14.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 274}
+[15:45] worker W1123-154513 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.28 -> 0.54
+[16:36] judge J1123-163635 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.55 -> 0.57
+  memory: 15.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 275}
+[16:37] worker W1123-163720 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.57 -> 0.85
+[17:27] judge J1123-172731 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.86 -> 0.88
+  5-hour usage is 0.88; the next worker + judge needs about 0.25.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 19:52.
+  memory: 14.5 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 276}
+[19:52] worker W1123-195200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.16
+[20:42] judge J1123-204203 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.16 -> 0.19
+  memory: 12.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 277}
+[20:43] worker W1123-204309 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.19 -> 0.37
+[21:34] judge J1123-213446 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.37 -> 0.38
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-23-1007.md
+
+=== runner started 2026-11-24 00:16 with: --until 09:30
+  starting no session that would end after 2026-11-24 09:30
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  memory: 11.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 278}
+[00:16] worker W1124-001657 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.63 -> 0.05
+[01:07] judge J1124-010709 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.05 -> 0.07
+  memory: 11.8 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 279}
+[01:08] worker W1124-010801 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.07 -> 0.24
+[01:58] judge J1124-015810 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.24 -> 0.26
+  memory: 11.8 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 280}
+[01:59] worker W1124-015900 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.26 -> 0.44
+[02:50] judge J1124-025023 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.44 -> 0.46
+  memory: 11.1 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 281}
+[02:51] worker W1124-025112 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.67
+[03:42] judge J1124-034220 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.68 -> 0.69
+  kaggle: room(s) closed and the Kaggle run has ended
+[03:43] librarian L1124-034316 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.69 -> 0.73
+  memory: 11.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 282}
+[03:45] worker W1124-034501 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.73 -> 0.89
+[04:36] judge J1124-043607 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.89 -> 0.90
+  5-hour usage is 0.90; the next worker + judge needs about 0.27.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 05:52.
+  memory: 11.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 283}
+[05:52] worker W1124-055200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.19
+[06:43] judge J1124-064313 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.19 -> 0.20
+  memory: 11.1 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 284}
+[06:44] worker W1124-064403 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.20 -> 0.45
+[07:35] judge J1124-073503 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.47
+  memory: 11.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 285}
+[07:35] worker W1124-073542 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.47 -> 0.61
+[08:25] judge J1124-082552 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.62 -> 0.63
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `road` (cpexit near-miss 2.51 -> 1.08 in e05-lap2:1124005705-f8fa2b3669, 2026-11-24T00:57:05Z); the limit is 8. Best legal: road 34.19, endring1 none, cpexit GOOD none, nearest 1.06 in e05-lap2:1124010055-71fe7752d8 (GOOD <= 1.00) (interim carry target: GOOD by 34.59, arrival by 34.29). (ATTENTION.md)
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-24-0016.md
+
+=== runner started 2026-11-24 11:52 with: --until 22:00
+  starting no session that would end after 2026-11-24 22:00
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  memory: 10.5 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 286}
+[11:52] worker W1124-115231 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.07 -> 0.24
+[12:43] judge J1124-124302 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.24 -> 0.25
+  memory: 11.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 287}
+[12:44] worker W1124-124406 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.26 -> 0.45
+[13:34] judge J1124-133430 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.47
+  memory: 10.9 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 288}
+[13:35] worker W1124-133515 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.48 -> 0.75
+[14:25] judge J1124-142540 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.75 -> 0.77
+  5-hour usage is 0.77; the next worker + judge needs about 0.28.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 16:22.
+  memory: 11.4 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 289}
+[16:22] worker W1124-162200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.25
+[17:12] judge J1124-171249 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.26 -> 0.27
+  kaggle: room(s) closed and the Kaggle run has ended
+[17:13] librarian L1124-171340 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.28 -> 0.32
+  memory: 11.8 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 290}
+[17:15] worker W1124-171512 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.32 -> 0.57
+[18:06] judge J1124-180638 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.57 -> 0.59
+  memory: 11.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 291}
+[18:07] worker W1124-180726 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.59 -> 0.83
+[18:58] judge J1124-185824 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.83 -> 0.85
+  5-hour usage is 0.85; the next worker + judge needs about 0.32.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; it resets at 21:20, too late for --until. Stopping.
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-24-1152.md
+
+=== runner started 2026-11-25 00:04 with: --until 9:30
+  starting no session that would end after 2026-11-25 09:30
+  Claude account: account-2@example.com (pro) [alt] (config ~\.claude-runner)
+  memory: 9.9 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 292}
+[00:04] worker W1125-000448 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.10 -> 0.30
+[00:55] judge J1125-005557 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.30 -> 0.31
+  memory: 10.9 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 293}
+[00:56] worker W1125-005639 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.31 -> 0.49
+[01:47] judge J1125-014717 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.49 -> 0.51
+  memory: 10.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 294}
+[01:48] worker W1125-014825 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.51 -> 0.71
+[02:39] judge J1125-023903 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.71 -> 0.72
+  5-hour usage is 0.72; the next worker + judge needs about 0.31.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 03:02.
+  memory: 11.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 295}
+[03:02] worker W1125-030200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.19
+[03:53] judge J1125-035307 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.19 -> 0.21
+  memory: 11.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 296}
+[03:53] worker W1125-035354 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.21 -> 0.38
+[04:44] judge J1125-044433 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.38 -> 0.39
+  memory: 11.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 297}
+[04:45] worker W1125-044512 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  error: API Error: 529 Overloaded. This is a server-side issue, usually temporary — try again in a moment. If it persists, check https://status.claude.com., 5-hour usage 0.40 -> 0.45
+[04:55] judge J1125-045547 (10 min, claude-opus-5-5)
+  remote: no room open
+  error: API Error: 529 Overloaded. This is a server-side issue, usually temporary — try again in a moment. If it persists, check https://status.claude.com.
+  memory: 10.8 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 297}
+[04:58] worker W1125-045816 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 14 min left: resumed
+  ok, 5-hour usage 0.46 -> 0.63
+[05:49] judge J1125-054922 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.63 -> 0.64
+  kaggle: room(s) closed and the Kaggle run has ended
+[05:50] librarian L1125-055015 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.65 -> 0.67
+  memory: 10.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 298}
+[05:51] worker W1125-055144 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.81
+[06:42] judge J1125-064223 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.81 -> 0.83
+  5-hour usage is 0.83; the next worker + judge needs about 0.31.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 08:02.
+  memory: 10.4 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 299}
+[08:02] worker W1125-080200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.18
+[08:52] judge J1125-085202 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.18 -> 0.19
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-25-0004.md
+
+=== runner started 2026-11-25 11:18 with: --until 19:00
+  starting no session that would end after 2026-11-25 19:00
+  Claude account: account-1@example.com (pro) [main] (config ~\.claude-runner-main)
+Committed uncommitted work left by an interrupted run.
+  kaggle: room(s) closed and the Kaggle run has ended
+[11:18] librarian L1125-111825 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.04
+  memory: 11.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 300}
+[11:20] worker W1125-112025 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.04 -> 0.19
+[12:10] judge J1125-121039 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.19 -> 0.21
+  memory: 10.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 301}
+[12:11] worker W1125-121142 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.21 -> 0.35
+[13:01] judge J1125-130154 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.35 -> 0.37
+  memory: 11.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 302}
+[13:02] worker W1125-130238 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.55
+[13:54] judge J1125-135400 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.55 -> 0.57
+  memory: 11.1 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 303}
+[13:54] worker W1125-135443 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.57 -> 0.79
+[14:45] judge J1125-144525 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.80 -> 0.82
+  5-hour usage is 0.82; the next worker + judge needs about 0.25.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 16:12.
+  memory: 10.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 304}
+[16:12] worker W1125-161200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.22
+[17:02] judge J1125-170203 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.22 -> 0.24
+  memory: 10.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 305}
+[17:02] worker W1125-170248 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.24 -> 0.50
+[17:53] judge J1125-175330 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.51 -> 0.53
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-25-1118.md
+
+=== runner started 2026-11-25 19:49 with: --until 09:00
+  starting no session that would end after 2026-11-26 09:00
+  Claude account: account-1@example.com (pro) [main] (config ~\.claude-runner-main)
+  memory: 10.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 306}
+[19:49] worker W1125-194938 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.53 -> 0.67
+[20:39] judge J1125-203952 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.69
+  memory: 11.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 307}
+[20:41] worker W1125-204100 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.69 -> 0.06
+[21:31] judge J1125-213147 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.06 -> 0.07
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `finish` (finish 41.14 in e05-lap2:1125115936-1a2f2839bb, 2026-11-25T11:59:36Z); the limit is 8. Best legal: finish 41.14. (ATTENTION.md)
+  kaggle: room(s) closed and the Kaggle run has ended
+[21:33] librarian L1125-213303 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.07 -> 0.11
+  memory: 10.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 308}
+[21:36] worker W1125-213600 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  ok, 5-hour usage 0.11 -> 0.27
+[22:26] judge J1125-222617 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.27 -> 0.28
+  ATTENTION: STALLED. e05-lap2: 9 worker session(s) since the last legal gain at the focus `finish` (finish 41.14 in e05-lap2:1125115936-1a2f2839bb, 2026-11-25T11:59:36Z); the limit is 8. Best legal: finish 41.14. (ATTENTION.md)
+  memory: 8.4 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 309}
+[22:27] worker W1125-222720 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.29 -> 0.44
+[23:18] judge J1125-231848 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.44 -> 0.46
+  memory: 8.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 310}
+[23:19] worker W1125-231950 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.46 -> 0.62
+[00:10] judge J1126-001024 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.62 -> 0.63
+  memory: only 7.8 GB commit free (limit 8); restarting the ForeverTAS windows
+  memory check failed: [Errno 2] No such file or directory: '\\\\.\\pipe\\ForeverTAS-Claude'
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 311}
+[00:13] worker W1126-001337 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.64 -> 0.79
+[01:05] judge J1126-010518 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.80 -> 0.81
+  5-hour usage is 0.81; the next worker + judge needs about 0.29.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 02:12.
+  memory: 25.9 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 312}
+[02:11] worker W1126-021158 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.00 -> 0.14
+[03:03] judge J1126-030320 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.14 -> 0.16
+  memory: 23.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 313}
+[03:04] worker W1126-030421 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.16 -> 0.29
+[03:54] judge J1126-035439 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.29 -> 0.30
+  memory: 23.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 314}
+[03:55] worker W1126-035543 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.31 -> 0.45
+[04:47] judge J1126-044703 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.45 -> 0.47
+  memory: 23.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 315}
+[04:48] worker W1126-044810 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.47 -> 0.65
+[05:39] judge J1126-053947 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.66 -> 0.67
+  kaggle: room(s) closed and the Kaggle run has ended
+[05:40] librarian L1126-054050 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.70
+  memory: 24.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 316}
+[05:43] worker W1126-054326 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 12 min left: resumed
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.71 -> 0.90
+[06:34] judge J1126-063440 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.90 -> 0.92
+  5-hour usage is 0.92; the next worker + judge needs about 0.25.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; waiting for the reset until 07:12.
+  memory: 23.8 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 317}
+[07:12] worker W1126-071200 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.00 -> 0.15
+[08:02] judge J1126-080241 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.16 -> 0.17
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-25-1949.md
+
+=== runner started 2026-11-26 09:05 with: --until 16:30
+  starting no session that would end after 2026-11-26 16:30
+  Claude account: account-1@example.com (pro) [main] (config ~\.claude-runner-main)
+  memory: 23.0 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 318}
+[09:05] worker W1126-090514 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 15 min left: resumed
+  ok, 5-hour usage 0.17 -> 0.36
+[09:56] judge J1126-095620 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.36 -> 0.37
+  memory: 23.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 319}
+[09:57] worker W1126-095728 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 15 min left: resumed
+  stopped with 13 min left: resumed
+  ok, 5-hour usage 0.37 -> 0.55
+[10:46] judge J1126-104648 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.55 -> 0.56
+  memory: 23.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 320}
+[10:47] worker W1126-104746 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.56 -> 0.71
+[11:38] judge J1126-113855 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.72 -> 0.74
+  ATTENTION: STALLED. e05-lap2: 8 worker session(s) since the last legal gain at the focus `finish` (finish 41.07 in e05-lap2:1126030927-ab1e6c9622, 2026-11-26T03:09:27Z); the limit is 8. Best legal: finish 41.07. (ATTENTION.md)
+  memory: 23.2 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 321}
+[11:40] worker W1126-114030 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  ok, 5-hour usage 0.74 -> 0.07
+[12:31] judge J1126-123111 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.07 -> 0.09
+  ATTENTION: STALLED. e05-lap2: 9 worker session(s) since the last legal gain at the focus `finish` (finish 41.07 in e05-lap2:1126030927-ab1e6c9622, 2026-11-26T03:09:27Z); the limit is 8. Best legal: finish 41.07. (ATTENTION.md)
+  memory: 23.6 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 322}
+[12:32] worker W1126-123225 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 10 min left: resumed
+  ok, 5-hour usage 0.09 -> 0.34
+[13:24] judge J1126-132411 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.35 -> 0.37
+  ATTENTION: STALLED. e05-lap2: 10 worker session(s) since the last legal gain at the focus `finish` (finish 41.07 in e05-lap2:1126030927-ab1e6c9622, 2026-11-26T03:09:27Z); the limit is 8. Best legal: finish 41.07. (ATTENTION.md)
+  memory: 23.3 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 323}
+[13:25] worker W1126-132515 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  ok, 5-hour usage 0.37 -> 0.65
+[14:16] judge J1126-141620 (10 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.65 -> 0.67
+  ATTENTION: STALLED. e05-lap2: 11 worker session(s) since the last legal gain at the focus `finish` (finish 41.07 in e05-lap2:1126030927-ab1e6c9622, 2026-11-26T03:09:27Z); the limit is 8. Best legal: finish 41.07. (ATTENTION.md)
+  kaggle: room(s) closed and the Kaggle run has ended
+[14:17] librarian L1126-141742 (15 min, claude-opus-5-5)
+  remote: no room open
+  ok, 5-hour usage 0.67 -> 0.72
+  memory: 22.7 GB commit free
+  kaggle: about 30.9 of the week's 30 GPU hours used (state/kaggle-usage.jsonl); not starting a run (searches use the CPU)
+  sessions so far: {'e05-lap2': 324}
+[14:21] worker W1126-142101 (60 min, claude-opus-5-5, effort medium)
+  remote: no room open
+  stopped with 11 min left: resumed
+  error: You've hit your 5-hour limit · resets 5:10pm (Europe/London), 5-hour usage 0.72 -> 1.00
+[15:12] judge J1126-151214 (10 min, claude-opus-5-5)
+  remote: no room open
+  error: You've hit your 5-hour limit · resets 5:10pm (Europe/London), 5-hour usage 1.00 -> 1.00
+  ATTENTION: STALLED. e05-lap2: 11 worker session(s) since the last legal gain at the focus `finish` (finish 41.07 in e05-lap2:1126030927-ab1e6c9622, 2026-11-26T03:09:27Z); the limit is 8. Best legal: finish 41.07. (ATTENTION.md)
+  5-hour usage is 1.00; the next worker + judge needs about 0.25.
+  kaggle: room(s) closed and the Kaggle run has ended
+Not enough 5-hour usage for another session; it resets at 17:10, too late for --until. Stopping.
+  kaggle: room(s) closed and the Kaggle run has ended
+Run report: ~\Downloads\TMN_TAS\Autoresearch\reports\run-2026-11-26-0905.md

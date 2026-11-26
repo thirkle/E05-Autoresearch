@@ -1,0 +1,24 @@
+{
+ "claude_bin": "",
+ "claude_account": "main",
+ "claude_accounts": {
+  "alt": {"config_dir": "~\\.claude-runner"},
+  "main": {"config_dir": "~\\.claude-runner-main"}
+ },
+ "model": "claude-opus-5-5",
+ "permission_mode": "bypassPermissions",
+ "forevertas_dir": "~\\AppData\\Local\\Programs\\ForeverTAS_Custom",
+ "planner_minutes": 45,
+ "worker_minutes": 60,
+ "judge_minutes": 10,
+ "grace_minutes": 5,
+ "librarian_minutes": 15,
+ "librarian_every": 8,
+ "stall_sessions": 8,
+ "stall_near_step": 0.1,
+ "max_search_seconds": 120,
+ "forevertas_restart_below_gb": 8,
+ "kaggle": true,
+ "kaggle_pair": true,
+ "worker_effort": "medium"
+}

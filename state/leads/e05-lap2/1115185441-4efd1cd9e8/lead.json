@@ -1,0 +1,394 @@
+{
+ "lead_id": "e05-lap2:1115185441-4efd1cd9e8",
+ "track": "e05-lap2",
+ "session": "W1115-182057",
+ "role": "worker",
+ "utc": "2026-11-15T18:54:41Z",
+ "parent": "e05-lap2:1115181728-89fd466471",
+ "note": "W1115-182057 r6: from q7 89fd, changes only 30.55-31.15. Deck kick at 30.98 (55,90,522.8) to v (277.7,3.6,-0.4) 1000 = lap 3's kick velocity at lap 3's z; passes the platform CP at z 523 at 994 km/h; nose-down slide but no pop (y 88-90 to x 460, 690 km/h), so no rings/road. A base for the pop search.",
+ "score": {
+  "track": "e05-lap2",
+  "kind": "lap",
+  "lap": 2,
+  "finished": false,
+  "race_time_ms": null,
+  "precise_time_ms": null,
+  "reference_time_ms": 42180,
+  "reference_precise_ms": 42180.0,
+  "goal_line_ms": 41660,
+  "previous_line_ms": 27690,
+  "respawns": 0,
+  "order": [
+   "platform"
+  ],
+  "route": "standard",
+  "checkpoints": [
+   {
+    "id": "platform",
+    "name": "platform CP",
+    "run": {
+     "position": [
+      112.51,
+      90.43,
+      523.12
+     ],
+     "velocity_ms": [
+      275.96,
+      -1.73,
+      -0.38
+     ],
+     "yaw_deg": -177.2,
+     "pitch_deg": -67.8,
+     "roll_deg": -96.7,
+     "wheels_on_ground": 0,
+     "brake": 1,
+     "t_ms": 31220,
+     "race_time_ms": 31220,
+     "speed_kmh": 993.5
+    },
+    "reference": {
+     "t_ms": 31380,
+     "target_ms": 30900
+    },
+    "time_delta_ms": -160,
+    "vs_target_ms": 320
+   },
+   {
+    "id": "ringA",
+    "name": "ring A (x 400)",
+    "run": null,
+    "reference": {
+     "t_ms": 32620,
+     "target_ms": 31990
+    }
+   },
+   {
+    "id": "ringB",
+    "name": "ring B (x 432)",
+    "run": null,
+    "reference": {
+     "t_ms": 32770,
+     "target_ms": 32120
+    }
+   },
+   {
+    "id": "ringC",
+    "name": "ring C (x 464)",
+    "run": null,
+    "reference": {
+     "t_ms": 32920,
+     "target_ms": 32250
+    }
+   },
+   {
+    "id": "road",
+    "name": "road CP",
+    "run": null,
+    "reference": {
+     "t_ms": 35000,
+     "target_ms": 34190
+    }
+   },
+   {
+    "id": "endring1",
+    "name": "end ring 1",
+    "run": null,
+    "reference": {
+     "t_ms": 39520,
+     "target_ms": 38330
+    }
+   },
+   {
+    "id": "endring2",
+    "name": "end ring 2",
+    "run": null,
+    "reference": {
+     "t_ms": 40930,
+     "target_ms": 39740
+    }
+   },
+   {
+    "id": "line",
+    "name": "lap 2 line",
+    "run": null,
+    "reference": {
+     "t_ms": 42180,
+     "target_ms": 40960
+    }
+   }
+  ],
+  "sections_version": 2,
+  "boundaries": [
+   {
+    "id": "platform",
+    "name": "platform CP",
+    "run": {
+     "position": [
+      112.51,
+      90.43,
+      523.12
+     ],
+     "velocity_ms": [
+      275.96,
+      -1.73,
+      -0.38
+     ],
+     "yaw_deg": -177.2,
+     "pitch_deg": -67.8,
+     "roll_deg": -96.7,
+     "wheels_on_ground": 0,
+     "brake": 1,
+     "t_ms": 31220,
+     "race_time_ms": 31220,
+     "speed_kmh": 993.5
+    },
+    "reference": {
+     "t_ms": 31380,
+     "target_ms": 30900
+    },
+    "time_delta_ms": -160,
+    "vs_target_ms": 320
+   },
+   {
+    "id": "ringC",
+    "name": "ring C (x 464)",
+    "run": null,
+    "reference": {
+     "t_ms": 32920,
+     "target_ms": 32250
+    }
+   },
+   {
+    "id": "road",
+    "name": "road CP",
+    "run": null,
+    "reference": {
+     "t_ms": 35000,
+     "target_ms": 34190
+    }
+   },
+   {
+    "id": "endring1",
+    "name": "end ring 1",
+    "run": null,
+    "reference": {
+     "t_ms": 39520,
+     "target_ms": 38330
+    }
+   },
+   {
+    "id": "endring2",
+    "name": "end ring 2",
+    "run": null,
+    "reference": {
+     "t_ms": 40930,
+     "target_ms": 39740
+    }
+   }
+  ],
+  "pedals": null,
+  "end_position": [
+   669.273,
+   24.029,
+   543.488
+  ],
+  "end_speed_kmh": 0.35,
+  "simulated_until_ms": 46990,
+  "furthest_boundary": "platform",
+  "waypoints": [
+   {
+    "id": "ring2exit",
+    "name": "after end ring 2 (lap 1)",
+    "before": "platform",
+    "run": {
+     "t_ms": 26369.5,
+     "position": [
+      216.98,
+      76.72,
+      89.95
+     ],
+     "miss_m": 0.99,
+     "side_m": -0.95,
+     "up_m": -0.28,
+     "velocity_ms": [
+      197.5,
+      -1.5,
+      6.9
+     ],
+     "velocity_error_ms": 22.7,
+     "speed_kmh": 711.4,
+     "yaw_deg": 90.5,
+     "pitch_deg": 42.9,
+     "roll_deg": 19.1,
+     "contact": "not required",
+     "good": true
+    },
+    "reference": {
+     "t_ms": 26400,
+     "target_ms": 26400
+    },
+    "time_delta_ms": -30.5,
+    "vs_target_ms": -30.5
+   },
+   {
+    "id": "uturn",
+    "name": "U-turn done (heading west past x 550)",
+    "before": "platform",
+    "run": {
+     "t_ms": 28177.8,
+     "position": [
+      550.0,
+      74.14,
+      73.87
+     ],
+     "miss_m": 1.13,
+     "side_m": -1.13,
+     "up_m": 0.04,
+     "velocity_ms": [
+      -259.5,
+      -0.4,
+      -45.0
+     ],
+     "velocity_error_ms": 6.5,
+     "speed_kmh": 948.1,
+     "yaw_deg": 30.1,
+     "pitch_deg": -89.7,
+     "roll_deg": 97.8,
+     "contact": "not required",
+     "good": true,
+     "since_line_ms": 487.8
+    },
+    "reference": {
+     "t_ms": 28540,
+     "target_ms": 28100
+    },
+    "time_delta_ms": -362.2,
+    "vs_target_ms": 77.8
+   },
+   {
+    "id": "launch",
+    "name": "arch launch (exit line)",
+    "before": "platform",
+    "run": {
+     "t_ms": 28301.2,
+     "position": [
+      520.24,
+      76.97,
+      77.34
+     ],
+     "miss_m": 1.74,
+     "side_m": 1.72,
+     "up_m": 0.27,
+     "velocity_ms": [
+      -229.8,
+      50.2,
+      145.0
+     ],
+     "velocity_error_ms": 8.9,
+     "speed_kmh": 994.8,
+     "yaw_deg": 156.7,
+     "pitch_deg": -86.1,
+     "roll_deg": 59.7,
+     "contact": "not required",
+     "good": true,
+     "since_line_ms": 611.2
+    },
+    "reference": {
+     "t_ms": 28660,
+     "target_ms": 28220
+    },
+    "time_delta_ms": -358.8,
+    "vs_target_ms": 81.2
+   },
+   {
+    "id": "clip",
+    "name": "after the sculpture clip",
+    "before": "platform",
+    "run": {
+     "t_ms": 28923.3,
+     "position": [
+      384.33,
+      100.83,
+      170.53
+     ],
+     "miss_m": 0.06,
+     "side_m": 0.04,
+     "up_m": 0.03,
+     "velocity_ms": [
+      -167.5,
+      15.3,
+      182.5
+     ],
+     "velocity_error_ms": 6.7,
+     "speed_kmh": 893.5,
+     "yaw_deg": 156.8,
+     "pitch_deg": -41.0,
+     "roll_deg": 19.5,
+     "contact": {
+      "t_ms": 28830.0,
+      "drop_kmh": 65.4,
+      "position": [
+       400.4,
+       99.7,
+       153.3
+      ]
+     },
+     "good": true,
+     "since_line_ms": 1233.3
+    },
+    "reference": {
+     "t_ms": 29300,
+     "target_ms": 28850
+    },
+    "time_delta_ms": -376.7,
+    "vs_target_ms": 73.3
+   },
+   {
+    "id": "deckexit",
+    "name": "off the platform deck (x 210)",
+    "before": "ringA",
+    "run": {
+     "t_ms": 31565.1,
+     "position": [
+      209.6,
+      89.32,
+      521.87
+     ],
+     "miss_m": 5.84,
+     "side_m": 1.73,
+     "up_m": -5.58,
+     "velocity_ms": [
+      267.2,
+      -4.7,
+      2.2
+     ],
+     "velocity_error_ms": 25.2,
+     "speed_kmh": 962.0,
+     "yaw_deg": 41.5,
+     "pitch_deg": -20.5,
+     "roll_deg": -50.9,
+     "contact": "not required",
+     "good": false,
+     "since_line_ms": 3875.1
+    },
+    "reference": {
+     "t_ms": 31768,
+     "target_ms": 31250
+    },
+    "time_delta_ms": -202.9,
+    "vs_target_ms": 315.1
+   },
+   {
+    "id": "ringCexit",
+    "name": "after ring C",
+    "before": "road",
+    "run": null,
+    "reference": {
+     "t_ms": 33040,
+     "target_ms": 32350
+    }
+   }
+  ],
+  "disqualified": "inputs differ from sculpture_prefix.txt at 25.21 s; they are fixed up to 28.77 s, the sculpture hit (work starts after it: human rule 2026-11-18)"
+ }
+}

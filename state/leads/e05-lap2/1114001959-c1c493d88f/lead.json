@@ -1,0 +1,317 @@
+{
+ "lead_id": "e05-lap2:1114001959-c1c493d88f",
+ "track": "e05-lap2",
+ "session": "W1114-000216",
+ "role": "worker",
+ "utc": "2026-11-14T00:19:59Z",
+ "parent": "e05-lap2:1114000905-f7ca6fbf6a",
+ "note": "W1114-000216 k3: from k1 via k2, inputs changed only in 27.62-28.27 (arch contact, kick, pad redirect). k2: lap 3's pre-clip state (43.20) at 28.72; k3: min over 28.70-28.90 of 3*|pos-(401,100.2,152.4)|+0.5*|v-(-163,18,184)|, kmh>860. Lap-3-like 54-tick Metal arch U-turn (-143 deg, 960->967). uturn GOOD 28.121, launch GOOD 28.241 (0.44 m, v err 3.7). No sculpture contact yet (clip plane 28.874, 3.95 m).",
+ "score": {
+  "track": "e05-lap2",
+  "kind": "lap",
+  "lap": 2,
+  "finished": false,
+  "race_time_ms": null,
+  "precise_time_ms": null,
+  "reference_time_ms": 42180,
+  "reference_precise_ms": 42180.0,
+  "goal_line_ms": 41660,
+  "previous_line_ms": 27690,
+  "respawns": 0,
+  "order": [],
+  "route": "standard",
+  "checkpoints": [
+   {
+    "id": "platform",
+    "name": "platform CP",
+    "run": null,
+    "reference": {
+     "t_ms": 31380,
+     "target_ms": 30900
+    }
+   },
+   {
+    "id": "ringA",
+    "name": "ring A (x 400)",
+    "run": null,
+    "reference": {
+     "t_ms": 32620,
+     "target_ms": 31990
+    }
+   },
+   {
+    "id": "ringB",
+    "name": "ring B (x 432)",
+    "run": null,
+    "reference": {
+     "t_ms": 32770,
+     "target_ms": 32120
+    }
+   },
+   {
+    "id": "ringC",
+    "name": "ring C (x 464)",
+    "run": null,
+    "reference": {
+     "t_ms": 32920,
+     "target_ms": 32250
+    }
+   },
+   {
+    "id": "road",
+    "name": "road CP",
+    "run": null,
+    "reference": {
+     "t_ms": 35000,
+     "target_ms": 34190
+    }
+   },
+   {
+    "id": "endring1",
+    "name": "end ring 1",
+    "run": null,
+    "reference": {
+     "t_ms": 39520,
+     "target_ms": 38330
+    }
+   },
+   {
+    "id": "endring2",
+    "name": "end ring 2",
+    "run": null,
+    "reference": {
+     "t_ms": 40930,
+     "target_ms": 39740
+    }
+   },
+   {
+    "id": "line",
+    "name": "lap 2 line",
+    "run": null,
+    "reference": {
+     "t_ms": 42180,
+     "target_ms": 40960
+    }
+   }
+  ],
+  "sections_version": 2,
+  "boundaries": [
+   {
+    "id": "platform",
+    "name": "platform CP",
+    "run": null,
+    "reference": {
+     "t_ms": 31380,
+     "target_ms": 30900
+    }
+   },
+   {
+    "id": "ringC",
+    "name": "ring C (x 464)",
+    "run": null,
+    "reference": {
+     "t_ms": 32920,
+     "target_ms": 32250
+    }
+   },
+   {
+    "id": "road",
+    "name": "road CP",
+    "run": null,
+    "reference": {
+     "t_ms": 35000,
+     "target_ms": 34190
+    }
+   },
+   {
+    "id": "endring1",
+    "name": "end ring 1",
+    "run": null,
+    "reference": {
+     "t_ms": 39520,
+     "target_ms": 38330
+    }
+   },
+   {
+    "id": "endring2",
+    "name": "end ring 2",
+    "run": null,
+    "reference": {
+     "t_ms": 40930,
+     "target_ms": 39740
+    }
+   }
+  ],
+  "pedals": null,
+  "end_position": [
+   -1107.196,
+   -14.977,
+   1104.228
+  ],
+  "end_speed_kmh": 38.42,
+  "simulated_until_ms": 46990,
+  "furthest_boundary": null,
+  "waypoints": [
+   {
+    "id": "ring2exit",
+    "name": "after end ring 2 (lap 1)",
+    "before": "platform",
+    "run": {
+     "t_ms": 26369.5,
+     "position": [
+      216.98,
+      76.72,
+      89.95
+     ],
+     "miss_m": 0.99,
+     "side_m": -0.95,
+     "up_m": -0.28,
+     "velocity_ms": [
+      197.5,
+      -1.5,
+      6.9
+     ],
+     "velocity_error_ms": 22.7,
+     "speed_kmh": 711.4,
+     "yaw_deg": 90.5,
+     "pitch_deg": 42.9,
+     "roll_deg": 19.1,
+     "contact": "not required",
+     "good": true
+    },
+    "reference": {
+     "t_ms": 26400,
+     "target_ms": 26400
+    },
+    "time_delta_ms": -30.5,
+    "vs_target_ms": -30.5
+   },
+   {
+    "id": "uturn",
+    "name": "U-turn done (heading west past x 550)",
+    "before": "platform",
+    "run": {
+     "t_ms": 28121.4,
+     "position": [
+      550.0,
+      74.46,
+      73.13
+     ],
+     "miss_m": 1.91,
+     "side_m": -1.87,
+     "up_m": 0.36,
+     "velocity_ms": [
+      -269.3,
+      1.4,
+      -14.6
+     ],
+     "velocity_error_ms": 37.2,
+     "speed_kmh": 971.1,
+     "yaw_deg": -83.5,
+     "pitch_deg": -83.9,
+     "roll_deg": -101.9,
+     "contact": "not required",
+     "good": true,
+     "since_line_ms": 431.4
+    },
+    "reference": {
+     "t_ms": 28540,
+     "target_ms": 28100
+    },
+    "time_delta_ms": -418.6,
+    "vs_target_ms": 21.4
+   },
+   {
+    "id": "launch",
+    "name": "arch launch (exit line)",
+    "before": "platform",
+    "run": {
+     "t_ms": 28241.5,
+     "position": [
+      519.45,
+      76.36,
+      76.13
+     ],
+     "miss_m": 0.44,
+     "side_m": 0.27,
+     "up_m": -0.34,
+     "velocity_ms": [
+      -219.0,
+      49.8,
+      147.2
+     ],
+     "velocity_error_ms": 3.7,
+     "speed_kmh": 966.8,
+     "yaw_deg": 33.6,
+     "pitch_deg": -76.7,
+     "roll_deg": 165.0,
+     "contact": "not required",
+     "good": true,
+     "since_line_ms": 551.5
+    },
+    "reference": {
+     "t_ms": 28660,
+     "target_ms": 28220
+    },
+    "time_delta_ms": -418.5,
+    "vs_target_ms": 21.5
+   },
+   {
+    "id": "clip",
+    "name": "after the sculpture clip",
+    "before": "platform",
+    "run": {
+     "t_ms": 28873.7,
+     "position": [
+      381.69,
+      102.42,
+      168.01
+     ],
+     "miss_m": 3.95,
+     "side_m": -3.61,
+     "up_m": 1.62,
+     "velocity_ms": [
+      -214.9,
+      33.2,
+      144.4
+     ],
+     "velocity_error_ms": 58.8,
+     "speed_kmh": 939.8,
+     "yaw_deg": 66.5,
+     "pitch_deg": 27.2,
+     "roll_deg": 147.1,
+     "contact": null,
+     "good": false,
+     "since_line_ms": 1183.7
+    },
+    "reference": {
+     "t_ms": 29300,
+     "target_ms": 28850
+    },
+    "time_delta_ms": -426.3,
+    "vs_target_ms": 23.7
+   },
+   {
+    "id": "deckexit",
+    "name": "off the platform deck (x 210)",
+    "before": "ringA",
+    "run": null,
+    "reference": {
+     "t_ms": 31768,
+     "target_ms": 31250
+    }
+   },
+   {
+    "id": "ringCexit",
+    "name": "after ring C",
+    "before": "road",
+    "run": null,
+    "reference": {
+     "t_ms": 33040,
+     "target_ms": 32350
+    }
+   }
+  ],
+  "disqualified": "inputs differ from sculpture_prefix.txt at 27.41 s; they are fixed up to 28.77 s, the sculpture hit (work starts after it: human rule 2026-11-18)"
+ }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "slug": "e05-lap2",
+  "name": "TMN E05-Endurance, lap 2 redo",
+  "reference_time_ms": 42180,
+  "author": "thoman, mufasa, Skycrafter, igntuL, charlie, vogtek, Jsap",
+  "active": true,
+  "kind": "lap",
+  "brief": "tracks/e05-lap2/brief.md",
+  "judge_brief": "tracks/e05-lap2/judge.md"
+ }
+]

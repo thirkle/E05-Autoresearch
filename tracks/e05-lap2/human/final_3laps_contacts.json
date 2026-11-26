@@ -1,0 +1,1062 @@
+[
+ {
+  "t0": 0.02,
+  "t1": 12.65,
+  "ticks": 1264,
+  "pos": [
+   484,
+   74,
+   80
+  ],
+  "v_in": 3,
+  "v_out": 563,
+  "turn_deg": -90,
+  "brake": 0.0,
+  "steer": 0.32,
+  "wheels": 4.0,
+  "pitch": 0,
+  "roll": 0,
+  "surface": "Asphalt on StadiumRoadMainStartFinishLine (y 73.3, slope 0)",
+  "cps": 0
+ },
+ {
+  "t0": 12.9,
+  "t1": 13.36,
+  "ticks": 46,
+  "pos": [
+   644,
+   75,
+   539
+  ],
+  "v_in": 558,
+  "v_out": 547,
+  "turn_deg": -3,
+  "brake": 0.0,
+  "steer": 0.68,
+  "wheels": 4.0,
+  "pitch": -6,
+  "roll": -4,
+  "surface": "Metal on StadiumRoadMainBiSlopeStart (y 74.9, slope 6)",
+  "cps": 0
+ },
+ {
+  "t0": 16.18,
+  "t1": 16.55,
+  "ticks": 35,
+  "pos": [
+   176,
+   90,
+   521
+  ],
+  "v_in": 505,
+  "v_out": 1000,
+  "turn_deg": 166,
+  "brake": 0.77,
+  "steer": 0.48,
+  "wheels": 2.0,
+  "pitch": -82,
+  "roll": 17,
+  "surface": "Asphalt on StadiumCircuitBase (y 88.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 16.64,
+  "t1": 17.06,
+  "ticks": 41,
+  "pos": [
+   140,
+   90,
+   541
+  ],
+  "v_in": 998,
+  "v_out": 1000,
+  "turn_deg": 8,
+  "brake": 0.29,
+  "steer": 0.71,
+  "wheels": 2.0,
+  "pitch": -89,
+  "roll": 140,
+  "surface": "Asphalt on StadiumCircuitBase (y 88.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 17.31,
+  "t1": 17.34,
+  "ticks": 4,
+  "pos": [
+   313,
+   89,
+   518
+  ],
+  "v_in": 993,
+  "v_out": 990,
+  "turn_deg": 0,
+  "brake": 0.5,
+  "steer": 0.25,
+  "wheels": 1.0,
+  "pitch": -13,
+  "roll": -14,
+  "surface": "Asphalt on StadiumCircuitBase (y 88.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 17.63,
+  "t1": 17.63,
+  "ticks": 1,
+  "pos": [
+   400,
+   86,
+   532
+  ],
+  "v_in": 983,
+  "v_out": 867,
+  "turn_deg": -18,
+  "brake": 0.0,
+  "steer": 0.83,
+  "wheels": 0.0,
+  "pitch": 28,
+  "roll": -17,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 4
+ },
+ {
+  "t0": 19.71,
+  "t1": 19.96,
+  "ticks": 25,
+  "pos": [
+   834,
+   10,
+   749
+  ],
+  "v_in": 843,
+  "v_out": 999,
+  "turn_deg": -65,
+  "brake": 0.72,
+  "steer": 0.82,
+  "wheels": 1.0,
+  "pitch": 41,
+  "roll": -37,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 20.07,
+  "t1": 20.32,
+  "ticks": 26,
+  "pos": [
+   873,
+   10,
+   817
+  ],
+  "v_in": 997,
+  "v_out": 999,
+  "turn_deg": -42,
+  "brake": 1.0,
+  "steer": 0.96,
+  "wheels": 1.0,
+  "pitch": -36,
+  "roll": -16,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 20.41,
+  "t1": 20.57,
+  "ticks": 17,
+  "pos": [
+   851,
+   10,
+   901
+  ],
+  "v_in": 997,
+  "v_out": 999,
+  "turn_deg": -44,
+  "brake": 1.0,
+  "steer": 0.88,
+  "wheels": 2.0,
+  "pitch": 14,
+  "roll": -15,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 4
+ },
+ {
+  "t0": 20.72,
+  "t1": 20.72,
+  "ticks": 1,
+  "pos": [
+   781,
+   23,
+   932
+  ],
+  "v_in": 992,
+  "v_out": 881,
+  "turn_deg": -2,
+  "brake": 1.0,
+  "steer": 1.0,
+  "wheels": 0.0,
+  "pitch": 73,
+  "roll": 159,
+  "surface": "Metal on StadiumRoadMainCheckpoint (y 25.3, slope 0)",
+  "cps": 5
+ },
+ {
+  "t0": 21.45,
+  "t1": 21.6,
+  "ticks": 16,
+  "pos": [
+   605,
+   11,
+   935
+  ],
+  "v_in": 866,
+  "v_out": 939,
+  "turn_deg": -30,
+  "brake": 1.0,
+  "steer": 0.77,
+  "wheels": 1.0,
+  "pitch": -71,
+  "roll": 102,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 5
+ },
+ {
+  "t0": 23.01,
+  "t1": 23.19,
+  "ticks": 19,
+  "pos": [
+   256,
+   11,
+   739
+  ],
+  "v_in": 901,
+  "v_out": 999,
+  "turn_deg": -37,
+  "brake": 0.53,
+  "steer": 0.72,
+  "wheels": 1.0,
+  "pitch": 47,
+  "roll": -43,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 5
+ },
+ {
+  "t0": 24.63,
+  "t1": 25.14,
+  "ticks": 52,
+  "pos": [
+   63,
+   48,
+   364
+  ],
+  "v_in": 945,
+  "v_out": 756,
+  "turn_deg": -12,
+  "brake": 0.31,
+  "steer": 0.49,
+  "wheels": 0.0,
+  "pitch": 78,
+  "roll": 133,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 6
+ },
+ {
+  "t0": 25.35,
+  "t1": 25.68,
+  "ticks": 32,
+  "pos": [
+   31,
+   26,
+   209
+  ],
+  "v_in": 754,
+  "v_out": 929,
+  "turn_deg": -65,
+  "brake": 1.0,
+  "steer": 0.44,
+  "wheels": 1.0,
+  "pitch": -82,
+  "roll": -7,
+  "surface": "Rubber on StadiumCircuitBorderStraight (y 24.0, slope 0)",
+  "cps": 6
+ },
+ {
+  "t0": 26.0,
+  "t1": 26.15,
+  "ticks": 16,
+  "pos": [
+   131,
+   35,
+   95
+  ],
+  "v_in": 917,
+  "v_out": 962,
+  "turn_deg": -28,
+  "brake": 1.0,
+  "steer": 0.41,
+  "wheels": 1.0,
+  "pitch": -33,
+  "roll": -60,
+  "surface": "Asphalt on StadiumCircuitSlopeStraight (y 33.7, slope 27)",
+  "cps": 6
+ },
+ {
+  "t0": 26.37,
+  "t1": 26.37,
+  "ticks": 1,
+  "pos": [
+   211,
+   77,
+   71
+  ],
+  "v_in": 948,
+  "v_out": 779,
+  "turn_deg": -13,
+  "brake": 1.0,
+  "steer": 1.0,
+  "wheels": 0.0,
+  "pitch": 39,
+  "roll": 145,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 7
+ },
+ {
+  "t0": 27.25,
+  "t1": 27.55,
+  "ticks": 29,
+  "pos": [
+   398,
+   74,
+   86
+  ],
+  "v_in": 760,
+  "v_out": 995,
+  "turn_deg": 21,
+  "brake": 1.0,
+  "steer": 0.59,
+  "wheels": 2.0,
+  "pitch": -75,
+  "roll": 103,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 7
+ },
+ {
+  "t0": 27.67,
+  "t1": 28.63,
+  "ticks": 95,
+  "pos": [
+   498,
+   75,
+   71
+  ],
+  "v_in": 991,
+  "v_out": 968,
+  "turn_deg": -163,
+  "brake": 0.36,
+  "steer": 0.6,
+  "wheels": 2.0,
+  "pitch": 27,
+  "roll": 40,
+  "surface": "Rubber on StadiumRoadMainStartFinishLine (y 78.5, slope 44)",
+  "cps": 7
+ },
+ {
+  "t0": 29.2,
+  "t1": 29.2,
+  "ticks": 1,
+  "pos": [
+   401,
+   100,
+   153
+  ],
+  "v_in": 944,
+  "v_out": 879,
+  "turn_deg": 13,
+  "brake": 0.0,
+  "steer": 0.0,
+  "wheels": 0.0,
+  "pitch": -44,
+  "roll": 117,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 7
+ },
+ {
+  "t0": 31.15,
+  "t1": 31.69,
+  "ticks": 49,
+  "pos": [
+   83,
+   90,
+   487
+  ],
+  "v_in": 834,
+  "v_out": 839,
+  "turn_deg": 138,
+  "brake": 0.98,
+  "steer": 0.48,
+  "wheels": 1.0,
+  "pitch": -83,
+  "roll": -57,
+  "surface": "Asphalt on StadiumCircuitBase (y 88.0, slope 0)",
+  "cps": 8
+ },
+ {
+  "t0": 32.39,
+  "t1": 32.53,
+  "ticks": 15,
+  "pos": [
+   352,
+   104,
+   536
+  ],
+  "v_in": 819,
+  "v_out": 779,
+  "turn_deg": 0,
+  "brake": 1.0,
+  "steer": 0.18,
+  "wheels": 0.0,
+  "pitch": -36,
+  "roll": 122,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 8
+ },
+ {
+  "t0": 32.91,
+  "t1": 32.93,
+  "ticks": 3,
+  "pos": [
+   464,
+   102,
+   527
+  ],
+  "v_in": 771,
+  "v_out": 950,
+  "turn_deg": -58,
+  "brake": 1.0,
+  "steer": 0.36,
+  "wheels": 1.0,
+  "pitch": -73,
+  "roll": 150,
+  "surface": "Metal on StadiumCheckpointRingV (y 99.5, slope 2)",
+  "cps": 11
+ },
+ {
+  "t0": 34.89,
+  "t1": 35.38,
+  "ticks": 50,
+  "pos": [
+   769,
+   27,
+   931
+  ],
+  "v_in": 921,
+  "v_out": 821,
+  "turn_deg": -139,
+  "brake": 0.32,
+  "steer": 0.26,
+  "wheels": 2.0,
+  "pitch": 2,
+  "roll": -16,
+  "surface": "Rubber on StadiumRoadMainCheckpoint (y 26.2, slope 48)",
+  "cps": 12
+ },
+ {
+  "t0": 36.52,
+  "t1": 36.55,
+  "ticks": 4,
+  "pos": [
+   465,
+   11,
+   865
+  ],
+  "v_in": 800,
+  "v_out": 1000,
+  "turn_deg": -27,
+  "brake": 1.0,
+  "steer": 0.32,
+  "wheels": 1.0,
+  "pitch": -86,
+  "roll": 52,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 12
+ },
+ {
+  "t0": 36.73,
+  "t1": 36.75,
+  "ticks": 3,
+  "pos": [
+   420,
+   11,
+   828
+  ],
+  "v_in": 995,
+  "v_out": 990,
+  "turn_deg": 0,
+  "brake": 1.0,
+  "steer": 0.53,
+  "wheels": 1.0,
+  "pitch": 46,
+  "roll": -59,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 12
+ },
+ {
+  "t0": 37.1,
+  "t1": 37.74,
+  "ticks": 64,
+  "pos": [
+   342,
+   11,
+   764
+  ],
+  "v_in": 980,
+  "v_out": 1000,
+  "turn_deg": 6,
+  "brake": 0.47,
+  "steer": 0.48,
+  "wheels": 2.0,
+  "pitch": -56,
+  "roll": -160,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 12
+ },
+ {
+  "t0": 37.98,
+  "t1": 38.09,
+  "ticks": 12,
+  "pos": [
+   130,
+   10,
+   691
+  ],
+  "v_in": 993,
+  "v_out": 999,
+  "turn_deg": -47,
+  "brake": 1.0,
+  "steer": 0.66,
+  "wheels": 1.0,
+  "pitch": 12,
+  "roll": -21,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 12
+ },
+ {
+  "t0": 39.03,
+  "t1": 39.04,
+  "ticks": 2,
+  "pos": [
+   63,
+   39,
+   424
+  ],
+  "v_in": 963,
+  "v_out": 931,
+  "turn_deg": -7,
+  "brake": 0.0,
+  "steer": 0.01,
+  "wheels": 1.0,
+  "pitch": -70,
+  "roll": -135,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 12
+ },
+ {
+  "t0": 39.37,
+  "t1": 39.37,
+  "ticks": 1,
+  "pos": [
+   59,
+   47,
+   338
+  ],
+  "v_in": 920,
+  "v_out": 850,
+  "turn_deg": -1,
+  "brake": 1.0,
+  "steer": 0.68,
+  "wheels": 0.0,
+  "pitch": 36,
+  "roll": -153,
+  "surface": "Metal on StadiumRoadMain (y 49.2, slope 1)",
+  "cps": 12
+ },
+ {
+  "t0": 39.53,
+  "t1": 39.53,
+  "ticks": 1,
+  "pos": [
+   58,
+   43,
+   300
+  ],
+  "v_in": 848,
+  "v_out": 838,
+  "turn_deg": 3,
+  "brake": 0.0,
+  "steer": 0.35,
+  "wheels": 0.0,
+  "pitch": 7,
+  "roll": 169,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 13
+ },
+ {
+  "t0": 40.07,
+  "t1": 40.09,
+  "ticks": 3,
+  "pos": [
+   49,
+   26,
+   176
+  ],
+  "v_in": 831,
+  "v_out": 939,
+  "turn_deg": -36,
+  "brake": 1.0,
+  "steer": 0.51,
+  "wheels": 1.0,
+  "pitch": -42,
+  "roll": -157,
+  "surface": "Asphalt on StadiumCircuitBase (y 24.0, slope 0)",
+  "cps": 13
+ },
+ {
+  "t0": 40.21,
+  "t1": 40.57,
+  "ticks": 37,
+  "pos": [
+   68,
+   26,
+   145
+  ],
+  "v_in": 936,
+  "v_out": 999,
+  "turn_deg": -61,
+  "brake": 1.0,
+  "steer": 0.57,
+  "wheels": 2.0,
+  "pitch": -45,
+  "roll": 131,
+  "surface": "Rubber on StadiumCircuitBorderCornerIn (y 24.0, slope 0)",
+  "cps": 13
+ },
+ {
+  "t0": 40.64,
+  "t1": 40.68,
+  "ticks": 5,
+  "pos": [
+   145,
+   41,
+   81
+  ],
+  "v_in": 995,
+  "v_out": 957,
+  "turn_deg": -1,
+  "brake": 1.0,
+  "steer": 0.23,
+  "wheels": 2.0,
+  "pitch": 32,
+  "roll": -37,
+  "surface": "Asphalt on StadiumCircuitSlopeStraight (y 40.5, slope 27)",
+  "cps": 13
+ },
+ {
+  "t0": 40.93,
+  "t1": 40.93,
+  "ticks": 1,
+  "pos": [
+   210,
+   81,
+   85
+  ],
+  "v_in": 939,
+  "v_out": 715,
+  "turn_deg": 12,
+  "brake": 0.0,
+  "steer": 0.9,
+  "wheels": 0.0,
+  "pitch": 85,
+  "roll": 3,
+  "surface": "Metal on StadiumCheckpointRingV (y 85.0, slope 21)",
+  "cps": 14
+ },
+ {
+  "t0": 41.58,
+  "t1": 41.61,
+  "ticks": 4,
+  "pos": [
+   336,
+   74,
+   65
+  ],
+  "v_in": 705,
+  "v_out": 1000,
+  "turn_deg": -11,
+  "brake": 1.0,
+  "steer": 0.39,
+  "wheels": 2.0,
+  "pitch": -88,
+  "roll": 98,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 14
+ },
+ {
+  "t0": 41.75,
+  "t1": 41.77,
+  "ticks": 3,
+  "pos": [
+   381,
+   74,
+   64
+  ],
+  "v_in": 996,
+  "v_out": 989,
+  "turn_deg": 0,
+  "brake": 1.0,
+  "steer": 0.71,
+  "wheels": 1.0,
+  "pitch": 52,
+  "roll": -43,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 14
+ },
+ {
+  "t0": 41.99,
+  "t1": 41.99,
+  "ticks": 1,
+  "pos": [
+   447,
+   74,
+   67
+  ],
+  "v_in": 983,
+  "v_out": 961,
+  "turn_deg": -3,
+  "brake": 1.0,
+  "steer": 0.53,
+  "wheels": 0.0,
+  "pitch": 28,
+  "roll": -157,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 14
+ },
+ {
+  "t0": 42.17,
+  "t1": 42.72,
+  "ticks": 56,
+  "pos": [
+   494,
+   77,
+   72
+  ],
+  "v_in": 956,
+  "v_out": 999,
+  "turn_deg": -142,
+  "brake": 0.84,
+  "steer": 0.57,
+  "wheels": 2.0,
+  "pitch": -21,
+  "roll": -150,
+  "surface": "Metal on StadiumRoadMainStartFinishLine (y 79.2, slope 25)",
+  "cps": 14
+ },
+ {
+  "t0": 43.26,
+  "t1": 43.26,
+  "ticks": 1,
+  "pos": [
+   400,
+   101,
+   154
+  ],
+  "v_in": 976,
+  "v_out": 889,
+  "turn_deg": 16,
+  "brake": 0.0,
+  "steer": 0.46,
+  "wheels": 0.0,
+  "pitch": -32,
+  "roll": 82,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 14
+ },
+ {
+  "t0": 45.24,
+  "t1": 45.56,
+  "ticks": 28,
+  "pos": [
+   87,
+   90,
+   508
+  ],
+  "v_in": 842,
+  "v_out": 955,
+  "turn_deg": 131,
+  "brake": 0.29,
+  "steer": 0.46,
+  "wheels": 2.0,
+  "pitch": -80,
+  "roll": -92,
+  "surface": "Asphalt on StadiumCircuitBase (y 88.0, slope 0)",
+  "cps": 15
+ },
+ {
+  "t0": 46.74,
+  "t1": 46.74,
+  "ticks": 1,
+  "pos": [
+   463,
+   102,
+   525
+  ],
+  "v_in": 918,
+  "v_out": 1000,
+  "turn_deg": -52,
+  "brake": 1.0,
+  "steer": 0.09,
+  "wheels": 0.0,
+  "pitch": 53,
+  "roll": -97,
+  "surface": "Metal on StadiumCheckpointRingV (y 99.9, slope 17)",
+  "cps": 17
+ },
+ {
+  "t0": 48.67,
+  "t1": 49.16,
+  "ticks": 50,
+  "pos": [
+   782,
+   29,
+   936
+  ],
+  "v_in": 968,
+  "v_out": 899,
+  "turn_deg": -162,
+  "brake": 0.22,
+  "steer": 0.13,
+  "wheels": 2.0,
+  "pitch": -3,
+  "roll": 73,
+  "surface": "Rubber on StadiumRoadMainCheckpoint (y 30.7, slope 44)",
+  "cps": 19
+ },
+ {
+  "t0": 50.26,
+  "t1": 50.32,
+  "ticks": 7,
+  "pos": [
+   491,
+   11,
+   747
+  ],
+  "v_in": 876,
+  "v_out": 1000,
+  "turn_deg": -5,
+  "brake": 1.0,
+  "steer": 0.81,
+  "wheels": 1.0,
+  "pitch": -78,
+  "roll": 47,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 19
+ },
+ {
+  "t0": 50.8,
+  "t1": 50.8,
+  "ticks": 1,
+  "pos": [
+   375,
+   10,
+   655
+  ],
+  "v_in": 987,
+  "v_out": 965,
+  "turn_deg": 0,
+  "brake": 0.0,
+  "steer": 0.0,
+  "wheels": 0.0,
+  "pitch": -21,
+  "roll": -174,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 19
+ },
+ {
+  "t0": 51.59,
+  "t1": 52.12,
+  "ticks": 51,
+  "pos": [
+   214,
+   11,
+   523
+  ],
+  "v_in": 943,
+  "v_out": 922,
+  "turn_deg": -29,
+  "brake": 0.55,
+  "steer": 0.55,
+  "wheels": 2.0,
+  "pitch": -84,
+  "roll": -30,
+  "surface": "Grass on StadiumGrass (y 9.0, slope 0)",
+  "cps": 19
+ },
+ {
+  "t0": 52.66,
+  "t1": 52.69,
+  "ticks": 4,
+  "pos": [
+   61,
+   47,
+   342
+  ],
+  "v_in": 896,
+  "v_out": 815,
+  "turn_deg": -6,
+  "brake": 0.0,
+  "steer": 0.41,
+  "wheels": 1.0,
+  "pitch": 57,
+  "roll": -92,
+  "surface": "Rubber on StadiumRoadMain (y 50.3, slope 23)",
+  "cps": 19
+ },
+ {
+  "t0": 53.22,
+  "t1": 53.55,
+  "ticks": 32,
+  "pos": [
+   27,
+   27,
+   221
+  ],
+  "v_in": 811,
+  "v_out": 1000,
+  "turn_deg": -69,
+  "brake": 0.97,
+  "steer": 0.31,
+  "wheels": 1.0,
+  "pitch": -73,
+  "roll": -155,
+  "surface": "Rubber on StadiumCircuitBorderStraight (y 24.8, slope 28)",
+  "cps": 20
+ },
+ {
+  "t0": 53.63,
+  "t1": 53.63,
+  "ticks": 1,
+  "pos": [
+   71,
+   26,
+   131
+  ],
+  "v_in": 998,
+  "v_out": 964,
+  "turn_deg": 0,
+  "brake": 1.0,
+  "steer": 0.0,
+  "wheels": 0.0,
+  "pitch": -70,
+  "roll": -166,
+  "surface": "Asphalt on StadiumCircuitBorderCornerIn (y 24.0, slope 0)",
+  "cps": 20
+ },
+ {
+  "t0": 53.9,
+  "t1": 53.93,
+  "ticks": 4,
+  "pos": [
+   128,
+   34,
+   88
+  ],
+  "v_in": 954,
+  "v_out": 999,
+  "turn_deg": -38,
+  "brake": 1.0,
+  "steer": 0.77,
+  "wheels": 2.0,
+  "pitch": -39,
+  "roll": -51,
+  "surface": "Asphalt on StadiumCircuitSlopeStraight (y 32.2, slope 27)",
+  "cps": 20
+ },
+ {
+  "t0": 54.01,
+  "t1": 54.11,
+  "ticks": 7,
+  "pos": [
+   155,
+   46,
+   86
+  ],
+  "v_in": 995,
+  "v_out": 959,
+  "turn_deg": -1,
+  "brake": 0.14,
+  "steer": 0.45,
+  "wheels": 1.0,
+  "pitch": 33,
+  "roll": -1,
+  "surface": "Asphalt on StadiumCircuitSlopeStraight (y 45.3, slope 27)",
+  "cps": 20
+ },
+ {
+  "t0": 54.24,
+  "t1": 54.24,
+  "ticks": 1,
+  "pos": [
+   208,
+   77,
+   89
+  ],
+  "v_in": 950,
+  "v_out": 631,
+  "turn_deg": 2,
+  "brake": 0.0,
+  "steer": 0.72,
+  "wheels": 0.0,
+  "pitch": 83,
+  "roll": -52,
+  "surface": "nothing within 4 m below (wall/side contact?)",
+  "cps": 21
+ },
+ {
+  "t0": 54.71,
+  "t1": 54.73,
+  "ticks": 3,
+  "pos": [
+   289,
+   74,
+   91
+  ],
+  "v_in": 624,
+  "v_out": 1000,
+  "turn_deg": 3,
+  "brake": 1.0,
+  "steer": 0.16,
+  "wheels": 1.0,
+  "pitch": -88,
+  "roll": 49,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 21
+ },
+ {
+  "t0": 54.93,
+  "t1": 55.37,
+  "ticks": 45,
+  "pos": [
+   348,
+   73,
+   88
+  ],
+  "v_in": 995,
+  "v_out": 982,
+  "turn_deg": -1,
+  "brake": 0.0,
+  "steer": 0.78,
+  "wheels": 2.0,
+  "pitch": 17,
+  "roll": -26,
+  "surface": "Asphalt on StadiumCircuitBase (y 72.0, slope 0)",
+  "cps": 21
+ }
+]

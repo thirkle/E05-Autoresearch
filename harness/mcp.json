@@ -1,0 +1,8 @@
+{
+ "mcpServers": {
+  "forevertas": {
+   "command": "~\\AppData\\Local\\Programs\\ForeverTAS_Custom\\app\\forevertas-mcp.exe",
+   "args": []
+  }
+ }
+}

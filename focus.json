@@ -1,0 +1,1085 @@
+{
+ "e05-lap2": {
+  "through": "finish",
+  "anchor": "e05-lap2:1126034134-88e813506e",
+  "anchors": [
+   "e05-lap2:1126034134-88e813506e",
+   "e05-lap2:1125115936-1a2f2839bb",
+   "e05-lap2:1125021056-985cdefcbe"
+  ],
+  "since": "2026-11-26T03:55:12Z",
+  "converged": {
+   "finish": {
+    "utc": "2026-11-26T17:21:38Z",
+    "session": "human",
+    "reason": "Human 2026-11-26: accepted. Line 41.07 (ab1e/88e8): lap 2 in 13.38 s (lap-1 line 27.69), 1.11 s under the human lap 2 (14.49), 0.11 s off lap-3 pace. The lap-2 redo is done; it is the blueprint for the remaining noseboosted laps."
+   }
+  },
+  "history": [
+   {
+    "utc": "2026-11-10T18:07:49Z",
+    "session": "human",
+    "from": null,
+    "to": "platform",
+    "anchor": null,
+    "anchors": [],
+    "reason": "Human: start. First focus is the platform CP (human 31.38, target 30.90); inputs are free from 26.20 s."
+   },
+   {
+    "utc": "2026-11-12T16:28:30Z",
+    "session": "J1112-162756",
+    "from": "platform",
+    "to": "road",
+    "anchor": "e05-lap2:1111005807-a2aa80f20e",
+    "anchors": [
+     "e05-lap2:1111005807-a2aa80f20e"
+    ],
+    "reason": "Four-session rule: 20 worker sessions without a 0.02 s platform gain; the human arrival a2aa (31.38, 996 km/h) is carried to road 34.99. Only carriable platform arrival (0137 stays on the deck, 2683 hits the gate post). Road sector human 3.61 vs lap-3 3.29."
+   },
+   {
+    "utc": "2026-11-12T18:03:01Z",
+    "session": "human",
+    "from": "road",
+    "to": "platform",
+    "anchor": null,
+    "anchors": [],
+    "reason": "Human: back to the platform and its set-up (lap-1 ending, arch U-turn, sculpture clip). The four-session rule is abolished: work continues until the platform is within 0.10 s of lap 3's pace (30.90, so 31.00 or earlier) and carried to the road CP."
+   },
+   {
+    "utc": "2026-11-14T03:05:02Z",
+    "session": "J1114-030427",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114025332-05f039a665",
+    "anchors": [
+     "e05-lap2:1114025332-05f039a665",
+     "e05-lap2:1114023909-a2aca503f9",
+     "e05-lap2:1111005807-a2aa80f20e"
+    ],
+    "reason": "Goal not met: e8 reaches platform 31.00 at 999 km/h but not yet carried to road CP (scrape + hit, no ring A). Stay on platform; carry e8 on."
+   },
+   {
+    "utc": "2026-11-14T03:41:25Z",
+    "session": "J1114-034050",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114032028-ee334009c9",
+    "anchors": [
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9",
+     "e05-lap2:1111005807-a2aa80f20e"
+    ],
+    "reason": "goal not met: platform 31.00 (f3/e8) reaches rings A/B/C 0.36 s ahead but not the road CP; f3 replaces e8 as main (same platform arrival, carried further)"
+   },
+   {
+    "utc": "2026-11-14T04:19:46Z",
+    "session": "J1114-041901",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114041214-9316246aa9",
+    "anchors": [
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9"
+    ],
+    "reason": "goal not met: platform 30.97 (r3) but no arrival yet carried to the road CP; r3 on lap 3's ring-C line at speed, needs the ring-C touch"
+   },
+   {
+    "utc": "2026-11-14T04:57:58Z",
+    "session": "J1114-045726",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114041214-9316246aa9",
+    "anchors": [
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9"
+    ],
+    "reason": "goal not met: no arrival <=31.00 carried to road. r3 stays main (lap-3 line at ring C, untouched); s1/s7 touches lose 270-340 km/h."
+   },
+   {
+    "utc": "2026-11-14T05:37:36Z",
+    "session": "J1114-053702",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114041214-9316246aa9",
+    "anchors": [
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9"
+    ],
+    "reason": "Platform 30.97 (goal 30.90, within 0.10) but no arrival carried to the road CP: ring C still untouched or touched with speed loss. Stay."
+   },
+   {
+    "utc": "2026-11-14T06:13:43Z",
+    "session": "J1114-061303",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114041214-9316246aa9",
+    "anchors": [
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9"
+    ],
+    "reason": "Goal not met: best platform 30.97 not yet carried to road CP; u4 touch still high and too slow."
+   },
+   {
+    "utc": "2026-11-14T06:50:22Z",
+    "session": "J1114-064934",
+    "from": "platform",
+    "to": "platform",
+    "anchor": "e05-lap2:1114041214-9316246aa9",
+    "anchors": [
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1114032028-ee334009c9",
+     "e05-lap2:1114023909-a2aca503f9"
+    ],
+    "reason": "Goal not met: no arrival <=31.00 carried to road CP; r3 line still has no lap-3 ring-C touch."
+   },
+   {
+    "utc": "2026-11-14T07:26:40Z",
+    "session": "J1114-072607",
+    "from": "platform",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1111005807-a2aa80f20e"
+    ],
+    "reason": "Step 6 met: 6929 arrives platform 30.97 (<=31.00) and reaches road CP. Road target 34.19 (30.97+3.23 ~ table). Main: 6929 (r3/s1 line, road 35.46, poor arrival); 9316 r3 platform base for alternative ring-C exits; a2aa human refit road 34.99 as fallback arrival."
+   },
+   {
+    "utc": "2026-11-14T11:46:49Z",
+    "session": "J1114-114603",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114041214-9316246aa9",
+     "e05-lap2:1111005807-a2aa80f20e"
+    ],
+    "reason": "Road goal not met (best 34.99 vs 34.19). Human line exhausted; next: a7 ring-B touch + ring-C turn, then lap-3 arch arrival family."
+   },
+   {
+    "utc": "2026-11-14T15:31:00Z",
+    "session": "J1114-153024",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114041214-9316246aa9"
+    ],
+    "reason": "Road goal not met (best 34.99, target 34.19). s7 c94a added as the second anchor: lap 3 yaw at the platform, an arrival unlike r3's. a2aa dropped as an anchor because it is dead past the road (it stays on the frontier)."
+   },
+   {
+    "utc": "2026-11-14T16:09:19Z",
+    "session": "J1114-160841",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114041214-9316246aa9"
+    ],
+    "reason": "Focus stays: no platform arrival <=31.00 carried to road CP beyond 6929 (road 35.46, +1.27). Family 2 (s7/a8) lands 31.04-31.13 at 820-983 km/h but has not yet reached ring A; keep it as the second anchor."
+   },
+   {
+    "utc": "2026-11-14T16:09:26Z",
+    "session": "J1114-160841",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114160824-ff2f8ddb3f"
+    ],
+    "reason": "Focus stays (goal: platform <=31.00 carried to road; only 6929 has done it, road 35.46). Anchors: 6929 (family 1, 30.97, carried to road), s7 (46-deg kick, 31.04), a8 (75-deg kick, 31.13 at 983 km/h, lifts off toward ring A, replaces r3 which shares 6929's line)."
+   },
+   {
+    "utc": "2026-11-14T16:46:31Z",
+    "session": "J1114-164558",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114160824-ff2f8ddb3f"
+    ],
+    "reason": "J1114-164558: goal not met (best road 34.99 a2aa, +0.80); b6 near-miss does not beat a8; anchors unchanged"
+   },
+   {
+    "utc": "2026-11-14T17:23:26Z",
+    "session": "J1114-172248",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114165248-e2bebd6c07"
+    ],
+    "reason": "Road goal 34.19 not met (best 34.99 a2aa). c1 e2bd replaces a8 as third anchor: same a8 line, now clears ring A and passes the rings 0.31 s ahead."
+   },
+   {
+    "utc": "2026-11-14T18:00:32Z",
+    "session": "J1114-175951",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114175034-354edb4013"
+    ],
+    "reason": "Road goal not met (best 34.99, target 34.19). d1 replaces c1 as the family-2 anchor: same line, ring C at 823 km/h with gas held."
+   },
+   {
+    "utc": "2026-11-14T19:52:05Z",
+    "session": "J1114-195122",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "J1114-195122: goal not met (best road 34.99, target 34.19, nothing carried to end ring 1). Third anchor d1 replaced by its descendant g8 (road 35.05, 776 km/h, nose-level, a different arrival)."
+   },
+   {
+    "utc": "2026-11-15T05:12:36Z",
+    "session": "J1115-051208",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1114072112-6929ffe4e3",
+    "anchors": [
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114153002-c94a48923f",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "J1115-051208: best road 34.93 vs target 34.19 (+0.74), not within 0.10; stays. x8 shows the w5 west U-turn carries to ER1 (39.44) but the road gap is upstream."
+   },
+   {
+    "utc": "2026-11-16T10:41:32Z",
+    "session": "J1116-104047",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1116103835-e90baa692d",
+    "anchors": [
+     "e05-lap2:1116103835-e90baa692d",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Platform goal met by k8 (30.89, -0.49) and carried to ring B (-0.39); road not yet reached (best 34.93 vs target 34.19). k8 main; 6929 and 9ff0 kept as different arrivals."
+   },
+   {
+    "utc": "2026-11-16T11:18:51Z",
+    "session": "J1116-111818",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1116111227-d57132da58",
+    "anchors": [
+     "e05-lap2:1116111227-d57132da58",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Road goal 34.18 not met (best 34.93). a2 replaces k8 as main (same platform 30.89, carried to ring C 32.49); 6929, 9ff0 kept as alternatives."
+   },
+   {
+    "utc": "2026-11-16T11:55:36Z",
+    "session": "J1116-115504",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1116111227-d57132da58",
+    "anchors": [
+     "e05-lap2:1116111227-d57132da58",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "J1116-115504: road goal (34.19/34.18) not met; W1116-111914 r2/r5 no new CP. Anchors unchanged; r5 is the ring-A near-miss base."
+   },
+   {
+    "utc": "2026-11-17T12:02:21Z",
+    "session": "J1117-120151",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117115222-c590f229b0",
+    "anchors": [
+     "e05-lap2:1117115222-c590f229b0",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "c2 replaces d57a as main: same a2 line to the platform but lap-3 deck turn, deckexit GOOD, rings on lap-3 pace; road not reached yet, so focus stays road"
+   },
+   {
+    "utc": "2026-11-17T12:40:41Z",
+    "session": "J1117-124010",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117124002-949daf1ba7",
+    "anchors": [
+     "e05-lap2:1117124002-949daf1ba7",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Road goal not met (best 34.93, target 34.19). d4 is main: lap-3 ring line, z 524.5 at ring C; needs the ring-C nosebug and then the block U-turn"
+   },
+   {
+    "utc": "2026-11-17T13:17:21Z",
+    "session": "J1117-131658",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117124002-949daf1ba7",
+    "anchors": [
+     "e05-lap2:1117124002-949daf1ba7",
+     "e05-lap2:1114072112-6929ffe4e3",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Road goal not met (best 34.93, target 34.19); d4 line has not reached the road; ring-C nosebug still missing."
+   },
+   {
+    "utc": "2026-11-17T13:55:26Z",
+    "session": "J1117-135451",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117134903-b7fbbff445",
+    "anchors": [
+     "e05-lap2:1117134903-b7fbbff445",
+     "e05-lap2:1117124002-949daf1ba7",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Focus stays road: no new road arrival. p8 now main (lap 3's deck slide + bump, best deckexit, ring C at lap 3's height); d4 the higher-deck alternative; g8 the carried human-line arrival."
+   },
+   {
+    "utc": "2026-11-17T14:31:43Z",
+    "session": "J1117-143120",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117134903-b7fbbff445",
+    "anchors": [
+     "e05-lap2:1117134903-b7fbbff445",
+     "e05-lap2:1117124002-949daf1ba7",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "road not met (best 34.93, nothing new past ring C); ring-C attitude pinned in deck windows; keep p8 main, a4 d6a9 is the best pre-touch base"
+   },
+   {
+    "utc": "2026-11-17T15:19:36Z",
+    "session": "J1117-151840",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1117145903-375213b41e",
+    "anchors": [
+     "e05-lap2:1117145903-375213b41e",
+     "e05-lap2:1117124002-949daf1ba7",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Road goal not met (best 34.93, target 34.19). s3 375 is the first ring-C touch on the p8 line (main); d4 949d and g8 9ff0 keep different arrivals. p8 b7fb is s3's ancestor line."
+   },
+   {
+    "utc": "2026-11-18T00:18:48Z",
+    "session": "J1118-001812",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118000457-59d84bcbd7",
+    "anchors": [
+     "e05-lap2:1118000457-59d84bcbd7",
+     "e05-lap2:1117145903-375213b41e",
+     "e05-lap2:1114194907-9ff083a894"
+    ],
+    "reason": "Road focus stays: no road arrival within 0.10 s of 34.19 yet. e4 is the first nosebug at ring C on the d4 line (ringCexit 32.39, 0.65 s ahead of the human) but heading 49 deg and not carried. s3 bounce line and 9ff0 stay as alternatives."
+   },
+   {
+    "utc": "2026-11-18T04:12:01Z",
+    "session": "J1118-041129",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118040135-f1839cdfb5",
+    "anchors": [
+     "e05-lap2:1118040135-f1839cdfb5",
+     "e05-lap2:1115042501-0689d832a6",
+     "e05-lap2:1117145903-375213b41e"
+    ],
+    "reason": "Road 34.65 (f183) is 0.46 s off target 34.19 and not carried to ER1: focus stays road. Anchors: f183 (36-deg ring-C exit, 34.65 at 500), w5 0689 (west block U-turn, 34.98 -> ER1 39.34), s3 375 (ring-C bounce line)."
+   },
+   {
+    "utc": "2026-11-18T04:50:38Z",
+    "session": "J1118-045009",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118044319-6d4603056a",
+    "anchors": [
+     "e05-lap2:1118044319-6d4603056a",
+     "e05-lap2:1115042501-0689d832a6",
+     "e05-lap2:1117145903-375213b41e"
+    ],
+    "reason": "Road best 34.49 (e1), target 34.19 (+0.30), not within 0.10 and not carried to ER1. Focus stays road; e1 main (fast heading-36 ring-C line), w5 (carried to ER1 39.34), s3."
+   },
+   {
+    "utc": "2026-11-18T05:28:53Z",
+    "session": "J1118-052820",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118044319-6d4603056a",
+    "anchors": [
+     "e05-lap2:1118044319-6d4603056a",
+     "e05-lap2:1115042501-0689d832a6",
+     "e05-lap2:1117145903-375213b41e"
+    ],
+    "reason": "road goal 34.19 not met: best 34.49 (+0.30), not carried to ER1. Anchors unchanged; f1 f63c is e1's same-arrival faster sibling."
+   },
+   {
+    "utc": "2026-11-18T06:43:34Z",
+    "session": "J1118-064228",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1115042501-0689d832a6",
+    "anchors": [
+     "e05-lap2:1115042501-0689d832a6",
+     "e05-lap2:1118044319-6d4603056a",
+     "e05-lap2:1117145903-375213b41e"
+    ],
+    "reason": "J1118-064228: stays road (best 34.49 vs target 34.19, not carried to ER1). w5 0689 made main: the only road arrival carried to ER1 (39.34). e1 kept second: four sessions, no ER1 carry; its arrival heads east before the block U-turn."
+   },
+   {
+    "utc": "2026-11-18T18:34:55Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118044319-6d4603056a",
+    "anchors": [
+     "e05-lap2:1118044319-6d4603056a",
+     "e05-lap2:1118052431-f63c811048",
+     "e05-lap2:1118051258-77d488b521"
+    ],
+    "reason": "Human: the 34.49 family is the base. Its U-turn, launch and sculpture clip (28.87) are good and on target (platform 30.89); keep them. Work from the sculpture hit on: the platform landing, the deck exit (e1 3.38 m off) and ring C to the road (e1 2.18 s, lap-3 pace 1.94). No rotation back to the lap-1 ending, U-turn or launch while the focus is road."
+   },
+   {
+    "utc": "2026-11-18T23:33:59Z",
+    "session": "J1118-233325",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118233047-8b97805a95",
+    "anchors": [
+     "e05-lap2:1118233047-8b97805a95",
+     "e05-lap2:1118232355-5bf691b998",
+     "e05-lap2:1118044319-6d4603056a"
+    ],
+    "reason": "J1118-233325: road stays (34.49/34.50, goal 34.19, no ER1 carry). Anchors within the 34.49 family, different arrivals: w4 8b97 westbound U-turn exit 863 (main), r8 5bf6 eastbound 885, e1 6d46 eastbound 810."
+   },
+   {
+    "utc": "2026-11-19T00:26:34Z",
+    "session": "J1119-002558",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118233047-8b97805a95",
+    "anchors": [
+     "e05-lap2:1118233047-8b97805a95",
+     "e05-lap2:1118232355-5bf691b998",
+     "e05-lap2:1118044319-6d4603056a"
+    ],
+    "reason": "Road best 34.49 vs goal 34.19, no carry to ER1 by 39.19; stays. w4 main (same spot/direction as lap 3 at 48.60, attitude work from its child a6)."
+   },
+   {
+    "utc": "2026-11-19T06:41:07Z",
+    "session": "J1119-064019",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1118233047-8b97805a95",
+    "anchors": [
+     "e05-lap2:1118233047-8b97805a95",
+     "e05-lap2:1118232355-5bf691b998",
+     "e05-lap2:1118044319-6d4603056a"
+    ],
+    "reason": "Stays road: no arrival carried to ER1. Rings line exhausted; next sessions take w4's westbound flight and the human lap 2's road-CP contact."
+   },
+   {
+    "utc": "2026-11-19T12:31:09Z",
+    "session": "J1119-123038",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119123022-1ea468028a",
+    "anchors": [
+     "e05-lap2:1119123022-1ea468028a",
+     "e05-lap2:1118232355-5bf691b998"
+    ],
+    "reason": "J1119-123038: focus stays road (no arrival carried to ER1 by 39.19). Main anchor p2 (a6 child, human lap 2 border slide now nose-down, road 34.50); r8 second (lap 3 block spot, 885 km/h). w4 dropped: its kick is rigid and flies off the map."
+   },
+   {
+    "utc": "2026-11-19T13:24:35Z",
+    "session": "J1119-132406",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119131549-6bb71465df",
+    "anchors": [
+     "e05-lap2:1119131549-6bb71465df",
+     "e05-lap2:1119132353-40fbf37237",
+     "e05-lap2:1118232355-5bf691b998"
+    ],
+    "reason": "stays road: no arrival carried to ER1. s8 6bb7 has the human lap 2's border noseboost 0.46 s early but stops at 34.66; s11 40fb keeps the boost heading SSE; r8 5bf6 lap 3's block spot."
+   },
+   {
+    "utc": "2026-11-19T14:17:01Z",
+    "session": "J1119-141633",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119141257-12bf3680ba",
+    "anchors": [
+     "e05-lap2:1119141257-12bf3680ba",
+     "e05-lap2:1119135942-9e412bd94b",
+     "e05-lap2:1119131549-6bb71465df"
+    ],
+    "reason": "road stays: no arrival carried to ER1 (needs 39.19). a6 reaches the human's grass spot at 36.45 but lands flat; a5 westward high flight; s8 base boost"
+   },
+   {
+    "utc": "2026-11-19T15:09:13Z",
+    "session": "J1119-150845",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119141257-12bf3680ba",
+    "anchors": [
+     "e05-lap2:1119141257-12bf3680ba",
+     "e05-lap2:1119150235-37a5050245",
+     "e05-lap2:1119131549-6bb71465df"
+    ],
+    "reason": "Stays road: nothing has reached ER1 (needs 39.19 or earlier). d1 37a5 replaces a5 9e41 as the westward-flight anchor (earlier grass landing on the human line, needs nose-down)."
+   },
+   {
+    "utc": "2026-11-19T16:54:25Z",
+    "session": "J1119-165401",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119164849-adf72a4531",
+    "anchors": [
+     "e05-lap2:1119164849-adf72a4531",
+     "e05-lap2:1119141257-12bf3680ba",
+     "e05-lap2:1119131549-6bb71465df"
+    ],
+    "reason": "Road not met (34.49 vs 34.19), nothing reached ER1. b9 adf7 main: human-like 2nd grass kick 38.00 at 934, needs vy +40 for ER1. a6 12bf SW grass carry, s8 6bb7 border noseboost base."
+   },
+   {
+    "utc": "2026-11-19T17:46:36Z",
+    "session": "J1119-174614",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1119164849-adf72a4531",
+    "anchors": [
+     "e05-lap2:1119164849-adf72a4531",
+     "e05-lap2:1119172411-1ebb52b3e6",
+     "e05-lap2:1119141257-12bf3680ba"
+    ],
+    "reason": "No ER1 arrival yet. b9 main (human-like 38.00 grass kick); c4 new 2nd (lap-3 post-block line, blocked by obstacle at 35.95); a6 3rd."
+   },
+   {
+    "utc": "2026-11-19T19:12:29Z",
+    "session": "human",
+    "from": "road",
+    "to": "ringC",
+    "anchor": "e05-lap2:1118134633-58c39fdce9",
+    "anchors": [
+     "e05-lap2:1118134633-58c39fdce9",
+     "e05-lap2:1118123843-488c2c4ba6",
+     "e05-lap2:1118123842-d1cfcf507c"
+    ],
+    "reason": "Human, 2026-11-19: back to the platform landing and deck exit. Focus is ring C (ring 3) at low 32.2x (32.23 or earlier), with accelerate held at every tick from the deck-exit crossing on: any run that releases it there is disqualified (lap.json hold_accelerate_after; 139 leads, incl. the road anchors adf7/1ebb/12bf). Anchors are legal leads: a2 58c3 (ring C 32.24 with a touch, 996 km/h after), 488c (human base: e1 + accelerate from 30.92, clean ring-C pass 32.24 at 872), d1cf (deckexit GOOD 2.5 m, rings A 31.99 / B 32.23, no ring C)."
+   },
+   {
+    "utc": "2026-11-19T19:31:48Z",
+    "session": "human",
+    "from": "ringC",
+    "to": "ringC",
+    "anchor": "e05-lap2:1119193101-e1564c4fd1",
+    "anchors": [
+     "e05-lap2:1119193101-e1564c4fd1",
+     "e05-lap2:1119193136-470ef444e1",
+     "e05-lap2:1118134633-58c39fdce9"
+    ],
+    "reason": "Human, 2026-11-19 (later): leads that released accelerate only after ring C are made legal (accelerate held from their deck exit; same run through ring C; 40 new leads, parent = the original). ea09 made legal, e156, reaches ring C at 32.20 (958 km/h) and is the main anchor; 470e is e156 with steer 0 and accelerate held from the deck exit (still rings 31.96/32.08/32.20, a clean base); a2 58c3 (ring C 32.24 with a touch, heading 46) stays as the third. Ring C 32.20 meets the goal (32.23 or earlier); the focus moves on to the road once a legal ring C at 32.23 or earlier is carried legally to the road CP by 35.00."
+   },
+   {
+    "utc": "2026-11-20T03:35:14Z",
+    "session": "J1120-033438",
+    "from": "ringC",
+    "to": "ringC",
+    "anchor": "e05-lap2:1119193101-e1564c4fd1",
+    "anchors": [
+     "e05-lap2:1119193101-e1564c4fd1",
+     "e05-lap2:1120032857-81951656ec",
+     "e05-lap2:1118134633-58c39fdce9"
+    ],
+    "reason": "Ring C goal met (32.20) but no legal run reaches the road CP by 35.00; no move. 8195 replaces 470e: lowest clean pass (y 100.5, z 530, 959), best base for a touch."
+   },
+   {
+    "utc": "2026-11-20T04:26:41Z",
+    "session": "J1120-042618",
+    "from": "ringC",
+    "to": "ringC",
+    "anchor": "e05-lap2:1120041600-a6ede56a3d",
+    "anchors": [
+     "e05-lap2:1120041600-a6ede56a3d",
+     "e05-lap2:1119193101-e1564c4fd1",
+     "e05-lap2:1118134633-58c39fdce9"
+    ],
+    "reason": "ring C goal met at 32.20 but no legal road CP; a6ed touches at lap 3's spot (south, z 524), e156 clean pass, 58c3 touch line to grass"
+   },
+   {
+    "utc": "2026-11-20T09:19:59Z",
+    "session": "human",
+    "from": "ringC",
+    "to": "ringC",
+    "anchor": "e05-lap2:1120041600-a6ede56a3d",
+    "anchors": [
+     "e05-lap2:1120041600-a6ede56a3d",
+     "e05-lap2:1119193101-e1564c4fd1",
+     "e05-lap2:1118134633-58c39fdce9"
+    ],
+    "reason": "Human, 2026-11-20, answering the stall (10 sessions without a legal gain): interim carry target. While the focus is ringC, a legal ring C at 32.23 or earlier whose run crosses ringCexit GOOD (within 3 m and 20 m/s of lap 3's exit, 900+ km/h) by 32.45 moves the focus on to the road (lap.json interim_carry). A new best GOOD crossing counts as a gain. Anchors unchanged."
+   },
+   {
+    "utc": "2026-11-20T18:58:02Z",
+    "session": "human",
+    "from": "ringC",
+    "to": "ringC",
+    "anchor": "e05-lap2:1120041600-a6ede56a3d",
+    "anchors": [
+     "e05-lap2:1120041600-a6ede56a3d",
+     "e05-lap2:1119193101-e1564c4fd1",
+     "e05-lap2:1118134633-58c39fdce9"
+    ],
+    "reason": "Human, 2026-11-20 19:00, answering the second stall: option (a). The interim target's ring-C time is relaxed to 32.24 or earlier (a boost touch at lap 3's spot costs the tick that makes 32.23); ringCexit GOOD by 32.45 still moves the focus on. The stall check now also counts a nearer ringCexit near-miss as a gain. Kaggle GPUs back on from tonight. Anchors unchanged; e240 (ringCexit 1.02 of the GOOD limit) is the best base for the target."
+   },
+   {
+    "utc": "2026-11-21T01:10:18Z",
+    "session": "J1121-010945",
+    "from": "ringC",
+    "to": "road",
+    "anchor": "e05-lap2:1121010359-007333fff0",
+    "anchors": [
+     "e05-lap2:1121010359-007333fff0",
+     "e05-lap2:1121004301-379cef3957"
+    ],
+    "reason": "ringC goal met under step 6: 0073 ring C 32.24 (goal 32.25, within 0.10) carried legally to road 34.70, earlier than human 35.00 and the best legal road time. Road section must recover the 0.38 s lost after ring C (536 km/h slide); focus moves back to ringC if no anchor carries to endring1"
+   },
+   {
+    "utc": "2026-11-21T02:01:44Z",
+    "session": "J1121-020122",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121015753-181f0ad19c",
+    "anchors": [
+     "e05-lap2:1121015753-181f0ad19c",
+     "e05-lap2:1121010359-007333fff0"
+    ],
+    "reason": "keep road: no road arrival carried to end ring 1 yet. 181f (SW, noseboost shown in 351a) main; 0073 (W) fallback. Stall 1/8."
+   },
+   {
+    "utc": "2026-11-21T02:56:12Z",
+    "session": "J1121-025541",
+    "from": "road",
+    "to": "ringC",
+    "anchor": "e05-lap2:1120155516-e240dcc71a",
+    "anchors": [
+     "e05-lap2:1120155516-e240dcc71a",
+     "e05-lap2:1120164148-d4bff8d2ae",
+     "e05-lap2:1119193101-e1564c4fd1"
+    ],
+    "reason": "Back from road: no road arrival (0073/379c W, 181f SW) carries to end ring 1 (W1121-011100, W1121-020442, ~127M exact). All come from e240's 42-deg exit line, ~55 m south of lap 3's road U-turn. Needs a northern ring-C exit (~38 deg, ringCexit GOOD)"
+   },
+   {
+    "utc": "2026-11-21T04:42:17Z",
+    "session": "J1121-044150",
+    "from": "ringC",
+    "to": "road",
+    "anchor": "e05-lap2:1121042627-8e2fb063cb",
+    "anchors": [
+     "e05-lap2:1121042627-8e2fb063cb",
+     "e05-lap2:1121040640-965fbb4f43",
+     "e05-lap2:1120155516-e240dcc71a"
+    ],
+    "reason": "Interim carry met (J1121-044150): 965f/8e2f legal ring C 32.21 (<=32.24) with ringCexit GOOD 32.306/32.309 (<=32.45). Anchors: 8e2f (vy -15, 11 m north of trigger at x 784), 965f (vy -8, high), e240 (42 deg exit, reached road 34.70 but slid)"
+   },
+   {
+    "utc": "2026-11-21T05:35:24Z",
+    "session": "J1121-053455",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121052619-c50b99ed66",
+    "anchors": [
+     "e05-lap2:1121052619-c50b99ed66",
+     "e05-lap2:1121042627-8e2fb063cb",
+     "e05-lap2:1121040640-965fbb4f43"
+    ],
+    "reason": "road not reached within 0.10 s of 34.19 in a carryable state (715e 34.92 at 299 km/h); c50b nearest to lap 3's border spot, 8e2f 10 m north, 965f high"
+   },
+   {
+    "utc": "2026-11-21T06:27:11Z",
+    "session": "J1121-062649",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121055356-2ff636bb4c",
+    "anchors": [
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121052619-c50b99ed66",
+     "e05-lap2:1121042627-8e2fb063cb"
+    ],
+    "reason": "No legal road CP within 0.10 s of goal carried on; 2ff6 best exit (err 4.9, right z at gate, ~8 m high), c50b nearest lap 3 border spot, 8e2f right height 10 m north."
+   },
+   {
+    "utc": "2026-11-21T07:18:50Z",
+    "session": "J1121-071827",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121055356-2ff636bb4c",
+    "anchors": [
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121070031-280c824540",
+     "e05-lap2:1121071147-fa27f16c1d"
+    ],
+    "reason": "Kept (J1121-071827): no legal road CP within 0.10 s of 34.19 carried to ER1. Anchors: 2ff6 (gate z right, ~10 m high), 280c (gate height right, 25 m south), fa27 (grass-bounce under the gate). Stall 3/8."
+   },
+   {
+    "utc": "2026-11-21T13:14:52Z",
+    "session": "J1121-131425",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121130932-c6ff37d790",
+    "anchors": [
+     "e05-lap2:1121130932-c6ff37d790",
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121071147-fa27f16c1d"
+    ],
+    "reason": "keep road: no legal road CP yet. c6ff (lap 1's grass-chain spot, braked noseboost north, human line 2) main; 2ff6 (straight ring C->CP line, 10 m high, human line 1); fa27 (lap 3 heading, nose-down grass under gate)"
+   },
+   {
+    "utc": "2026-11-21T14:07:24Z",
+    "session": "J1121-140653",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121140439-2e463be5d1",
+    "anchors": [
+     "e05-lap2:1121140439-2e463be5d1",
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121071147-fa27f16c1d"
+    ],
+    "reason": "Road 34.68 (2e46 family) is +0.49 vs target 34.19 and not carried to ER1; keep road. 2e46 main (lap 1 grass line, westbound CP exit, most air), 2ff6 (line 1 straight exit, 10 m high), fa27 (nose-down lap-3 heading)"
+   },
+   {
+    "utc": "2026-11-21T15:59:14Z",
+    "session": "J1121-155835",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121154542-3b5397f570",
+    "anchors": [
+     "e05-lap2:1121154542-3b5397f570",
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121071147-fa27f16c1d"
+    ],
+    "reason": "Road 34.68 is +0.49 vs goal 34.19 (not within 0.10), so the focus stays. 3b53 (same road arrival as 2e46) carries it to ER1 at 39.33, ahead of the human's 39.52, so it becomes the main anchor. Next: an earlier road CP that keeps the carry."
+   },
+   {
+    "utc": "2026-11-21T17:18:04Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121055356-2ff636bb4c",
+    "anchors": [
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121071147-fa27f16c1d",
+     "e05-lap2:1121070031-280c824540"
+    ],
+    "reason": "Human, 2026-11-21 17:30: the road CP itself first. Priority is a new ring-C touch whose exit goes directly into the road CP, either straight into the trigger (2ff6 line, ~7.6 m too high) or onto the grass for lap 1's slide kick (fa27/280c). No work past the road CP beyond a rough check that the next section is drivable; 3b53 (road 34.68 -> ER1 39.33) is not an anchor: its grass route is capped near 34.6."
+   },
+   {
+    "utc": "2026-11-21T17:23:06Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121055356-2ff636bb4c",
+    "anchors": [
+     "e05-lap2:1121055356-2ff636bb4c",
+     "e05-lap2:1121042627-8e2fb063cb",
+     "e05-lap2:1121052619-c50b99ed66"
+    ],
+    "reason": "Human, 2026-11-21 17:45: only a straight ring-C exit into the road CP trigger, like lap 3; no grass-landing exits (lap 1's grass kick is dropped). Anchors are the three nearest straight flights through x 784 at ~960 km/h: 2ff6 (in the trigger's z, 7.6 m high), 8e2f (trigger height, 12 m north), c50b (9 m south, 5 m high). fa27/280c are grass lines, no longer anchors."
+   },
+   {
+    "utc": "2026-11-22T02:47:27Z",
+    "session": "J1122-024652",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122021648-30858d6611",
+    "anchors": [
+     "e05-lap2:1122021648-30858d6611",
+     "e05-lap2:1122023538-6c02a4ea45",
+     "e05-lap2:1121154542-3b5397f570"
+    ],
+    "reason": "Road reached on line 1: 3085 34.24 (within 0.10 of 34.19) and 6c02 34.25 (lap 3's border spot); 3b53 line 2 34.68 carried to ER1 39.33. Focus stays road until a <=34.29 arrival is carried to ER1 by 39.33."
+   },
+   {
+    "utc": "2026-11-22T04:31:30Z",
+    "session": "J1122-043107",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122042156-feedfb4cc2",
+    "anchors": [
+     "e05-lap2:1122042156-feedfb4cc2",
+     "e05-lap2:1122021648-30858d6611",
+     "e05-lap2:1121154542-3b5397f570"
+    ],
+    "reason": "keep road: no line-1 carry to ER1 yet; feed meets human lap 2's border contact point (34.27), 3085 road 34.24 flat on block, 3b53 line 2 ER1 39.33"
+   },
+   {
+    "utc": "2026-11-22T05:23:55Z",
+    "session": "J1122-052323",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122051457-0777b7361c",
+    "anchors": [
+     "e05-lap2:1122051457-0777b7361c",
+     "e05-lap2:1122042156-feedfb4cc2",
+     "e05-lap2:1121154542-3b5397f570"
+    ],
+    "reason": "kept at road: no carry to ER1; 0777 has the first border boost (943->999) but NW; feed is the human-contact line; 3b53 line 2 ER1 39.33"
+   },
+   {
+    "utc": "2026-11-22T07:43:45Z",
+    "session": "J1122-074318",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122051457-0777b7361c",
+    "anchors": [
+     "e05-lap2:1122051457-0777b7361c",
+     "e05-lap2:1122072902-181b19bc47",
+     "e05-lap2:1121154542-3b5397f570"
+    ],
+    "reason": "Road kept: no ER1 carry (needs <=39.33). 0777 border boost (NW), 181b human pre-kick state (wrong yaw), 3b53 line 2 ER1 39.33."
+   },
+   {
+    "utc": "2026-11-22T08:35:25Z",
+    "session": "J1122-083502",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122082223-55ffa04379",
+    "anchors": [
+     "e05-lap2:1122082223-55ffa04379",
+     "e05-lap2:1122080042-67c0a3905a",
+     "e05-lap2:1121154542-3b5397f570"
+    ],
+    "reason": "no road gain (best 34.23 11b3) and no ER1 carry; 55ff has the first wall kick (995 SE) to turn SW, 67c0 lap 3's backwards attitude, 3b53 line 2 (ER1 39.33)"
+   },
+   {
+    "utc": "2026-11-22T10:19:04Z",
+    "session": "J1122-101841",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1121154542-3b5397f570",
+    "anchors": [
+     "e05-lap2:1121154542-3b5397f570",
+     "e05-lap2:1122082223-55ffa04379",
+     "e05-lap2:1122080042-67c0a3905a"
+    ],
+    "reason": "road kept (no ER1 carry). 3b53 now main: the only line with an ER1 time (39.33) and a faster CP-grind exit (b22 789 SW); line-1 kicks measured ~1 km from ER1 without a boost"
+   },
+   {
+    "utc": "2026-11-22T10:50:36Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122031934-11b3e0a8d0",
+    "anchors": [
+     "e05-lap2:1122031934-11b3e0a8d0",
+     "e05-lap2:1122021648-30858d6611",
+     "e05-lap2:1122105018-fb89c62459"
+    ],
+    "reason": "Human 2026-11-22: the straight-exit leads 11b3 (road 34.23) and 3085 (34.24) are the main anchors; the judge must not move them back to 3b53's grass line (34.68). Next: the CP-border U-turn with lap 3's attitude (yaw -172, pitch -5, roll +65). Air steering after the ring-C exit and the 32.25 brake release change the rotation a lot (tools/base_runs.py, 12 base runs, all road 34.23-34.24): fb89 = 11b3 steer 0 held from 32.35 + brake released 32.25 reaches the road at yaw 179, pitch 11, roll 14."
+   },
+   {
+    "utc": "2026-11-22T17:29:37Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122031934-11b3e0a8d0",
+    "anchors": [
+     "e05-lap2:1122031934-11b3e0a8d0",
+     "e05-lap2:1122163752-e417f4176f",
+     "e05-lap2:1122021648-30858d6611"
+    ],
+    "reason": "Human 2026-11-22 evening: e417 (W1122-155036) replaces fb89 as an anchor: lap 3's CP-border attitude (-169/-3/80 vs -172/-5/66) at 960 km/h onto the Rubber border, 0.9 m high, no road CP yet. Its base runs c8ce/e929/9007 (steer -10000/0/+10000 from 32.35, no brake after the ring-C exit) are the starting points for air-brake searches. 11b3 stays main (road 34.23), 3085 (34.24) kept."
+   },
+   {
+    "utc": "2026-11-22T23:03:07Z",
+    "session": "J1122-230229",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122031934-11b3e0a8d0",
+    "anchors": [
+     "e05-lap2:1122031934-11b3e0a8d0",
+     "e05-lap2:1122225718-4e1a11e9fb",
+     "e05-lap2:1122021648-30858d6611"
+    ],
+    "reason": "keep road; no carry within the ER1 bar (best ER1 39.58 > 39.33). 4e1a (e417 line, road 34.19 = target, lap-3 border attitude) replaces its ancestor e417, which never took the road CP"
+   },
+   {
+    "utc": "2026-11-23T17:28:43Z",
+    "session": "human",
+    "from": "road",
+    "to": "road",
+    "anchor": "e05-lap2:1122031934-11b3e0a8d0",
+    "anchors": [
+     "e05-lap2:1122031934-11b3e0a8d0",
+     "e05-lap2:1122225718-4e1a11e9fb",
+     "e05-lap2:1122021648-30858d6611"
+    ],
+    "reason": "Human 2026-11-23 (answer to the stall): cpexit GOOD loosened in trajectory to 6 m / 40 m/s (the grass landing can redirect) but the speed must be within 20 km/h of lap 3's 944: 924+ km/h. No lead meets it yet: the fast exits (cd1c 967, 3c3e 928, fcaf 926 km/h) are 7-9 m off with error 100-114; the on-line ones (957e/624b 1.5 m, 680d) are 905-920 km/h. Anchors unchanged."
+   },
+   {
+    "utc": "2026-11-24T09:30:30Z",
+    "session": "human",
+    "from": "road",
+    "to": "endring1",
+    "anchor": "e05-lap2:1124010055-71fe7752d8",
+    "anchors": [
+     "e05-lap2:1124010055-71fe7752d8"
+    ],
+    "reason": "Human 2026-11-24 (proposal W1124-010801, answer to the stall): cpexit GOOD error limit 40 -> 43 m/s. 71fe (road 34.20, cpexit 34.501 GOOD: 1.76 m, err 42.4, 932 km/h, heading ~-115.5) meets the road's interim carry, so the focus moves to end ring 1 from it. Carry along lap 3's line: grass noseboost (lap 3 50.26 at (491,11,747), 876 -> 1000) then end ring 1; target 38.33, human 39.52; a70f's 38.82 came from a non-GOOD exit."
+   },
+   {
+    "utc": "2026-11-24T22:31:54Z",
+    "session": "human",
+    "from": "endring1",
+    "to": "endring1",
+    "anchor": "e05-lap2:1124121431-2d71594b1a",
+    "anchors": [
+     "e05-lap2:1124121431-2d71594b1a",
+     "e05-lap2:1124184739-d43d15aa2a",
+     "e05-lap2:1124010055-71fe7752d8"
+    ],
+    "reason": "Human 2026-11-24 evening: cpexit GOOD error limit 43 -> 50 m/s (6 m, 924+ km/h kept) to allow exits like d43d that reach the grass earlier (d43d: cpexit 0.65 m, err 45.9, 929 km/h; lands 36.15, 0.23 s before 2d71, nose-first noseboost 853 -> 1000, 0.15 s ahead at 37.60 but passes south of the tube with no lift). Anchors: 2d71 (ER1 38.63), d43d (earlier grass, needs a lift into ER1), 71fe. No work past end ring 1 while it is the focus."
+   },
+   {
+    "utc": "2026-11-25T01:47:58Z",
+    "session": "J1125-014717",
+    "from": "endring1",
+    "to": "endring1",
+    "anchor": "e05-lap2:1124121431-2d71594b1a",
+    "anchors": [
+     "e05-lap2:1124121431-2d71594b1a",
+     "e05-lap2:1125012132-d09cf0dd30",
+     "e05-lap2:1124010055-71fe7752d8"
+    ],
+    "reason": "J1125-014717: ER1 38.40 d09c (d43d line, lap 3 ER1 state) within 0.10 of 38.33 but not carried to ER2 (needs <=40.21); focus kept. d09c replaces its ancestor d43d on the same line; 2d71 stays main (human's)."
+   },
+   {
+    "utc": "2026-11-25T02:39:42Z",
+    "session": "J1125-023903",
+    "from": "endring1",
+    "to": "finish",
+    "anchor": "e05-lap2:1125022450-43f323d962",
+    "anchors": [
+     "e05-lap2:1125022450-43f323d962",
+     "e05-lap2:1125021056-985cdefcbe",
+     "e05-lap2:1125021536-7b3f56e35e"
+    ],
+    "reason": "ER1 985c/7344 38.41 (goal 38.33, +0.08) carried to ER2 39.74 (best was 40.21); ER2 39.74 (goal 39.82) carried to line 41.52 by 43f3 (human 42.18, goal 41.66). Both move-on tests met; focus is the line."
+   },
+   {
+    "utc": "2026-11-25T06:42:54Z",
+    "session": "J1125-064223",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1125063037-37b6d0082d",
+    "anchors": [
+     "e05-lap2:1125063037-37b6d0082d",
+     "e05-lap2:1125063719-3d832081c8",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "37b6 line 41.17 (lap-3 ER2 clip + straight noseboost; 0.21 off lap-3 pace 40.96); 3d83 same time, 924 km/h different line attitude; 985c earliest ER2 39.74 (clean climbing) as the ER2-arrival alternative"
+   },
+   {
+    "utc": "2026-11-25T08:52:27Z",
+    "session": "J1125-085202",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1125085026-2f13cacdff",
+    "anchors": [
+     "e05-lap2:1125085026-2f13cacdff",
+     "e05-lap2:1125063037-37b6d0082d",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "line 41.16 (2f13, 3d83 chain, 978 east cap) best; 37b6 41.17 (917 straight); 985c ER2 39.74 clean climbing pass. Finish is last CP: focus stays, not converged (0.20 s off lap-3 pace)"
+   },
+   {
+    "utc": "2026-11-25T12:11:01Z",
+    "session": "J1125-121039",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1125115936-1a2f2839bb",
+    "anchors": [
+     "e05-lap2:1125115936-1a2f2839bb",
+     "e05-lap2:1125063037-37b6d0082d",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "J1125-121039: finish is the last checkpoint; 1a2f line 41.14 (1000 km/h east cap, 2f13 chain) replaces its parent 2f13 as main; 37b6 (41.17, different clip/cap state) and 985c (ER2 39.74 clean pass) kept as alternatives. 0.18 s off lap-3 pace 40.96."
+   },
+   {
+    "utc": "2026-11-25T22:34:19Z",
+    "session": "human",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1125115936-1a2f2839bb",
+    "anchors": [
+     "e05-lap2:1125115936-1a2f2839bb",
+     "e05-lap2:1125063037-37b6d0082d",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "Human 2026-11-25 (answer to the finish stall): keep going, not done. Best base is 1a2f from ~36.90, where it leaves the grass for end ring 1: 6 base runs (steer -10000/0/+10000 held from 36.90, brake as is / no brake from 36.90) to see which blue-wall (platform) landings we can get; 0 and +10000 without brake: ER1 38.40, land 38.85 at (32,26,198) 865 km/h (1a2f 38.78 at (28,26,219) 841; lap 3 38.71 at (27,27,221)). No upstream rebuild or hand edit for now."
+   },
+   {
+    "utc": "2026-11-26T01:05:57Z",
+    "session": "J1126-010518",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1126010051-2aad4eb231",
+    "anchors": [
+     "e05-lap2:1126010051-2aad4eb231",
+     "e05-lap2:1125115936-1a2f2839bb",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "J1126-010518: 2aad line 41.12 (1a2f descendant via 8c43/3743 kick chain, top-bar ER2 clip, nose touch x 386) beats 1a2f 41.14 on the same chain; 1a2f kept second (north-arc frame clip, 958 east cap), 985c third (clean ER2 39.74)"
+   },
+   {
+    "utc": "2026-11-26T03:03:47Z",
+    "session": "J1126-030320",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1126025419-07bb01cefb",
+    "anchors": [
+     "e05-lap2:1126025419-07bb01cefb",
+     "e05-lap2:1125115936-1a2f2839bb",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "J1126-030320: top-bar family now line 41.08; 07bb (936 km/h at line, nose touch 40.4x) main over 2473 (788, same arrival); 1a2f north-arc frame clip 41.14; 985c ER2 39.74"
+   },
+   {
+    "utc": "2026-11-26T03:55:12Z",
+    "session": "J1126-035439",
+    "from": "finish",
+    "to": "finish",
+    "anchor": "e05-lap2:1126034134-88e813506e",
+    "anchors": [
+     "e05-lap2:1126034134-88e813506e",
+     "e05-lap2:1125115936-1a2f2839bb",
+     "e05-lap2:1125021056-985cdefcbe"
+    ],
+    "reason": "J1126-035439: line 41.07 (88e8, 978 km/h flat; same top-bar line as 07bb, beats it), 0.11 s off lap-3 pace 40.96; keep finish. 1a2f north-arc frame clip, 985c ER2 39.74 clean pass as alternatives."
+   }
+  ]
+ }
+}

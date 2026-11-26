@@ -1,0 +1,271 @@
+{
+ "lap": 2,
+ "freeze_ms": 25200,
+ "prefix": "prefix.txt",
+ "horizon_ms": 47000,
+ "human_line_ms": 42180,
+ "goal_line_ms": 41660,
+ "lap_start_ms": 27670,
+ "fixed_until_ms": 28770,
+ "fixed_inputs": "sculpture_prefix.txt",
+ "fixed_note": "Human, 2026-11-18: work only after the sculpture hit (contact 28.77). Inputs up to and including 28.77 must equal e1 6d46's (sculpture_prefix.txt), or the run is disqualified (enforced from 2026-11-19).",
+ "interim_carry": {
+  "ringC": {"waypoint": "ringCexit", "by_ms": 32450, "arrival_by_ms": 32240, "note": "Human, 2026-11-20 (relaxed 19:00 from 32.23): while the focus is ringC, a legal ring C at 32.24 or earlier whose run crosses ringCexit GOOD by 32.45 (target 32.35 + 0.10) moves the focus on to the road, in place of a carry to the road CP. (A boost touch at lap 3's spot costs the tick that makes 32.23; lap 3's own touch ends ~32.25 on our clock.) For the stall check, a new best GOOD crossing is a gain, and so is a nearer near-miss (see harness/stall.py)."},
+  "road": {"waypoint": "cpexit", "by_ms": 34590, "arrival_by_ms": 34290, "note": "Human, 2026-11-22: while the focus is the road, a legal road CP at 34.29 or earlier (within 0.10 of 34.19) whose run crosses cpexit GOOD by 34.59 (target 34.49 + 0.10) moves the focus on to end ring 1 (GOOD loosened 2026-11-23 to 6 m / 40 m/s, with 924+ km/h; error 43 from 2026-11-24, 50 from that evening): lap 3's U-turn exit, heading -124 deg straight toward end ring 1. For the stall check, a new best GOOD crossing is a gain, and so is a nearer near-miss (harness/stall.py)."}
+ },
+ "hold_accelerate_after": "deckexit",
+ "hold_accelerate_note": "Human, 2026-11-19: accelerate is held at every tick from the deck-exit crossing (waypoint deckexit) to the end of the script. A run that releases it there is disqualified.",
+ "accelerate_blips": {"contact_after_ms": 32250, "before_contact_ms": 250, "max_ticks": 1, "note": "Human, 2026-11-23: brief 0.01 s accelerate releases are allowed in the 0.25 s before the run's first contact after the ring-C touch, i.e. the CP border hit (~34.20 on 4e1a, so from ~33.95); each release lasts one tick, accelerate held on either side. They add variance to the flight into the border; the speed they cost comes back with the boost on landing. Longer releases, or any outside this window, still disqualify the run (hold_accelerate_after). Searches make them with tools/ftas_search.py --blips."},
+ "checkpoints": [
+  {
+   "id": "platform",
+   "slot": 3,
+   "name": "platform CP",
+   "human_ms": 31380,
+   "target_ms": 30900
+  },
+  {
+   "id": "ringA",
+   "slot": 0,
+   "name": "ring A (x 400)",
+   "human_ms": 32620,
+   "target_ms": 31990
+  },
+  {
+   "id": "ringB",
+   "slot": 2,
+   "name": "ring B (x 432)",
+   "human_ms": 32770,
+   "target_ms": 32120
+  },
+  {
+   "id": "ringC",
+   "slot": 1,
+   "name": "ring C (x 464)",
+   "human_ms": 32920,
+   "target_ms": 32250
+  },
+  {
+   "id": "road",
+   "slot": 5,
+   "name": "road CP",
+   "human_ms": 35000,
+   "target_ms": 34190
+  },
+  {
+   "id": "endring1",
+   "slot": 6,
+   "name": "end ring 1",
+   "human_ms": 39520,
+   "target_ms": 38330
+  },
+  {
+   "id": "endring2",
+   "slot": 4,
+   "name": "end ring 2",
+   "human_ms": 40930,
+   "target_ms": 39740
+  },
+  {
+   "id": "line",
+   "finish": true,
+   "name": "lap 2 line",
+   "human_ms": 42180,
+   "target_ms": 40960
+  }
+ ],
+ "waypoints": [
+  {
+   "id": "ring2exit",
+   "name": "after end ring 2 (lap 1)",
+   "before": "platform",
+   "in_lap": 1,
+   "point": [
+    217.0,
+    77.0,
+    89.0
+   ],
+   "normal": [
+    175,
+    4
+   ],
+   "human_velocity": [
+    175,
+    -2,
+    4
+   ],
+   "human_ms": 26400,
+   "target_ms": 26400,
+   "radius_m": 3,
+   "max_velocity_error": 25,
+   "capture_m": 20,
+   "note": "Lap 3's state just after its north-rim clip of end ring 2 (54.29: (217,76.9,89.1), v (175,-2,4), 630 km/h), the hand-off that gave lap 3 its arch arrival. The team's lap 1 crosses this plane at 26.40 but 18 m to the side, heading north (v (215,7,19)), which is why it is 'off'. The time is compared with lap 1's 26.40; the state is what matters. Only crossings before the lap-1 line count."
+  },
+  {
+   "id": "uturn",
+   "name": "U-turn done (heading west past x 550)",
+   "before": "platform",
+   "point": [
+    550.0,
+    74.1,
+    75.0
+   ],
+   "normal": [
+    -1,
+    0
+   ],
+   "human_velocity": [
+    -262,
+    0,
+    -51
+   ],
+   "human_ms": 28540,
+   "target_ms": 28100,
+   "radius_m": 20,
+   "max_velocity_error": null,
+   "min_speed_kmh": 850,
+   "capture_m": 25,
+   "note": "Measures how soon the arch U-turn is done: the first crossing of x 550 heading west after the lap-1 line. Team lap 2: 28.54 (line +0.87), turning at x 628. Lap 3: line +0.43 (target 27.67 + 0.43 = 28.10), turning at x 577 on the arch's Metal top, v (-262,0,-51), 961 km/h. GOOD is only 'within 20 m of the track centre here at 850+ km/h': the direction is free, because the launch can follow straight on (a309 crosses already heading NW). The launch waypoint judges the state after it. Ranked by race time; 'lap-1 line +' shows the U-turn on its own."
+  },
+  {
+   "id": "launch",
+   "name": "arch launch (exit line)",
+   "before": "platform",
+   "point": [
+    519.3,
+    76.7,
+    75.9
+   ],
+   "normal": [
+    -221,
+    144
+   ],
+   "human_velocity": [
+    -221,
+    50,
+    144
+   ],
+   "human_ms": 28660,
+   "target_ms": 28220,
+   "radius_m": 2,
+   "max_velocity_error": 12,
+   "capture_m": 15,
+   "note": "Human lap 2 on the arch-exit line at 28.66, 0.99 s after the lap-1 line, v (-221,50,144), 967 km/h, after the launch at (533,74.4,70.6) 28.60. Lap 3 crosses 0.55 s after its line (v (-230,54,145), 999 km/h), so the target is 27.67 + 0.55 = 28.22."
+  },
+  {
+   "id": "clip",
+   "name": "after the sculpture clip",
+   "before": "platform",
+   "point": [
+    384.3,
+    100.8,
+    170.5
+   ],
+   "normal": [
+    -168,
+    176
+   ],
+   "human_velocity": [
+    -168,
+    17,
+    176
+   ],
+   "human_ms": 29300,
+   "target_ms": 28850,
+   "radius_m": 2,
+   "max_velocity_error": 10,
+   "capture_m": 15,
+   "note": "Human lap 2 at 29.30, 0.10 s after its sculpture clip (29.20, 944 -> 879 km/h); the flight from here to the platform is ballistic. Target: lap 3's 0.45 s gain on the arch U-turn. GOOD also needs a sculpture contact: a one-tick speed drop of 15+ km/h within 8 m of (400.5,100,153.5) in the 0.5 s before the crossing (the team's clip: -64 km/h at 29.20). The plane is at x 384, where lines that missed the sculpture can still cross close to the team's point.",
+   "contact": {
+    "near": [
+     400.5,
+     100.0,
+     153.5
+    ],
+    "within_m": 8,
+    "min_drop_kmh": 15,
+    "before_ms": 500
+   }
+  },
+  {
+   "id": "deckexit",
+   "name": "off the platform deck (x 210)",
+   "before": "ringA",
+   "point": [
+    209.6,
+    94.9,
+    523.6
+   ],
+   "normal": [
+    1,
+    0
+   ],
+   "human_velocity": [
+    263,
+    20,
+    0
+   ],
+   "human_ms": 31768,
+   "target_ms": 31250,
+   "radius_m": 3,
+   "max_velocity_error": 20,
+   "min_speed_kmh": 920,
+   "capture_m": 40,
+   "note": "Lap 3's way off the platform: after landing (45.24, (86.8,90.3,508.4)) it turns on its nose to due east, v (278,1,-7) at 1000 km/h, slides along the deck on the ring line (z 523.5), and at x 150-157 (45.52-45.56) a nose bump gives the height: vy +25 for ~30 km/h (987 -> 955). It crosses x 210 at 45.76: (209.6,94.9,523.6), v (263,20,0), 948 km/h, then flies straight through rings A and B with no contact. Target: 45.76 - 14.51 = 31.25. The team's lap 2 and a2 instead turn NE, hit the deck's north border (a2: 31.12, 971 -> 856) and cross 24 m north at ~835 km/h. GOOD within 3 m and 20 m/s at 920+ km/h, which a border crash can't meet."
+  },
+  {
+   "id": "ringCexit",
+   "name": "after ring C",
+   "before": "road",
+   "after_checkpoint": "ringC",
+   "point": [
+    483.5,
+    100.3,
+    551.0
+   ],
+   "normal": [
+    170,
+    219
+   ],
+   "human_velocity": [
+    170,
+    -15,
+    219
+   ],
+   "human_ms": 33040,
+   "target_ms": 32350,
+   "radius_m": 3,
+   "max_velocity_error": 20,
+   "min_speed_kmh": 900,
+   "capture_m": 40,
+   "note": "Lap 3's line 0.10 s after its ring-C touch (46.86: (483.5,100.3,551.0), v (170,-15,219), heading 52 deg, 997 km/h; the touch at 46.74 took it 918 -> 1000). The team's lap 2 leaves ring C on the same line, 0.5 m away, at 950 km/h (v (158,-14,211)) and crosses at about 33.04. Target: lap 3's time - 14.51 = 32.35, like the other lap-3-pace targets. GOOD also needs ring C collected before the crossing and 900+ km/h. The flight from here to the road CP is the road U-turn's approach. Capture is 40 m so lines leaving ring C in another direction are still recorded (as off)."
+  },
+  {
+   "id": "cpexit",
+   "name": "out of the road-CP U-turn, toward end ring 1",
+   "before": "endring1",
+   "after_checkpoint": "road",
+   "point": [
+    747.1,
+    28.2,
+    923.0
+   ],
+   "normal": [
+    -216,
+    -148
+   ],
+   "human_velocity": [
+    -216,
+    2,
+    -148
+   ],
+   "human_ms": 35250,
+   "target_ms": 34490,
+   "radius_m": 6,
+   "max_velocity_error": 50,
+   "min_speed_kmh": 924,
+   "capture_m": 40,
+   "note": "Human, 2026-11-22: the road-CP U-turn must take lap 3's exit trajectory, as directly toward end ring 1 as possible. Lap 3 meets the CP's Rubber border at 48.65 ((778.8,29.7,932.0), v (161,-61,207), yaw/pitch/roll -172/-5/66, 968 km/h), U-turns on it (48.67-48.85) and leaves at 48.85 at (779.7,27.9,945.9), v (-226,6,-155), 986 km/h, heading -124 deg. It then flies one straight line, no contact for 1.4 s, at -124 deg to its grass noseboost at 50.26 ((491,11,747), 876 -> 1000) and on to end ring 1. This plane is that line at 49.00: (747.1,28.2,923.0), v (-216,2,-148), 944 km/h. Target 49.00 - 14.51 = 34.49. Human lap 2 crosses 4 m away at 35.25 but at heading -102 (v (-232,2,-51), 857 km/h): far off the direct line. GOOD (human, 2026-11-23, loosened from 3 m / 20 m/s / 900+; error 40 -> 43 on 2026-11-24 for 71fe, proposal W1124-010801, then -> 50 the same evening for d43d-type exits that reach the grass earlier): within 6 m and 50 m/s (about 9 deg of heading) of lap 3, and **924+ km/h** (lap 3 944 - 20): the trajectory may be a little off, since the grass landing can redirect, but the speed may not. After the road CP; capture 40 m, so other U-turn exits are recorded as off."
+  }
+ ]
+}
